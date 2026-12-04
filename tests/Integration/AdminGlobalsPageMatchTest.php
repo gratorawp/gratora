@@ -79,6 +79,18 @@ final class AdminGlobalsPageMatchTest extends IntegrationTestCase
         $this->assertStringContainsString('number_format', $this->payloadOn('gratora'));
     }
 
+    public function test_the_form_editor_is_told_the_site_minimum(): void
+    {
+        // The amount block warns about a button no donor could give, so it has to know the bar the server holds.
+        $raise = static fn () => 250;
+        add_filter('gratora.spam.min_amount_cents', $raise);
+        try {
+            $this->assertStringContainsString('"min_amount_cents":250', $this->payloadOn('gratora-forms'));
+        } finally {
+            remove_filter('gratora.spam.min_amount_cents', $raise);
+        }
+    }
+
     public function test_the_payload_says_whether_this_reader_may_change_a_plan(): void
     {
         wp_set_current_user(self::factory()->user->create(['role' => 'administrator']));

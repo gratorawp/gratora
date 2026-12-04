@@ -316,6 +316,8 @@
             .gratora-form__preset-impact { color: inherit; }
         }
 
+        &[aria-invalid="true"] { outline-color: var(--gratora-error-fg); }
+
         // Drawn outside the tile, on the form's ground, selected or not.
         &:focus-visible {
             outline-color: var(--gratora-text-ring, var(--gratora-text-accent, var(--gratora-accent)));

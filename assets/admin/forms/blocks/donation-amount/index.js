@@ -1,11 +1,12 @@
 import { useBlockProps, InspectorControls, RichText } from '@wordpress/block-editor';
-import { PanelBody, ToggleControl, TextControl } from '@wordpress/components';
+import { PanelBody, ToggleControl, TextControl, Notice } from '@wordpress/components';
 import { useState } from '@wordpress/element';
-import { __ } from '@wordpress/i18n';
+import { __, _n, sprintf } from '@wordpress/i18n';
 import { formatAmount, defaultCurrency } from '../../../_shared/format';
 import { BlockIcons } from '../_shared/block-icons';
 import Segmented from '../../../_shared/components/Segmented';
 import AmountInput from '../../../_shared/components/AmountInput';
+import { minimumCents, presetsUnderMinimum, siteMinimumCents } from './minimum';
 
 const NAME = 'gratora/donation-amount';
 
@@ -39,11 +40,31 @@ function normalizePresets( presets ) {
     } );
 }
 
+// "£0.50 and £0.95", in the editor's own language.
+function listOf( items ) {
+    try {
+        return new Intl.ListFormat( document.documentElement.lang || undefined, { type: 'conjunction' } ).format( items );
+    } catch ( _e ) {
+        return items.join( ', ' );
+    }
+}
+
 function Edit( { attributes, setAttributes, clientId } ) {
     // Preview in the org currency, not a hardcoded USD, when the block has none.
     const { allowCustom = true, currency: currencyAttr = '', donationType = 'multi', minCents = 0 } = attributes;
     const currency = currencyAttr || defaultCurrency();
     const presets = normalizePresets( attributes.presets );
+    const siteMinCents = siteMinimumCents();
+    const typed        = acceptsTypedAmount( donationType, allowCustom );
+    const limits       = { siteMinCents, minCents, allowCustom: typed };
+    const underMinimum = donationType === 'multi' ? presetsUnderMinimum( presets, limits ) : [];
+    const minimumHelp  = siteMinCents > 0
+        ? sprintf(
+            /* translators: %s: the site's minimum donation, formatted. */
+            __( 'The site minimum of %s always applies. Enter a higher amount to raise it for this form.', 'gratora-donation-platform' ),
+            formatAmount( siteMinCents, currency )
+        )
+        : __( 'Leave empty for no minimum.', 'gratora-donation-platform' );
 
     const blockProps = useBlockProps( {
         style: { padding: 16 },
@@ -117,7 +138,7 @@ function Edit( { attributes, setAttributes, clientId } ) {
                             min="0"
                             step="0.01"
                             label={ __( 'Minimum amount', 'gratora-donation-platform' ) }
-                            help={ __( 'Leave empty for no minimum beyond the site default.', 'gratora-donation-platform' ) }
+                            help={ minimumHelp }
                             value={ minCents ? String( minCents / 100 ) : '' }
                             onChange={ ( v ) => setAttributes( {
                                 minCents: v === '' ? 0 : Math.max( 0, Math.round( parseFloat( v ) * 100 ) || 0 ),
@@ -254,6 +275,23 @@ function Edit( { attributes, setAttributes, clientId } ) {
                         );
                     } ) }
                 </div>
+                ) }
+                { underMinimum.length > 0 && (
+                    <div style={ { marginTop: 8 } }>
+                    <Notice status="warning" isDismissible={ false }>
+                        { sprintf(
+                            /* translators: 1: the amounts under the minimum, formatted and comma separated. 2: the minimum donation, formatted. */
+                            _n(
+                                '%1$s is under the minimum donation of %2$s. A donor who picks it cannot donate.',
+                                '%1$s are under the minimum donation of %2$s. A donor who picks one cannot donate.',
+                                underMinimum.length,
+                                'gratora-donation-platform'
+                            ),
+                            listOf( underMinimum.map( ( c ) => formatAmount( c, currency ) ) ),
+                            formatAmount( minimumCents( limits ), currency )
+                        ) }
+                    </Notice>
+                    </div>
                 ) }
                 { ( donationType === 'fixed' || allowCustom ) && (
                     <div
