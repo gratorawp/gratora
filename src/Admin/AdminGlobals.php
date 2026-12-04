@@ -9,6 +9,7 @@ use Gratora\Campaigns\Styling\Tokens;
 use Gratora\Currency\CurrencyFormats;
 use Gratora\Forms\FormService;
 use Gratora\Foundation\Auth\Capabilities;
+use Gratora\Donations\AntiSpamGuard;
 use Gratora\Foundation\Helpers\Money;
 use Gratora\Foundation\Hooks\HookProvider;
 use Gratora\Foundation\Http\ClientIp;
@@ -80,6 +81,8 @@ final class AdminGlobals extends HookProvider
             ],
             'forms' => [
                 'required_blocks' => FormService::requiredBlocks(),
+                // The editor warns about an amount button no donor could give.
+                'min_amount_cents' => AntiSpamGuard::minAmountCents(),
             ],
             // Use the sender’s merge-tag registry to keep editor suggestions valid.
             'email_template_tags' => SettingsService::templateTags(),

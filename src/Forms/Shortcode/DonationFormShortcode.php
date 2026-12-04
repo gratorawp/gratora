@@ -749,10 +749,7 @@ JS;
                 // the amount field rather than only after submitting. A minimum
                 // set on the amount block raises it for this form; the org-wide
                 // floor still applies underneath, so take the larger.
-                'minAmountCents' => max(
-                    (int) apply_filters('gratora.spam.min_amount_cents', 100),
-                    self::amountBlockMinCents($form)
-                ),
+                'minAmountCents' => max(AntiSpamGuard::minAmountCents(), self::amountBlockMinCents($form)),
             ],
             'steps'      => $steps,
             'pages'      => $pages,

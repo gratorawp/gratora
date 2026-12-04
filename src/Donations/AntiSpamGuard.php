@@ -644,10 +644,16 @@ final class AntiSpamGuard
         return self::IP_WINDOW;
     }
 
+    /** @unreleased */
+    public static function minAmountCents(): int
+    {
+        return (int) apply_filters('gratora.spam.min_amount_cents', self::MIN_AMOUNT_CENTS);
+    }
+
     /** @since 1.0.0 */
     public function checkMinAmount(int $cents): ?WP_Error
     {
-        $min = (int) apply_filters('gratora.spam.min_amount_cents', self::MIN_AMOUNT_CENTS);
+        $min = self::minAmountCents();
         if ($min > 0 && $cents < $min) {
             return new WP_Error(
                 'gratora_amount_too_low',

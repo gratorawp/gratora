@@ -17,6 +17,9 @@ export default function AmountStep( { step, state, dispatch, config } ) {
     const allowCustom = step.allowCustom !== false;
     const isCustom    = ! presets.find( ( p ) => p.cents === cents );
     const error       = state.errors[ 'amount_cents' ];
+    // A refused button is the button's fault: under the custom box it read as the box asking for a figure.
+    const buttonError = !! error && ! isCustom;
+    const errorLine   = error && <p class="gratora-form__field-error" role="alert">{ error }</p>;
     const currencies  = config.currencies || [];
 
     const setCents = ( c ) => dispatch( { type: 'SET_AMOUNT', cents: c } );
@@ -44,6 +47,7 @@ export default function AmountStep( { step, state, dispatch, config } ) {
                         key={ i }
                         role="radio"
                         aria-checked={ cents === p.cents }
+                        aria-invalid={ buttonError && cents === p.cents ? 'true' : undefined }
                         class={ `gratora-form__preset${ cents === p.cents ? ' is-selected' : '' }${ p.impact ? ' has-impact' : '' }` }
                         onClick={ () => setCents( p.cents ) }
                     >
@@ -53,6 +57,8 @@ export default function AmountStep( { step, state, dispatch, config } ) {
                 ) ) }
             </div>
             ) }
+
+            { buttonError && errorLine }
 
             { allowCustom && (
                 <div class="gratora-form__custom">
@@ -64,14 +70,14 @@ export default function AmountStep( { step, state, dispatch, config } ) {
                         } }
                         currency={ state.currency }
                         min={ 0 }
-                        ariaInvalid={ !! error }
+                        ariaInvalid={ !! error && isCustom }
                         placeholder={ config.i18n.customAmount }
                         inputProps={ { 'aria-label': config.i18n.customAmount } }
                     />
                 </div>
             ) }
 
-            { error && <p class="gratora-form__field-error" role="alert">{ error }</p> }
+            { ! buttonError && errorLine }
         </div>
     );
 }
