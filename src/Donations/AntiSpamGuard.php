@@ -644,7 +644,7 @@ final class AntiSpamGuard
         return self::IP_WINDOW;
     }
 
-    /** @unreleased */
+    /** @since 1.2.8 */
     public static function minAmountCents(): int
     {
         return (int) apply_filters('gratora.spam.min_amount_cents', self::MIN_AMOUNT_CENTS);

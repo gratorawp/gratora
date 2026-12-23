@@ -2,9 +2,9 @@
 Contributors: donodp
 Tags: donation, donate, fundraising, recurring donations, nonprofit
 Requires at least: 6.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.7
+Stable tag: 1.2.8
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -276,8 +276,9 @@ Tools > Site Health > Info and look under Database.
 
 == Changelog ==
 
-= 1.2.7 =
-* Fixed: a donor who types 20.000 as an amount is asked for 20.00, not 20,000. The amount box takes no third digit after the decimal separator.
-* Fixed: on a site that cannot reach gratora.net, the Add-ons screen lists Donor CRM and Embedded Forms too.
+= 1.2.8 =
+* Fixed: another website's pages no longer get permission to read Gratora's API replies. Only this site, and the sites a developer adds with the allowed_http_origins filter, do.
+* Fixed: an amount button under the minimum donation shows its error at the button instead of at the custom amount box, and the form editor warns about such buttons.
+* Changed: the admin list screens use DataViews 22, because the version before relied on a part of WordPress that 7.2 deprecates. A hidden column added from a column's menu stays where you put it.
 
 Earlier releases are in [changelog.txt](https://plugins.svn.wordpress.org/gratora-donation-platform/trunk/changelog.txt).

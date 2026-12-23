@@ -29,7 +29,7 @@ final class CorsPolicy extends HookProvider
 {
     private const NAMESPACE = 'gratora/v1';
 
-    /** @unreleased Runs after WordPress sends its CORS headers, so foreign origins are no longer reflected */
+    /** @since 1.2.8 */
     protected function actions(): array
     {
         return [
@@ -54,7 +54,7 @@ final class CorsPolicy extends HookProvider
      * after it, and still ahead of the streaming callbacks controllers add
      * mid-dispatch, which echo a body and flush the headers this would remove.
      *
-     * @unreleased
+     * @since 1.2.8
      */
     public function queueStrip(): void
     {
