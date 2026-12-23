@@ -49,8 +49,8 @@ export default function RecurringTab( { recurring, onChange } ) {
             // reference has the other. The search trims and lowercases whatever
             // it is handed, so a number throws before the box filters anything.
             getValue: ( { item } ) => `#${ item.id } ${ item.id }`,
-            // Sorting the string would put #10 above #9.
-            sort: ( a, b, direction ) => ( direction === 'asc' ? a.id - b.id : b.id - a.id ),
+            // Handed getValue's strings, and sorting those as text would put #10 above #9.
+            sort: ( a, b, direction ) => ( parseInt( a.slice( 1 ), 10 ) - parseInt( b.slice( 1 ), 10 ) ) * ( direction === 'asc' ? 1 : -1 ),
             render: ( { item } ) => (
                 <span className="gratora-ref-cell">
                     <a
@@ -215,7 +215,6 @@ export default function RecurringTab( { recurring, onChange } ) {
         {
             id:            'cancel',
             label:         __( 'Cancel subscription', 'gratora-donation-platform' ),
-            isDestructive: true,
             isEligible:    ( item ) => actionsFor( item ).some( ( a ) => a.id === 'cancel' ),
             callback:      ( items ) => setDialog( { plan: items[ 0 ], action: 'cancel' } ),
         },

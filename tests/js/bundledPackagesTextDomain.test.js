@@ -16,8 +16,8 @@ const { rewrite } = require( '../../build-tools/bundledPackagesDomain.cjs' );
 
 const DOMAIN = 'gratora-donation-platform';
 const BEFORE_DOMAIN = { __: 1, _x: 2, _n: 3, _nx: 4 };
-const PACKAGES = [ 'dataviews', 'interface' ].map(
-	( name ) => path.join( __dirname, '../../node_modules/@wordpress', name, 'build-module' )
+const PACKAGES = [ '@wordpress/dataviews', '@wordpress/interface', '@wordpress/ui' ].map(
+	( name ) => path.join( path.dirname( require.resolve( `${ name }/package.json`, { paths: [ path.dirname( require.resolve( '@wordpress/dataviews/package.json' ) ) ] } ) ), 'build-module' )
 );
 
 /** Every module the packages ship that translates something. */
@@ -28,7 +28,7 @@ function translatingModules() {
 			const full = path.join( dir, entry.name );
 			if ( entry.isDirectory() ) {
 				walk( full );
-			} else if ( entry.name.endsWith( '.js' ) ) {
+			} else if ( /\.m?js$/.test( entry.name ) ) {
 				const source = fs.readFileSync( full, 'utf8' );
 				if ( source.includes( '@wordpress/i18n' ) ) {
 					found.push( source );

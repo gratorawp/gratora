@@ -419,7 +419,6 @@ export function DonorsApp( { toggleSlot } ) {
             id:            'delete',
             label:         __( 'Delete', 'gratora-donation-platform' ),
             icon:          () => <DeleteIcon size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             supportsBulk:  true,
             // The row carries the gate's own answer, because the counters here
             // cannot stand in for it: they are live and paid only, so they say
@@ -432,10 +431,10 @@ export function DonorsApp( { toggleSlot } ) {
             // row with no delete and nothing saying why.
             isEligible:    ( item ) => userCan( 'redact_donors' )
                 && ( !! item.deletable || !! item.delete_blocked ),
-            // DataViews hands a bulk callback the whole selection, not the
-            // eligible subset, so isEligible only decides whether the button is
-            // drawn. Without re-filtering, the count in the sentence is wrong
-            // and the requests reach donors the gate exists to exclude.
+            // A refused donor counts as eligible so its reason can be shown, so
+            // it reaches this callback too. Without re-filtering, the count in
+            // the sentence is wrong and the requests reach donors the gate
+            // exists to exclude.
             callback: ( selection ) => {
                 const blocked = selection.filter( ( i ) => ! i.deletable && !! i.delete_blocked );
                 if ( blocked.length ) {
@@ -527,7 +526,6 @@ export function DonorsApp( { toggleSlot } ) {
             id:            'redact',
             label:         __( 'Redact (anonymize)', 'gratora-donation-platform' ),
             icon:          () => <RedactIcon size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             // One row at a time on purpose. The server compares a confirmation
             // against each donor's own address, so a batch behind a single
             // typed word erases people nobody named.

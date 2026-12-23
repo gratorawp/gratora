@@ -823,9 +823,7 @@ export default function List() {
             label: __( 'Retry payment', 'gratora-donation-platform' ),
             // Not primary. DataViews draws one as an icon button and hands the
             // row menu every eligible action anyway, primaries included, so it
-            // came out twice on the one row that is owed a renewal. The icon
-            // stays for the bulk bar, which is icon-only and drops an action
-            // without one.
+            // came out twice on the one row that is owed a renewal.
             icon:       () => <RotateCw size={ 16 } strokeWidth={ 1.75 } />,
             // A row that cannot be retried is offered it too, because the
             // reason names what to do about it and this is the only control
@@ -877,7 +875,6 @@ export default function List() {
         },
         {
             id:       'pause',
-            // The bulk bar is icon-only and drops an action without one.
             icon:     () => <Pause size={ 16 } strokeWidth={ 1.75 } />,
             label:    __( 'Pause', 'gratora-donation-platform' ),
             isEligible: ( item ) => actionsFor( item ).some( ( a ) => a.id === 'pause' ),
@@ -937,10 +934,10 @@ export default function List() {
         },
         {
             id:            'cancel',
-            // Names the act, not the way out of a toolbar. The bulk bar is
-            // icon-only and DataViews puts its own "Cancel" beside this one to
-            // drop the selection, so a button called Cancel sat next to a
-            // button called Cancel and only one of them ended subscriptions.
+            // Names the act, not the way out of a toolbar. DataViews puts its
+            // own "Cancel" in the bulk bar to drop the selection, so a button
+            // called Cancel sat next to a button called Cancel and only one of
+            // them ended subscriptions.
             label: ( items ) => ( items.length === 1
                 ? __( 'Cancel subscription', 'gratora-donation-platform' )
                 : sprintf(
@@ -949,7 +946,6 @@ export default function List() {
                     items.length
                 ) ),
             icon:          () => <Ban size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             isEligible: ( item ) => actionsFor( item ).some( ( a ) => a.id === 'cancel' ),
             supportsBulk: true,
             callback: ( items ) => ( items.length === 1

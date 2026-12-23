@@ -330,6 +330,20 @@ describe( 'column position', () => {
 		expect( result.current[ 0 ].fields ).toEqual( [ 'gateway', 'reference', 'status', 'fund', 'amount' ] );
 	} );
 
+	it( 'puts a column inserted from the column menu where it was inserted, and keeps it there', async () => {
+		const { result } = load( {} );
+		await flush();
+
+		await hide( result, 'gateway' );
+		const v = result.current[ 0 ];
+		await act( () => result.current[ 1 ]( { ...v, fields: [ 'reference', 'gateway', 'status', 'amount' ] } ) );
+		expect( result.current[ 0 ].fields ).toEqual( [ 'reference', 'gateway', 'status', 'amount' ] );
+
+		await hide( result, 'gateway' );
+		await show( result, 'gateway' );
+		expect( result.current[ 0 ].fields ).toEqual( [ 'reference', 'gateway', 'status', 'amount' ] );
+	} );
+
 	it( 'honours a saved arrangement across a reload', async () => {
 		const { result } = load( {
 			fields: [ 'gateway', 'reference', 'amount' ],

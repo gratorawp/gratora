@@ -216,10 +216,11 @@ export function useTableView( scope, defaults, known, filterOnly = [] ) {
 
 	/**
 	 * dataviews writes the whole visible list on every change, so what the
-	 * reader did has to be read back off the transition. It has three moves:
-	 * hiding drops an id, showing appends one, and moving re-orders the same
-	 * ids. Only a move is a statement about arrangement; the other two are
-	 * answered from the arrangement already held.
+	 * reader did has to be read back off the transition. It has four moves:
+	 * hiding drops an id, showing appends one, inserting puts one before a
+	 * visible column, and moving re-orders the same ids. A move and an insert
+	 * are statements about arrangement; the other two are answered from the
+	 * arrangement already held.
 	 */
 	const reconcile = ( current, resolved ) => {
 		const before = current?.fields;
@@ -234,6 +235,17 @@ export function useTableView( scope, defaults, known, filterOnly = [] ) {
 				order.current = applyVisibleSequence( arrangement(), after );
 			}
 			return resolved;
+		}
+
+		const added = after.filter( ( id ) => ! before.includes( id ) );
+		const at    = after.indexOf( added[ 0 ] );
+		if ( added.length === 1 && at < after.length - 1 && sameMembers( before, after.filter( ( id ) => id !== added[ 0 ] ) ) ) {
+			const next   = arrangement().filter( ( id ) => id !== added[ 0 ] );
+			const slot   = next.indexOf( after[ at + 1 ] );
+			if ( slot >= 0 ) {
+				next.splice( slot, 0, added[ 0 ] );
+				order.current = next;
+			}
 		}
 
 		return { ...resolved, fields: arrangement().filter( ( id ) => after.includes( id ) ) };

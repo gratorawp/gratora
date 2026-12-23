@@ -301,7 +301,6 @@ export default function List() {
             id:            'delete',
             label:         __( 'Delete', 'gratora-donation-platform' ),
             icon:          () => <TrashIcon size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             supportsBulk:  true,
             // The server decides, and it refuses on a recurring plan as well as
             // on donations. Withheld outright the action simply vanished, and

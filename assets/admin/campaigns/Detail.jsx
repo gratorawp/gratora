@@ -1441,7 +1441,6 @@ function FormsTab( { campaign } ) {
             id:     'delete',
             label:  __( 'Delete', 'gratora-donation-platform' ),
             icon:   () => <TrashIcon size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             supportsBulk: true,
             // Offered on a form that cannot be deleted too, because the
             // refusal names what to do about it and this menu is the only

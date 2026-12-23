@@ -1,8 +1,18 @@
 const path = require( 'path' );
 const defaultConfig = require( '@wordpress/scripts/config/webpack.config' );
+const DependencyExtractionWebpackPlugin = require( '@wordpress/dependency-extraction-webpack-plugin' );
+
+// DataViews 22 needs these, and no WordPress registers them as scripts.
+const BUNDLED = [ '@wordpress/kebab-case', '@wordpress/react-inert-value' ];
 
 module.exports = {
     ...defaultConfig,
+    plugins: [
+        ...defaultConfig.plugins.filter( ( plugin ) => ! ( plugin instanceof DependencyExtractionWebpackPlugin ) ),
+        new DependencyExtractionWebpackPlugin( {
+            requestToExternal: ( request ) => ( BUNDLED.includes( request ) ? false : undefined ),
+        } ),
+    ],
     entry: {
         'admin/dashboard':         path.resolve( __dirname, 'assets/admin/dashboard/index.jsx' ),
         'admin/settings':          path.resolve( __dirname, 'assets/admin/settings/index.jsx' ),
@@ -36,7 +46,7 @@ module.exports = {
             },
             {
                 enforce: 'pre',
-                test: /node_modules[\\/]@wordpress[\\/](dataviews|interface)[\\/]build-module[\\/].+\.js$/,
+                test: /node_modules[\\/]@wordpress[\\/](dataviews|interface|ui)[\\/]build-module[\\/].+\.m?js$/,
                 loader: path.resolve( __dirname, 'build-tools/bundledPackagesDomain.cjs' ),
             },
             // WordPress's editor script registers the interface store, so the

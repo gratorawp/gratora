@@ -118,9 +118,6 @@ export default function Trash() {
         {
             id:           'restore',
             label:        __( 'Restore', 'gratora-donation-platform' ),
-            // Without an icon the bulk bar drops it: DataViews draws those
-            // buttons icon-only, which is why selecting rows in here offered
-            // nothing to press.
             icon:         () => <Undo2 size={ 16 } strokeWidth={ 1.75 } />,
             supportsBulk: true,
             // Deliberately no isEligible: DataViews drops an ineligible action
@@ -167,7 +164,6 @@ export default function Trash() {
             id:            'delete-permanently',
             label:         __( 'Delete permanently', 'gratora-donation-platform' ),
             icon:          () => <Trash2 size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             supportsBulk:  true,
             // A row the bin cannot empty still says why, on the screen whose
             // whole purpose is emptying it.

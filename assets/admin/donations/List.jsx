@@ -404,7 +404,6 @@ export default function List() {
             id:            'trash',
             label:         __( 'Move to trash', 'gratora-donation-platform' ),
             icon:          () => <Trash2 size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             supportsBulk:  true,
             // The row carries its refusal, and this one says a card is still
             // being charged, so the control stays and reads it out the way
@@ -524,7 +523,6 @@ export default function List() {
             id:            'delete-permanently',
             label:         __( 'Delete permanently', 'gratora-donation-platform' ),
             icon:          () => <Trash2 size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             // One row at a time here. Deleting in bulk belongs to the trash,
             // where every row has already been through a decision to remove it.
             // Only for a row with no bin to pass through. Anything that can be

@@ -451,9 +451,6 @@ export default function List() {
             icon:         () => <PowerOff size={ 16 } strokeWidth={ 1.75 } />,
             supportsBulk: true,
             isEligible:   ( item ) => ! item.is_default && item.is_active && ! item.reassign_pending,
-            // DataViews hands a bulk callback the whole selection, so the
-            // eligibility is repeated here or the request reaches the default
-            // fund, which the server refuses anyway.
             callback: ( items ) => {
                 const targets = items.filter( ( i ) => ! i.is_default && i.is_active && ! i.reassign_pending );
                 if ( ! targets.length ) return;
@@ -486,7 +483,6 @@ export default function List() {
             id:            'delete',
             label:         __( 'Delete', 'gratora-donation-platform' ),
             icon:          () => <TrashIcon size={ 16 } strokeWidth={ 1.75 } />,
-            isDestructive: true,
             isEligible:    ( item ) => ! item.is_default && ! item.reassign_pending,
             callback:      ( [ item ] ) => setDeleteTarget( item ),
         },
