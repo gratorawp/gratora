@@ -262,6 +262,24 @@ abstract class IntegrationTestCase extends WP_UnitTestCase
         return $tokens;
     }
 
+    // WordPress 7.2's kses writes attributes alphabetically and earlier releases keep their order, so patterns read this.
+    protected function sortedTags(string $html): string
+    {
+        $lines = [];
+        foreach ($this->tagTokens($html) as [$tag, $attributes]) {
+            if (str_starts_with($tag, '/')) {
+                continue;
+            }
+            $parts = [$tag];
+            foreach ($attributes as $name => $value) {
+                $parts[] = $value === true ? $name : $name . '="' . str_replace('"', '&quot;', (string) $value) . '"';
+            }
+            $lines[] = '<' . implode(' ', $parts) . '>';
+        }
+
+        return implode("\n", $lines);
+    }
+
     /**
      * Capture wp_mail invocations. Returns an `ArrayObject` so the closure and
      * the caller share the same instance - assertions against the returned

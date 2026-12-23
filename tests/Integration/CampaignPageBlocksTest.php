@@ -182,8 +182,8 @@ final class CampaignPageBlocksTest extends IntegrationTestCase
 
         $this->assertStringContainsString('gratora-block--progress', $html);
         $this->assertMatchesRegularExpression(
-            '/role="progressbar"[^>]*aria-valuenow="\d+"/',
-            $html
+            '/aria-valuenow="\d+"[^>]*role="progressbar"/',
+            $this->sortedTags($html)
         );
     }
 

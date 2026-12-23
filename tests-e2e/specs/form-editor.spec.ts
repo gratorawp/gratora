@@ -47,8 +47,8 @@ async function draftWithoutEmail(page: Page): Promise<void> {
 
 /** Takes the Email block off the canvas the way an author does. */
 async function removeEmail(page: Page): Promise<void> {
+    // Clicking the block's edge focuses the block itself, where Delete removes it. WordPress 7.2's Escape moves focus off it.
     await canvasBlock(page, 'email').click({ position: { x: 4, y: 4 } });
-    await page.keyboard.press('Escape');
     await page.keyboard.press('Delete');
     await expect(canvasBlock(page, 'email')).toHaveCount(0);
 }

@@ -49,8 +49,9 @@ final class BlockFormRenderTest extends IntegrationTestCase
 
         $html = do_shortcode('[gratora_donation_form slug="' . $created['slug'] . '"]');
 
-        $this->assertMatchesRegularExpression('/<input type="hidden"\s+name="amount_cents"\s+value="\d+"/', $html);
-        $this->assertMatchesRegularExpression('/<input type="hidden"\s+name="currency"\s+value="EUR"/', $html);
+        $tags = $this->sortedTags($html);
+        $this->assertMatchesRegularExpression('/<input name="amount_cents" type="hidden" value="\d+">/', $tags);
+        $this->assertMatchesRegularExpression('/<input name="currency" type="hidden" value="EUR">/', $tags);
         $this->assertStringContainsString('data-cents="1000"',  $html);
         $this->assertStringContainsString('data-cents="2500"',  $html);
         $this->assertStringContainsString('data-cents="5000"',  $html);
@@ -84,7 +85,7 @@ final class BlockFormRenderTest extends IntegrationTestCase
         // The SSR fallback (shown only without JS) must not submit: the form has
         // no action/method, so a real submit would GET the donor's inputs into
         // the URL. The Preact runtime swaps this out on mount.
-        $this->assertMatchesRegularExpression('/<button\s+type="button"\s+class="gratora-submit"\s+disabled>/', $html);
+        $this->assertMatchesRegularExpression('/<button class="gratora-submit" disabled type="button">/', $this->sortedTags($html));
         $this->assertStringContainsString('Donate', $html);
     }
 

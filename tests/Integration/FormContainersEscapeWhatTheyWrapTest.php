@@ -73,24 +73,25 @@ final class FormContainersEscapeWhatTheyWrapTest extends IntegrationTestCase
             'a container changed an element or attribute of a field it wraps'
         );
 
-        $this->assertMatchesRegularExpression('/<button[^>]*data-cents="1000"[^>]*role="radio"[^>]*aria-checked="true"/', $nested);
-        $this->assertMatchesRegularExpression('/<input[^>]*type="number"[^>]*step="0.01"[^>]*min="0.5"[^>]*inputmode="decimal"/', $nested);
-        $this->assertMatchesRegularExpression('/<input[^>]*type="hidden"[^>]*name="amount_cents"[^>]*value="1000"/', $nested);
-        $this->assertMatchesRegularExpression('/<select[^>]*name="custom\[shirt\]"[^>]*required/', $nested);
-        $this->assertMatchesRegularExpression('/<option[^>]*value="large"[^>]*selected/', $nested);
-        $this->assertMatchesRegularExpression('/<select[^>]*name="currency"[^>]*aria-label="Currency"/', $nested);
-        $this->assertMatchesRegularExpression('/<span[^>]*role="radiogroup"[^>]*aria-label="Currency"/', $nested);
-        $this->assertMatchesRegularExpression('/<textarea[^>]*name="note_to_org"[^>]*placeholder="[^"]+"[^>]*maxlength="5000"[^>]*required/', $nested);
-        $this->assertMatchesRegularExpression('/<fieldset[^>]*data-min="1"[^>]*data-max="2"/', $nested);
-        $this->assertMatchesRegularExpression('/<label[^>]*data-pct="2.9"[^>]*data-fixed="30"/', $nested);
-        $this->assertMatchesRegularExpression('/<input[^>]*name="custom\[code\]"[^>]*maxlength="8"[^>]*pattern="\[A-Z\]\{3\}\[0-9\]\+"/', $nested);
-        $this->assertMatchesRegularExpression('/<input[^>]*type="date"[^>]*min="2026-01-01"[^>]*max="2027-12-31"/', $nested);
-        $this->assertMatchesRegularExpression('/<input[^>]*type="checkbox"[^>]*name="custom\[posted\]"[^>]*checked/', $nested);
-        $this->assertMatchesRegularExpression('/<input[^>]*type="radio"[^>]*name="custom\[size\]"[^>]*checked[^>]*required/', $nested);
-        $this->assertMatchesRegularExpression('/<div[^>]*role="progressbar"[^>]*aria-valuemin="0"[^>]*aria-valuemax="100"[^>]*aria-valuenow="\d+"/', $nested);
-        $this->assertMatchesRegularExpression('/<div[^>]*tabindex="0"[^>]*role="region"[^>]*aria-label="[^"]+"/', $nested);
-        $this->assertMatchesRegularExpression('/<a[^>]*href="https:\/\/example.org\/privacy"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/', $nested);
-        $this->assertMatchesRegularExpression('/<button[^>]*type="button"[^>]*class="gratora-submit"[^>]*disabled/', $nested);
+        $tags = $this->sortedTags($nested);
+        $this->assertMatchesRegularExpression('/<button[^>]*aria-checked="true"[^>]*data-cents="1000"[^>]*role="radio"/', $tags);
+        $this->assertMatchesRegularExpression('/<input[^>]*inputmode="decimal"[^>]*min="0.5"[^>]*step="0.01"[^>]*type="number"/', $tags);
+        $this->assertMatchesRegularExpression('/<input[^>]*name="amount_cents"[^>]*type="hidden"[^>]*value="1000"/', $tags);
+        $this->assertMatchesRegularExpression('/<select[^>]*name="custom\[shirt\]"[^>]*required/', $tags);
+        $this->assertMatchesRegularExpression('/<option[^>]*selected[^>]*value="large"/', $tags);
+        $this->assertMatchesRegularExpression('/<select[^>]*aria-label="Currency"[^>]*name="currency"/', $tags);
+        $this->assertMatchesRegularExpression('/<span[^>]*aria-label="Currency"[^>]*role="radiogroup"/', $tags);
+        $this->assertMatchesRegularExpression('/<textarea[^>]*maxlength="5000"[^>]*name="note_to_org"[^>]*placeholder="[^"]+"[^>]*required/', $tags);
+        $this->assertMatchesRegularExpression('/<fieldset[^>]*data-max="2"[^>]*data-min="1"/', $tags);
+        $this->assertMatchesRegularExpression('/<label[^>]*data-fixed="30"[^>]*data-pct="2.9"/', $tags);
+        $this->assertMatchesRegularExpression('/<input[^>]*maxlength="8"[^>]*name="custom\[code\]"[^>]*pattern="\[A-Z\]\{3\}\[0-9\]\+"/', $tags);
+        $this->assertMatchesRegularExpression('/<input[^>]*max="2027-12-31"[^>]*min="2026-01-01"[^>]*type="date"/', $tags);
+        $this->assertMatchesRegularExpression('/<input[^>]*checked[^>]*name="custom\[posted\]"[^>]*type="checkbox"/', $tags);
+        $this->assertMatchesRegularExpression('/<input[^>]*checked[^>]*name="custom\[size\]"[^>]*required[^>]*type="radio"/', $tags);
+        $this->assertMatchesRegularExpression('/<div[^>]*aria-valuemax="100"[^>]*aria-valuemin="0"[^>]*aria-valuenow="\d+"[^>]*role="progressbar"/', $tags);
+        $this->assertMatchesRegularExpression('/<div[^>]*aria-label="[^"]+"[^>]*role="region"[^>]*tabindex="0"/', $tags);
+        $this->assertMatchesRegularExpression('/<a[^>]*href="https:\/\/example.org\/privacy"[^>]*rel="noopener noreferrer"[^>]*target="_blank"/', $tags);
+        $this->assertMatchesRegularExpression('/<button[^>]*class="gratora-submit"[^>]*disabled[^>]*type="button"/', $tags);
 
         $this->assertStringContainsString('background-color:rgba(12,34,56,0.5)', $nested, 'a Section colour must survive the containers around it');
         $this->assertStringContainsString('box-shadow:0 4px 12px rgba(0,0,0,0.1)', $nested);
