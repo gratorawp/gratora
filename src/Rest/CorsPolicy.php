@@ -29,15 +29,36 @@ final class CorsPolicy extends HookProvider
 {
     private const NAMESPACE = 'gratora/v1';
 
-    /** @since 1.0.0 */
-    protected function filters(): array
+    /** @unreleased Runs after WordPress sends its CORS headers, so foreign origins are no longer reflected */
+    protected function actions(): array
     {
         return [
-            // Core registers rest_send_cors_headers at load, so 10 lands after it
-            // and still ahead of the streaming callbacks controllers add mid-dispatch,
-            // which echo a body and flush the headers this would remove.
-            'rest_pre_serve_request' => ['stripForeignOrigin', 10, 3],
+            // WordPress adds rest_send_cors_headers on rest_api_init at 10.
+            'rest_api_init' => ['queueStrip', 11],
         ];
+    }
+
+    /** @since 1.2.8 */
+    public function register(): void
+    {
+        parent::register();
+
+        // A REST server built before this plugin booted has already fired rest_api_init.
+        if (did_action('rest_api_init')) {
+            $this->queueStrip();
+        }
+    }
+
+    /**
+     * Same priority as rest_send_cors_headers and added after it, so it runs
+     * after it, and still ahead of the streaming callbacks controllers add
+     * mid-dispatch, which echo a body and flush the headers this would remove.
+     *
+     * @unreleased
+     */
+    public function queueStrip(): void
+    {
+        add_filter('rest_pre_serve_request', [$this, 'stripForeignOrigin'], 10, 3);
     }
 
     /** @since 1.0.0 */
@@ -114,9 +135,9 @@ final class CorsPolicy extends HookProvider
     }
 
     /** @since 1.0.0 */
-    private function inNamespace(WP_REST_Request $request): bool
+    public function inNamespace(WP_REST_Request $request): bool
     {
-        $route = ltrim((string) $request->get_route(), '/');
+        $route = strtolower(ltrim((string) $request->get_route(), '/'));
 
         return $route === self::NAMESPACE || str_starts_with($route, self::NAMESPACE . '/');
     }

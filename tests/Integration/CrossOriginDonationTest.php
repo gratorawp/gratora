@@ -215,4 +215,50 @@ final class CrossOriginDonationTest extends IntegrationTestCase
             $this->assertSame('Origin', $policy->headersFor($origin)['Vary'] ?? null, $origin);
         }
     }
+
+    /**
+     * WordPress hooks its CORS sender on rest_api_init, after plugins load. A
+     * strip that runs before it has nothing to remove, and every origin is
+     * reflected with credentials, which is how 1.0.0 to 1.2.7 shipped.
+     */
+    public function test_the_strip_runs_after_wordpress_sends_its_cors_headers(): void
+    {
+        $GLOBALS['wp_rest_server'] = null;
+        rest_get_server();
+
+        $order = [];
+        foreach ($GLOBALS['wp_filter']['rest_pre_serve_request']->callbacks as $priority => $callbacks) {
+            foreach ($callbacks as $callback) {
+                $fn = $callback['function'];
+                if ($fn === 'rest_send_cors_headers') {
+                    $order[] = 'wordpress';
+                } elseif (is_array($fn) && $fn[0] instanceof CorsPolicy) {
+                    $order[] = 'strip';
+                }
+            }
+        }
+
+        $this->assertSame(['wordpress', 'strip'], $order);
+    }
+
+    /** WordPress matches routes ignoring case, so /GRATORA/v1 reaches the same handlers and must meet the same strip. */
+    public function test_the_namespace_in_another_case_is_stripped_too(): void
+    {
+        $request = new WP_REST_Request('GET', '/GRATORA/v1');
+        $this->assertSame(200, rest_do_request($request)->get_status(), 'fixture: WordPress serves the namespace in any case');
+
+        $this->assertTrue((new CorsPolicy())->inNamespace($request));
+    }
+
+    public function test_a_policy_that_boots_after_the_rest_server_exists_still_strips(): void
+    {
+        $GLOBALS['wp_rest_server'] = null;
+        rest_get_server();
+        $this->assertGreaterThan(0, did_action('rest_api_init'), 'fixture: the server fired rest_api_init');
+
+        $policy = new CorsPolicy();
+        $policy->register();
+
+        $this->assertSame(10, has_filter('rest_pre_serve_request', [$policy, 'stripForeignOrigin']));
+    }
 }
