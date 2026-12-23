@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Gratora - Donation and Fundraising Platform 1.2.6\n"
+"Project-Id-Version: Gratora - Donation and Fundraising Platform 1.2.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gratora-donation-platform\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-31T07:49:10+00:00\n"
+"POT-Creation-Date: 2026-12-23T17:29:32+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gratora-donation-platform\n"
@@ -41,7 +41,7 @@ msgid "Clear color"
 msgstr ""
 
 #: components/CountrySelect.js:30
-#: src/Forms/Shortcode/DonationFormShortcode.php:850
+#: src/Forms/Shortcode/DonationFormShortcode.php:847
 #: assets/admin/donors/DonorProfile.jsx:174
 #: assets/admin/forms/blocks/country/index.js:32
 #: assets/admin/forms/blocks/country/index.js:53
@@ -74,7 +74,8 @@ msgid "Replace"
 msgstr ""
 
 #: components/CoverImagePicker.js:71
-#: components/dataviews-filters/filter-summary.js:178
+#: @wordpress/dataviews/components/dataviews-filters/filter.js:140
+#: @wordpress/ui/form/primitives/combobox/chip-with-remove.js:15
 #: assets/admin/campaign-blocks/index.jsx:180
 #: assets/admin/campaigns/CoverImageCard.jsx:33
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:327
@@ -116,11 +117,13 @@ msgstr ""
 
 #: components/Dialog.js:53
 #: components/Drawer.js:56
-#: dataforms-layouts/panel/index.js:31
+#: @wordpress/dataviews/components/dataform-layouts/panel/dropdown.js:31
+#: @wordpress/ui/dialog/close-icon-button.js:21
+#: @wordpress/ui/drawer/close-icon-button.js:21
 #: src/Campaigns/Blocks/views/donate-button.php:49
-#: src/Forms/Shortcode/DonationFormShortcode.php:842
-#: assets/admin/campaigns/Detail.jsx:1566
-#: assets/admin/campaigns/List.jsx:476
+#: src/Forms/Shortcode/DonationFormShortcode.php:839
+#: assets/admin/campaigns/Detail.jsx:1565
+#: assets/admin/campaigns/List.jsx:475
 #: assets/admin/subscriptions/PlanDetailDialog.jsx:51
 #: assets/admin/tools/tabs/LogsTab.jsx:318
 #: assets/admin/_shared/recurring/PlanActions.jsx:260
@@ -171,6 +174,7 @@ msgstr ""
 
 #: components/Notice.js:31
 #: components/Toaster.js:84
+#: @wordpress/ui/notice/close-icon-button.js:12
 #: assets/admin/dashboard/widgets/NeedsAttention.jsx:73
 #: assets/admin/dashboard/widgets/NeedsAttention.jsx:74
 #: assets/donor-portal/index.jsx:460
@@ -191,12 +195,12 @@ msgstr ""
 #: components/StatusBadge.js:5
 #: src/Admin/SystemReport.php:352
 #: src/Recurring/PlanStatus.php:132
-#: assets/admin/addons/Addons.jsx:42
-#: assets/admin/campaigns/List.jsx:496
+#: assets/admin/addons/Addons.jsx:46
+#: assets/admin/campaigns/List.jsx:495
 #: assets/admin/donors/Insights.jsx:61
 #: assets/admin/funds/List.jsx:36
 #: assets/admin/funds/List.jsx:99
-#: assets/admin/funds/List.jsx:793
+#: assets/admin/funds/List.jsx:789
 #: assets/admin/_shared/format.js:33
 #: assets/admin/_shared/statuses.js:17
 #: assets/admin/_shared/statuses.js:38
@@ -274,7 +278,7 @@ msgstr ""
 
 #: styling/StylePreview.js:138
 #: assets/admin/campaigns/Detail.jsx:1111
-#: assets/admin/donors/index.jsx:627
+#: assets/admin/donors/index.jsx:625
 #: assets/admin/donors/Insights.jsx:240
 msgid "No donors yet"
 msgstr ""
@@ -284,8 +288,8 @@ msgid "ends"
 msgstr ""
 
 #: styling/TokenEditor.js:122
-#: components/dataviews-filters/filter-summary.js:178
-#: components/dataviews-filters/reset-filters.js:32
+#: @wordpress/dataviews/components/dataviews-filters/filter.js:140
+#: @wordpress/dataviews/components/dataviews-filters/reset-filters.js:22
 #: assets/admin/settings/panels/CurrencyPanel.jsx:196
 msgid "Reset"
 msgstr ""
@@ -305,7 +309,7 @@ msgstr ""
 #: src/Exports/DonorExporter.php:165
 #: src/Forms/Blocks/views/email.php:8
 #: src/Forms/FormService.php:61
-#: src/Forms/Shortcode/DonationFormShortcode.php:767
+#: src/Forms/Shortcode/DonationFormShortcode.php:764
 #: src/Foundation/Transfer/CsvImporter.php:39
 #: assets/admin/donations/detail/helpers.js:32
 #: assets/admin/donors/DonorProfile.jsx:145
@@ -414,16 +418,19 @@ msgid "Previous"
 msgstr ""
 
 #: widgets/SectionBar.js:7
+#: @wordpress/dataviews/components/dataform-controls/date.js:18
 #: src/Reports/CampaignReportBuilder.php:120
 msgid "Today"
 msgstr ""
 
 #: widgets/SectionBar.js:10
+#: @wordpress/dataviews/components/dataform-controls/date.js:49
 #: src/Reports/CampaignReportBuilder.php:121
 msgid "Last 7 days"
 msgstr ""
 
 #: widgets/SectionBar.js:13
+#: @wordpress/dataviews/components/dataform-controls/date.js:57
 #: src/Reports/CampaignReportBuilder.php:122
 msgid "Last 30 days"
 msgstr ""
@@ -468,7 +475,7 @@ msgid "Same period last year"
 msgstr ""
 
 #: widgets/Widget.js:31
-#: assets/admin/forms/blocks/donation-amount/index.js:168
+#: assets/admin/forms/blocks/donation-amount/index.js:189
 msgid "Drag to reorder"
 msgstr ""
 
@@ -488,44 +495,197 @@ msgstr ""
 msgid "Hide widget"
 msgstr ""
 
-#: components/dataviews-bulk-actions/index.js:85
-msgid "Deselect all"
+#: @wordpress/dataviews/components/dataform-controls/color.js:16
+msgid "Open color picker"
 msgstr ""
 
-#: components/dataviews-bulk-actions/index.js:85
-msgid "Select all"
+#: @wordpress/dataviews/components/dataform-controls/date.js:23
+msgid "Yesterday"
 msgstr ""
 
-#. translators: %d: number of items.
-#: components/dataviews-bulk-actions/index.js:142
+#: @wordpress/dataviews/components/dataform-controls/date.js:31
+msgid "Past week"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:39
+msgid "Past month"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:65
+msgid "Month to date"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:73
+msgid "Last year"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:81
+msgid "Year to date"
+msgstr ""
+
+#. translators: %s: Field label.
+#: @wordpress/dataviews/components/dataform-controls/date.js:220
+#: @wordpress/dataviews/components/dataform-controls/date.js:385
+#: @wordpress/dataviews/components/dataform-controls/datetime.js:87
+#: @wordpress/ui/form/primitives/control-with-error/control-with-error.js:17
 #, js-format
-msgid "%d Item selected"
-msgid_plural "%d Items selected"
+msgid "%s (Required)"
+msgstr ""
+
+#. translators: %s: Field label.
+#: @wordpress/dataviews/components/dataform-controls/date.js:225
+#: @wordpress/dataviews/components/dataform-controls/date.js:390
+#: @wordpress/dataviews/components/dataform-controls/datetime.js:92
+#: @wordpress/ui/form/primitives/control-with-error/control-with-error.js:20
+#, js-format
+msgid "%s (Optional)"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:268
+#: @wordpress/dataviews/components/dataform-controls/date.js:433
+#: assets/admin/settings/panels/BrandPanel.jsx:81
+msgid "Custom"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:274
+#: src/Donors/Portal/views/annual-statement.php:31
+#: src/Forms/Blocks/views/date.php:11
+#: src/Foundation/Transfer/CsvImporter.php:53
+#: src/Receipts/resources/views/donor-tax-statement.php:75
+#: src/Receipts/resources/views/generic.php:200
+#: assets/admin/donations/detail/cards/RelatedDonationsCard.jsx:16
+#: assets/admin/forms/blocks/date/index.js:26
+#: assets/admin/forms/blocks/date/index.js:79
+#: assets/admin/forms/blocks/date/index.js:102
+msgid "Date"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:444
+#: @wordpress/dataviews/components/dataform-controls/time.js:32
+#: assets/admin/donations/List.jsx:624
+#: assets/admin/tools/tabs/ExportTab.jsx:173
+#: assets/admin/tools/tabs/ExportTab.jsx:237
+#: assets/admin/tools/tabs/ExportTab.jsx:275
+msgid "From"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:455
+#: @wordpress/dataviews/components/dataform-controls/time.js:42
+#: assets/admin/donations/List.jsx:631
+#: assets/admin/tools/tabs/ExportTab.jsx:182
+#: assets/admin/tools/tabs/ExportTab.jsx:247
+#: assets/admin/tools/tabs/ExportTab.jsx:284
+msgid "To"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/datetime.js:108
+msgid "Date time"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/password.js:32
+msgid "Hide password"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/password.js:32
+msgid "Show password"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/time.js:25
+msgid "The end time must be later than the start time."
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/get-timezone-description.js:17
+msgid "Coordinated Universal Time"
+msgstr ""
+
+#. translators: %s: timezone detail, e.g. "CEST", "(CEST) Europe/Madrid" or "UTC+3".
+#: @wordpress/dataviews/components/dataform-controls/utils/get-timezone-description.js:21
+#, js-format
+msgid "Timezone: %s"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:13
+msgid "Days"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:17
+msgid "Weeks"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:21
+msgid "Months"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:25
+msgid "Years"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:31
+msgid "Days ago"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:35
+msgid "Weeks ago"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:39
+msgid "Months ago"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:43
+msgid "Years ago"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:100
+msgid "Unit"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/validated-number.js:19
+msgid "The max. value must be greater than the min. value."
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/validated-number.js:24
+msgid "Min."
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-controls/utils/validated-number.js:31
+msgid "Max."
+msgstr ""
+
+#: @wordpress/dataviews/components/dataform-layouts/details/index.js:59
+msgid "More details"
+msgstr ""
+
+#. translators: %d: Number of fields that need attention
+#: @wordpress/dataviews/components/dataform-layouts/get-validation-message.js:23
+#, js-format
+msgid "%d field needs attention"
+msgid_plural "%d fields need attention"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %d: number of items.
-#: components/dataviews-bulk-actions/index.js:143
-#, js-format
-msgid "%d Item"
-msgid_plural "%d Items"
-msgstr[0] ""
-msgstr[1] ""
+#: @wordpress/dataviews/components/dataform-layouts/normalize-form.js:42
+#: @wordpress/dataviews/components/dataform-layouts/normalize-form.js:47
+msgid "Apply"
+msgstr ""
 
-#: components/dataviews-bulk-actions/index.js:173
+#: @wordpress/dataviews/components/dataform-layouts/normalize-form.js:43
+#: @wordpress/dataviews/components/dataform-layouts/normalize-form.js:48
+#: @wordpress/dataviews/components/dataviews-bulk-actions/index.js:97
+#: @wordpress/ui/alert-dialog/popup.js:20
 #: src/Admin/views/deactivation-dialog.php:78
-#: src/Forms/Shortcode/DonationFormShortcode.php:823
+#: src/Forms/Shortcode/DonationFormShortcode.php:820
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:177
 #: assets/admin/campaigns/Detail.jsx:411
-#: assets/admin/campaigns/Detail.jsx:1857
+#: assets/admin/campaigns/Detail.jsx:1856
 #: assets/admin/donations/Detail.jsx:372
 #: assets/admin/donations/detail/RefundDialog.jsx:128
 #: assets/admin/donations/RecordDonationDrawer.jsx:184
 #: assets/admin/donors/DonorProfile.jsx:130
 #: assets/admin/donors/profile/tabs/ConsentTab.jsx:65
 #: assets/admin/forms/Editor.jsx:719
-#: assets/admin/funds/List.jsx:689
-#: assets/admin/funds/List.jsx:863
+#: assets/admin/funds/List.jsx:685
+#: assets/admin/funds/List.jsx:859
 #: assets/admin/settings/panels/EmailPanel.jsx:264
 #: assets/admin/settings/panels/PayPalKeysCard.jsx:239
 #: assets/admin/settings/panels/PayPalKeysCard.jsx:283
@@ -536,371 +696,839 @@ msgstr[1] ""
 msgid "Cancel"
 msgstr ""
 
-#: components/dataviews-filters/add-filter.js:76
-#: components/dataviews-filters/index.js:74
-#: dataviews-layouts/table/column-header-menu.js:124
-msgid "Add filter"
-msgstr ""
-
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is any: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:39
+#. translators: %s: Field name.
+#: @wordpress/dataviews/components/dataform-layouts/panel/summary-button.js:46
 #, js-format
-msgid "<Name>%1$s is any: </Name><Value>%2$s</Value>"
+msgctxt "field"
+msgid "Edit %s (has errors)"
 msgstr ""
 
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is none: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:43
+#. translators: %s: Field name.
+#: @wordpress/dataviews/components/dataform-layouts/panel/summary-button.js:50
 #, js-format
-msgid "<Name>%1$s is none: </Name><Value>%2$s</Value>"
+msgctxt "field"
+msgid "Edit %s"
 msgstr ""
 
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is all: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:47
-#, js-format
-msgid "<Name>%1$s is all: </Name><Value>%2$s</Value>"
+#: @wordpress/dataviews/components/dataviews-bulk-actions/index.js:39
+#: @wordpress/dataviews/components/dataviews-bulk-actions/index.js:54
+#: @wordpress/dataviews/components/dataviews-picker-footer/index.js:28
+#: @wordpress/dataviews/components/dataviews-picker-footer/index.js:40
+msgid "Deselect all"
 msgstr ""
 
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is not all: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:51
-#, js-format
-msgid "<Name>%1$s is not all: </Name><Value>%2$s</Value>"
+#: @wordpress/dataviews/components/dataviews-bulk-actions/index.js:54
+#: @wordpress/dataviews/components/dataviews-bulk-actions/index.js:136
+#: @wordpress/dataviews/components/dataviews-picker-footer/index.js:40
+msgid "Select all"
 msgstr ""
 
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is: Admin".
-#: components/dataviews-filters/filter-summary.js:55
-#, js-format
-msgid "<Name>%1$s is: </Name><Value>%2$s</Value>"
-msgstr ""
-
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is not: Admin".
-#: components/dataviews-filters/filter-summary.js:59
-#, js-format
-msgid "<Name>%1$s is not: </Name><Value>%2$s</Value>"
-msgstr ""
-
-#. translators: 1: Filter name e.g.: "Unknown status for Author".
-#: components/dataviews-filters/filter-summary.js:62
-#, js-format
-msgid "Unknown status for %1$s"
-msgstr ""
-
-#: components/dataviews-filters/filter-summary.js:83
-msgid "Conditions"
-msgstr ""
-
-#. translators: 1: Filter name.
-#: components/dataviews-filters/filter-summary.js:152
-#, js-format
-msgid "Filter by: %1$s"
-msgstr ""
-
-#: components/dataviews-filters/index.js:79
-msgctxt "verb"
-msgid "Filter"
-msgstr ""
-
-#. translators: List of items for a filter. 1: Filter name. e.g.: "List of: Author".
-#: components/dataviews-filters/search-widget.js:83
-#, js-format
-msgid "List of: %1$s"
-msgstr ""
-
-#: components/dataviews-filters/search-widget.js:178
-#: components/dataviews-filters/search-widget.js:180
-msgid "Search items"
-msgstr ""
-
-#: components/dataviews-filters/search-widget.js:183
-#: components/dataviews-search/index.js:41
-msgid "Search"
-msgstr ""
-
-#: components/dataviews-filters/search-widget.js:220
-msgid "No results found"
-msgstr ""
-
-#: components/dataviews-item-actions/index.js:164
-#: dataviews-layouts/list/index.js:161
-#: dataviews-layouts/table/index.js:283
+#: @wordpress/dataviews/components/dataviews-bulk-actions/index.js:155
+#: @wordpress/dataviews/components/dataviews-item-actions/index.js:114
+#: @wordpress/dataviews/components/dataviews-layouts/list/index.js:126
+#: @wordpress/dataviews/components/dataviews-layouts/table/index.js:342
 #: assets/admin/donations/detail/rail/ActionsCard.jsx:35
 msgid "Actions"
 msgstr ""
 
-#. translators: Current page number in total number of pages
-#: components/dataviews-pagination/index.js:35
-#: components/dataviews-pagination/index.js:40
+#: @wordpress/dataviews/components/dataviews-filters/add-filter.js:41
+#: @wordpress/dataviews/components/dataviews-filters/toggle.js:19
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:87
+msgid "Add filter"
+msgstr ""
+
+#. translators: 1: Filter name e.g.: "Unknown status for Author".
+#: @wordpress/dataviews/components/dataviews-filters/filter.js:21
 #, js-format
-msgid "Page %1$s of %2$s"
+msgid "Unknown status for %1$s"
 msgstr ""
 
-#. translators: 1: Current page number, 2: Total number of pages.
-#: components/dataviews-pagination/index.js:50
-#: components/dataviews-pagination/index.js:67
+#: @wordpress/dataviews/components/dataviews-filters/filter.js:74
+msgid "Conditions"
+msgstr ""
+
+#. translators: 1: Filter name.
+#: @wordpress/dataviews/components/dataviews-filters/filter.js:182
 #, js-format
-msgctxt "paging"
-msgid "<div>Page</div>%1$s<div>of %2$s</div>"
+msgid "Filter by: %1$s"
 msgstr ""
 
-#: components/dataviews-pagination/index.js:55
-#: components/dataviews-pagination/index.js:78
-msgid "Current page"
+#. translators: List of items for a filter. 1: Filter name. e.g.: "List of: Author".
+#: @wordpress/dataviews/components/dataviews-filters/search-widget.js:46
+#, js-format
+msgid "List of: %1$s"
 msgstr ""
 
-#: components/dataviews-pagination/index.js:79
-#: components/dataviews-pagination/index.js:105
-msgid "Previous page"
+#: @wordpress/dataviews/components/dataviews-filters/search-widget.js:125
+msgid "Search items"
 msgstr ""
 
-#: components/dataviews-pagination/index.js:91
-#: components/dataviews-pagination/index.js:117
-msgid "Next page"
+#: @wordpress/dataviews/components/dataviews-filters/search-widget.js:129
+#: @wordpress/dataviews/components/dataviews-search/index.js:28
+#: @wordpress/ui/form/primitives/search-input/search-input.js:31
+#: @wordpress/ui/form/primitives/search-input/search-input.js:48
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:33
+#: @wordpress/ui/form/primitives/searchable-select/searchable-select.js:29
+msgid "Search"
 msgstr ""
 
-#: components/dataviews-selection-checkbox/index.js:25
+#: @wordpress/dataviews/components/dataviews-filters/search-widget.js:160
+msgid "No results found"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-filters/search-widget.js:175
+msgid "No elements found"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-filters/toggle.js:24
+msgctxt "verb"
+msgid "Filter"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layout/index.js:10
+msgid "No results"
+msgstr ""
+
+#. translators: %s: The label of the field e.g. "Status".
+#: @wordpress/dataviews/components/dataviews-layouts/activity/activity-group.js:7
+#, js-format
+msgid "%s: <groupName />"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/grid/composite-grid.js:57
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-primary.js:12
+msgid "Navigate to item"
+msgstr ""
+
+#. translators: %d: The row number in the grid
+#: @wordpress/dataviews/components/dataviews-layouts/grid/composite-grid.js:262
+#, js-format
+msgid "Row %d"
+msgstr ""
+
+#. translators: 1: The label of the field e.g. "Date". 2: The value of the field, e.g.: "May 2022".
+#. translators: 1: donor email or name, 2: what the add-on warned about.
+#. translators: 1: Stripe mode, test or live. 2: verification state.
+#: @wordpress/dataviews/components/dataviews-layouts/grid/index.js:74
+#: @wordpress/dataviews/components/dataviews-layouts/list/index.js:323
+#: @wordpress/dataviews/components/dataviews-layouts/picker-activity/index.js:119
+#: @wordpress/dataviews/components/dataviews-layouts/picker-grid/index.js:139
+#: @wordpress/dataviews/components/dataviews-layouts/picker-table/index.js:238
+#: @wordpress/dataviews/components/dataviews-layouts/table/index.js:355
+#: assets/admin/donors/index.jsx:119
+#: assets/admin/settings/panels/StripeKeysCard.jsx:332
+#, js-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/grid/preview-size-picker.js:65
+#: @wordpress/dataviews/components/dataviews-layouts/utils/preview-size-picker.js:49
+msgid "Preview size"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:17
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:53
+msgid "Table"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:24
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:45
+msgid "Grid"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:31
+#: assets/admin/campaign-blocks/index.jsx:592
+#: assets/admin/donors/index.jsx:709
+msgid "List"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:38
+#: @wordpress/dataviews/components/dataviews-layouts/index.js:61
+#: src/Donors/Privacy/WordPressPrivacy.php:129
+#: assets/admin/donors/profile/Tabs.jsx:13
+msgid "Activity"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/picker-grid/index.js:35
+#: @wordpress/dataviews/components/dataviews-selection-checkbox/index.js:13
 msgid "(no title)"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:54
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:103
+msgid "Move left"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:118
+msgid "Move right"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:120
+msgid "Insert left"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:136
+msgid "Insert right"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:161
+msgid "Hide column"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/utils/density-picker.js:11
+msgid "Density"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/utils/density-picker.js:26
+msgctxt "Density option for DataView layout"
+msgid "Comfortable"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/utils/density-picker.js:30
+msgctxt "Density option for DataView layout"
+msgid "Balanced"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/utils/density-picker.js:34
+msgctxt "Density option for DataView layout"
+msgid "Compact"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-layouts/utils/media-fit-control.js:13
+msgid "Original aspect ratio"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:44
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:100
+msgid "Current page"
+msgstr ""
+
+#. translators: 1: current page number. 2: total number of pages.
+#. translators: 1: current page, 2: total pages
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:61
+#: assets/admin/donors/Insights.jsx:442
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: 1: Current page number, 2: Total number of pages.
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:75
+#, js-format
+msgctxt "paging"
+msgid "<div>Page</div>%1$s<div>of %2$d</div>"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:131
+msgid "Previous page"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:143
+msgid "Next page"
+msgstr ""
+
+#. translators: %s: The title of the item.
+#: @wordpress/dataviews/components/dataviews-selection-checkbox/index.js:12
+#, js-format
+msgid "Select %s"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-truncated-value/index.js:54
+msgid "Show less"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-truncated-value/index.js:54
+msgid "Show more"
+msgstr ""
+
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:27
 #: assets/admin/campaign-blocks/index.jsx:589
 #: assets/admin/forms/blocks/radio/index.js:63
 #: assets/admin/forms/Editor.jsx:1403
 msgid "Layout"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:113
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:73
 #: assets/admin/campaign-blocks/index.jsx:806
 msgid "Sort by"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:147
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:97
 msgid "Order"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:184
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:128
 msgid "Items per page"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:227
-#: components/dataviews-view-config/index.js:411
-#: assets/admin/forms/Editor.jsx:823
-#: assets/admin/settings/panels/CurrencyPanel.jsx:358
-#: assets/admin/settings/panels/EmailPanel.jsx:295
-#: assets/admin/tools/tabs/CsvImportCard.jsx:220
-msgid "Preview"
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:159
+msgid "Reset view"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:314
-msgid "This field can't be moved up"
-msgstr ""
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:315
-#, js-format
-msgid "Move %s up"
-msgstr ""
-
-#: components/dataviews-view-config/index.js:322
-msgid "This field can't be moved down"
-msgstr ""
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:323
-#, js-format
-msgid "Move %s down"
-msgstr ""
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:336
-#, js-format
-msgctxt "field"
-msgid "Hide %s"
-msgstr ""
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:337
-#, js-format
-msgctxt "field"
-msgid "Show %s"
-msgstr ""
-
-#: components/dataviews-view-config/index.js:502
-#: assets/admin/forms/blocks/hidden/index.js:71
-msgid "Hidden"
-msgstr ""
-
-#: components/dataviews-view-config/index.js:582
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:179
 msgctxt "View is used as a noun"
 msgid "View options"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:595
-#: assets/admin/campaigns/Detail.jsx:1593
-#: assets/admin/campaigns/Detail.jsx:1619
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:201
+#: assets/admin/campaigns/Detail.jsx:1592
+#: assets/admin/campaigns/Detail.jsx:1618
 msgid "Appearance"
 msgstr ""
 
-#: components/dataviews-view-config/index.js:602
+#: @wordpress/dataviews/components/dataviews-view-config/properties-section.js:63
 msgid "Properties"
 msgstr ""
 
-#: constants.js:22
-msgid "Is"
-msgstr ""
-
-#: constants.js:26
-msgid "Is not"
-msgstr ""
-
-#: constants.js:30
-msgid "Is any"
-msgstr ""
-
-#: constants.js:34
-msgid "Is none"
-msgstr ""
-
-#: constants.js:38
-msgid "Is all"
-msgstr ""
-
-#: constants.js:42
-msgid "Is not all"
-msgstr ""
-
-#: constants.js:55
+#: @wordpress/dataviews/constants.js:36
 msgid "Sort ascending"
 msgstr ""
 
-#: constants.js:56
+#: @wordpress/dataviews/constants.js:37
 msgid "Sort descending"
 msgstr ""
 
-#: dataform-controls/select.js:38
-msgid "Select item"
+#: @wordpress/dataviews/field-types/array.js:25
+msgid "Value must be an array."
 msgstr ""
 
-#. translators: %s: Field name.
-#: dataforms-layouts/panel/index.js:99
+#: @wordpress/dataviews/field-types/array.js:26
+msgid "Every value must be a string."
+msgstr ""
+
+#: @wordpress/dataviews/field-types/boolean.js:9
+msgid "True"
+msgstr ""
+
+#: @wordpress/dataviews/field-types/boolean.js:10
+msgid "False"
+msgstr ""
+
+#: @wordpress/dataviews/field-types/boolean.js:19
+msgid "Value must be true, false, or undefined"
+msgstr ""
+
+#: @wordpress/dataviews/field-types/color.js:42
+msgid "Value must be a valid color."
+msgstr ""
+
+#: @wordpress/dataviews/field-types/email.js:19
+msgid "Value must be a valid email address."
+msgstr ""
+
+#: @wordpress/dataviews/field-types/integer.js:30
+msgid "Value must be an integer."
+msgstr ""
+
+#: @wordpress/dataviews/field-types/number.js:33
+msgid "Value must be a number."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:91
+msgid "Could not validate elements."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:102
+#: @wordpress/dataviews/hooks/use-form-validity.js:194
+msgid "Value must be one of the elements."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:112
+msgid "Unknown error when running elements validation asynchronously."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:145
+msgid "Validation could not be processed."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:152
+msgid "Unknown error when running custom validation asynchronously."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:174
+msgid "Value does not match the required pattern."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:178
+msgid "Value is below the minimum."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:182
+msgid "Value is above the maximum."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:186
+msgid "Value is too short."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:190
+msgid "Value is too long."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:206
+msgid "Unknown error when running custom validation."
+msgstr ""
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:221
+#: @wordpress/dataviews/hooks/use-form-validity.js:228
+msgid "Validating…"
+msgstr ""
+
+#. translators: %s: Action label. Use the ellipsis and spacing appropriate for your language.
+#: @wordpress/dataviews/utils/get-action-label.js:10
 #, js-format
-msgctxt "field"
-msgid "Edit %s"
+msgctxt "menu item requiring further input"
+msgid "%s…"
 msgstr ""
 
-#: dataviews-layouts/grid/index.js:81
-msgid "Navigate to item"
+#. translators: %s: formatted number of items.
+#: @wordpress/dataviews/utils/get-footer-message.js:15
+#, js-format
+msgid "%s item selected"
+msgid_plural "%s items selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: formatted number of items.
+#: @wordpress/dataviews/utils/get-footer-message.js:20
+#, js-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %1$s: formatted number of items. %2$s: formatted total number of items.
+#: @wordpress/dataviews/utils/get-footer-message.js:25
+#, js-format
+msgid "%1$s of %2$s item"
+msgid_plural "%1$s of %2$s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:49
+msgid "Is none of"
 msgstr ""
 
-#: dataviews-layouts/grid/index.js:247
-#: dataviews-layouts/list/index.js:334
-#: dataviews-layouts/table/index.js:313
-msgid "No results"
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author is none of: Admin, Editor".
+#: @wordpress/dataviews/utils/operators.js:55
+#, js-format
+msgid "<Name>%1$s is none of: </Name><Value>%2$s</Value>"
 msgstr ""
 
-#: dataviews-layouts/grid/preview-size-picker.js:100
-msgid "Preview size"
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:71
+msgid "Includes"
 msgstr ""
 
-#: dataviews-layouts/index.js:18
-#: dataviews-layouts/index.js:25
-msgid "Table"
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author is any: Admin, Editor".
+#: @wordpress/dataviews/utils/operators.js:77
+#, js-format
+msgid "<Name>%1$s includes: </Name><Value>%2$s</Value>"
 msgstr ""
 
-#: dataviews-layouts/index.js:24
-#: dataviews-layouts/index.js:32
-msgid "Grid"
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:96
+msgid "Includes all"
 msgstr ""
 
-#: dataviews-layouts/index.js:30
-#: dataviews-layouts/index.js:39
-#: assets/admin/campaign-blocks/index.jsx:592
-#: assets/admin/donors/index.jsx:711
-msgid "List"
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author includes all: Admin, Editor".
+#: @wordpress/dataviews/utils/operators.js:102
+#, js-format
+msgid "<Name>%1$s includes all: </Name><Value>%2$s</Value>"
 msgstr ""
 
-#: dataviews-layouts/table/column-header-menu.js:141
-msgid "Move left"
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:120
+msgid "Between (inc)"
 msgstr ""
 
-#: dataviews-layouts/table/column-header-menu.js:156
-msgid "Move right"
+#. translators: 1: Filter name (e.g. "Item count"). 2: Filter value min. 3: Filter value max. e.g.: "Item count between (inc): 10 and 180".
+#: @wordpress/dataviews/utils/operators.js:126
+#, js-format
+msgid "<Name>%1$s between (inc): </Name><Value>%2$s and %3$s</Value>"
 msgstr ""
 
-#: dataviews-layouts/table/column-header-menu.js:170
-msgid "Hide column"
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:146
+msgid "In the past"
 msgstr ""
 
-#: dataviews-layouts/table/density-picker.js:19
-msgid "Density"
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "7 days"): "Date is in the past: 7 days".
+#: @wordpress/dataviews/utils/operators.js:152
+#, js-format
+msgid "<Name>%1$s is in the past: </Name><Value>%2$s</Value>"
 msgstr ""
 
-#: dataviews-layouts/table/density-picker.js:33
-msgctxt "Density option for DataView layout"
-msgid "Comfortable"
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:166
+msgid "Over"
 msgstr ""
 
-#: dataviews-layouts/table/density-picker.js:36
-msgctxt "Density option for DataView layout"
-msgid "Balanced"
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "7 days"): "Date is over: 7 days".
+#: @wordpress/dataviews/utils/operators.js:172
+#, js-format
+msgid "<Name>%1$s is over: </Name><Value>%2$s</Value>"
 msgstr ""
 
-#: dataviews-layouts/table/density-picker.js:39
-msgctxt "Density option for DataView layout"
-msgid "Compact"
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:185
+msgid "Is"
 msgstr ""
 
-#: components/complementary-area/index.js:137
-#: components/complementary-area/index.js:173
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author is: Admin".
+#: @wordpress/dataviews/utils/operators.js:191
+#: @wordpress/dataviews/utils/operators.js:430
+#, js-format
+msgid "<Name>%1$s is: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:202
+msgid "Is not"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author is not: Admin".
+#: @wordpress/dataviews/utils/operators.js:208
+#: @wordpress/dataviews/utils/operators.js:449
+#, js-format
+msgid "<Name>%1$s is not: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:219
+msgid "Less than"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is less than: 10".
+#: @wordpress/dataviews/utils/operators.js:225
+#, js-format
+msgid "<Name>%1$s is less than: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:237
+msgid "Greater than"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is greater than: 10".
+#: @wordpress/dataviews/utils/operators.js:243
+#, js-format
+msgid "<Name>%1$s is greater than: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:255
+msgid "Less than or equal"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is less than or equal to: 10".
+#: @wordpress/dataviews/utils/operators.js:261
+#, js-format
+msgid "<Name>%1$s is less than or equal to: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:273
+msgid "Greater than or equal"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is greater than or equal to: 10".
+#: @wordpress/dataviews/utils/operators.js:279
+#, js-format
+msgid "<Name>%1$s is greater than or equal to: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:291
+msgid "Before"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is before: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:297
+#, js-format
+msgid "<Name>%1$s is before: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:310
+msgid "After"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is after: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:316
+#, js-format
+msgid "<Name>%1$s is after: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:329
+msgid "Before (inc)"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is on or before: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:335
+#, js-format
+msgid "<Name>%1$s is on or before: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:348
+msgid "After (inc)"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is on or after: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:354
+#, js-format
+msgid "<Name>%1$s is on or after: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:367
+msgid "Contains"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Title"). 2: Filter value (e.g. "Hello"): "Title contains: Hello".
+#: @wordpress/dataviews/utils/operators.js:373
+#, js-format
+msgid "<Name>%1$s contains: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:386
+msgid "Doesn't contain"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Title"). 2: Filter value (e.g. "Hello"): "Title doesn't contain: Hello".
+#: @wordpress/dataviews/utils/operators.js:392
+#, js-format
+msgid "<Name>%1$s doesn't contain: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:405
+msgid "Starts with"
+msgstr ""
+
+#. translators: 1: Filter name (e.g. "Title"). 2: Filter value (e.g. "Hello"): "Title starts with: Hello".
+#: @wordpress/dataviews/utils/operators.js:411
+#, js-format
+msgid "<Name>%1$s starts with: </Name><Value>%2$s</Value>"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:424
+msgid "On"
+msgstr ""
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:443
+msgid "Not on"
+msgstr ""
+
+#: @wordpress/interface/components/complementary-area/index.js:137
 msgid "Close plugin"
 msgstr ""
 
-#: components/complementary-area/index.js:253
-#: components/complementary-area/index.js:328
+#: @wordpress/interface/components/complementary-area/index.js:253
 msgid "Unpin from toolbar"
 msgstr ""
 
-#: components/complementary-area/index.js:253
-#: components/complementary-area/index.js:329
+#: @wordpress/interface/components/complementary-area/index.js:253
 msgid "Pin to toolbar"
 msgstr ""
 
 #. translators: accessibility text for the top bar landmark region.
-#: components/interface-skeleton/index.js:92
-#: components/interface-skeleton/index.js:102
+#: @wordpress/interface/components/interface-skeleton/index.js:92
 msgctxt "header landmark area"
 msgid "Header"
 msgstr ""
 
 #. translators: accessibility text for the content landmark region.
-#: components/interface-skeleton/index.js:94
-#: components/interface-skeleton/index.js:104
+#: @wordpress/interface/components/interface-skeleton/index.js:94
 msgid "Content"
 msgstr ""
 
 #. translators: accessibility text for the secondary sidebar landmark region.
-#: components/interface-skeleton/index.js:96
-#: components/interface-skeleton/index.js:106
+#: @wordpress/interface/components/interface-skeleton/index.js:96
 msgid "Block Library"
 msgstr ""
 
 #. translators: accessibility text for the settings landmark region.
-#: components/interface-skeleton/index.js:98
-#: components/interface-skeleton/index.js:108
+#: @wordpress/interface/components/interface-skeleton/index.js:98
 msgctxt "settings landmark area"
 msgid "Settings"
 msgstr ""
 
 #. translators: accessibility text for the publish landmark region.
-#: components/interface-skeleton/index.js:100
-#: components/interface-skeleton/index.js:110
+#: @wordpress/interface/components/interface-skeleton/index.js:100
 #: assets/admin/forms/Editor.jsx:944
 #: assets/admin/forms/Editor.jsx:946
 msgid "Publish"
 msgstr ""
 
 #. translators: accessibility text for the footer landmark region.
-#: components/interface-skeleton/index.js:102
-#: components/interface-skeleton/index.js:112
+#: @wordpress/interface/components/interface-skeleton/index.js:102
 msgid "Footer"
+msgstr ""
+
+#: @wordpress/ui/alert-dialog/popup.js:20
+#: assets/admin/_shared/recurring/planColumns.jsx:111
+msgid "OK"
+msgstr ""
+
+#: @wordpress/ui/breadcrumb/root.js:109
+msgid "Breadcrumbs"
+msgstr ""
+
+#. translators: %d: number of breadcrumb ancestors hidden in the overflow menu.
+#: @wordpress/ui/breadcrumb/root.js:289
+#, js-format
+msgid "Show %d hidden breadcrumb item"
+msgid_plural "Show %d hidden breadcrumb items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: @wordpress/ui/button/button.js:19
+msgid "Loading"
+msgstr ""
+
+#. translators: 1: Calendar type. 2: Current month and year.
+#: @wordpress/ui/calendar/utils/components.js:49
+#, js-format
+msgid "%1$s, %2$s"
+msgstr ""
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:92
+msgid "Date calendar"
+msgstr ""
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:92
+msgid "Date range calendar"
+msgstr ""
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:95
+msgid "Navigation bar"
+msgstr ""
+
+#. translators: %s is the full date (e.g. "Monday, April 29, 2025")
+#: @wordpress/ui/calendar/utils/use-localization-props.js:111
+#: @wordpress/ui/calendar/utils/use-localization-props.js:135
+#, js-format
+msgid "Today, %s"
+msgstr ""
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:117
+msgid "Next month"
+msgstr ""
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:119
+msgid "Previous month"
+msgstr ""
+
+#. translators: %s is the full date (e.g. "Monday, April 29, 2025")
+#: @wordpress/ui/calendar/utils/use-localization-props.js:130
+#, js-format
+msgid "Today, %s, selected"
+msgstr ""
+
+#. translators: %s is the full date (e.g. "Monday, April 29, 2025")
+#: @wordpress/ui/calendar/utils/use-localization-props.js:140
+#, js-format
+msgid "%s, selected"
+msgstr ""
+
+#: @wordpress/ui/form/primitives/autocomplete/clear.js:8
+#: @wordpress/ui/form/primitives/combobox/clear.js:8
+#: src/Admin/views/deactivation-dialog.php:28
+#: assets/admin/donations/List.jsx:644
+msgid "Clear"
+msgstr ""
+
+#: @wordpress/ui/form/primitives/combobox/chip-with-remove.js:46
+msgid "Press Backspace or Delete to remove."
+msgstr ""
+
+#: @wordpress/ui/form/primitives/combobox/trigger.js:12
+#: @wordpress/ui/form/primitives/select/trigger.js:12
+msgid "Select"
+msgstr ""
+
+#: @wordpress/ui/form/primitives/field/details.js:24
+msgid "More details follow the field."
+msgstr ""
+
+#: @wordpress/ui/form/primitives/fieldset/details.js:39
+msgid "More details follow."
+msgstr ""
+
+#: @wordpress/ui/form/primitives/search-input/search-input.js:57
+msgid "Clear search"
+msgstr ""
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:17
+msgid "Selected items"
+msgstr ""
+
+#. translators: 1: number of selected items. 2: arrow key name ("Left Arrow" or "Right Arrow").
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:23
+#, js-format
+msgid "%1$d item selected. From the start of the input, press %2$s to move to the selected item."
+msgid_plural "%1$d items selected. From the start of the input, press %2$s to move to the selected items."
+msgstr[0] ""
+msgstr[1] ""
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:25
+msgid "Right Arrow"
+msgstr ""
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:25
+msgid "Left Arrow"
+msgstr ""
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:33
+#: @wordpress/ui/form/primitives/searchable-select/searchable-select.js:29
+msgid "No results found."
+msgstr ""
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:33
+msgid "Clear all"
+msgstr ""
+
+#. translators: accessibility text
+#: @wordpress/ui/item/link-row.js:56
+#: @wordpress/ui/link/link.js:35
+#: @wordpress/ui/menu/link-item.js:21
+#: assets/admin/addons/Addons.jsx:107
+#: assets/admin/addons/Addons.jsx:122
+#: assets/admin/addons/Addons.jsx:153
+#: assets/admin/addons/Addons.jsx:194
+#: assets/admin/dashboard/FirstRunCard.jsx:13
+#: assets/admin/_shared/components/NewTabLink.jsx:9
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: @wordpress/ui/progress/root.js:24
+msgid "In progress"
+msgstr ""
+
+#: @wordpress/ui/utils/item-popup/loading-indicator.js:11
+#: assets/admin/donors/Insights.jsx:422
+#: assets/admin/settings/panels/NumberingPanel.jsx:306
+#: assets/admin/settings/panels/RolesPanel.jsx:38
+#: assets/admin/tools/tabs/SystemInfoTab.jsx:46
+#: assets/donor-portal/index.jsx:426
+#: assets/donor-portal/index.jsx:812
+#: assets/donor-portal/index.jsx:893
+#: assets/donor-portal/index.jsx:1426
+#: assets/donor-portal/index.jsx:1472
+#: assets/donor-portal/index.jsx:1898
+#: assets/donor-portal/index.jsx:2017
+msgid "Loading…"
+msgstr ""
+
+#. translators: %s: keyboard shortcut.
+#: @wordpress/ui/utils/keyboard-shortcut.js:33
+#, js-format
+msgid "Keyboard shortcut: %s"
 msgstr ""
 
 #. Plugin Name of the plugin
@@ -943,25 +1571,25 @@ msgstr ""
 msgid "If you like %1$s please leave us a %2$s rating. Thanks in advance!"
 msgstr ""
 
-#: src/Admin/AdminGlobals.php:47
+#: src/Admin/AdminGlobals.php:48
 #: src/Campaigns/DefaultCampaignTypeHandler.php:19
-#: assets/admin/campaigns/Detail.jsx:1839
+#: assets/admin/campaigns/Detail.jsx:1838
 #: assets/admin/_shared/components/FormTemplatePicker.jsx:21
 msgid "Standard"
 msgstr ""
 
 #: src/Admin/AdminMenu.php:43
 #: src/Onboarding/Onboarding.php:174
-#: assets/admin/addons/Addons.jsx:164
-#: assets/admin/campaigns/List.jsx:374
+#: assets/admin/addons/Addons.jsx:168
+#: assets/admin/campaigns/List.jsx:373
 #: assets/admin/donations/detail/Header.jsx:21
-#: assets/admin/donations/List.jsx:615
-#: assets/admin/donations/Trash.jsx:256
-#: assets/admin/donors/index.jsx:590
+#: assets/admin/donations/List.jsx:613
+#: assets/admin/donations/Trash.jsx:252
+#: assets/admin/donors/index.jsx:588
 #: assets/admin/donors/profile/Header.jsx:46
-#: assets/admin/funds/List.jsx:498
+#: assets/admin/funds/List.jsx:494
 #: assets/admin/settings/Settings.jsx:301
-#: assets/admin/subscriptions/List.jsx:983
+#: assets/admin/subscriptions/List.jsx:979
 #: assets/admin/tools/Tools.jsx:62
 msgid "Fundraising"
 msgstr ""
@@ -1031,17 +1659,17 @@ msgstr ""
 #: src/Admin/Pages/AddonsPage.php:50
 #: src/Admin/SystemReport.php:44
 #: src/Admin/SystemReport.php:102
-#: assets/admin/addons/Addons.jsx:166
-#: assets/admin/addons/Addons.jsx:171
-#: assets/admin/addons/Addons.jsx:205
+#: assets/admin/addons/Addons.jsx:170
+#: assets/admin/addons/Addons.jsx:175
+#: assets/admin/addons/Addons.jsx:209
 msgid "Add-ons"
 msgstr ""
 
 #: src/Admin/Pages/CampaignsPage.php:28
 #: src/Rest/Admin/ToolsController.php:1313
 #: assets/admin/campaigns/Detail.jsx:436
-#: assets/admin/campaigns/List.jsx:376
-#: assets/admin/campaigns/List.jsx:380
+#: assets/admin/campaigns/List.jsx:375
+#: assets/admin/campaigns/List.jsx:379
 #: assets/admin/tools/tabs/MaintenanceTab.jsx:14
 msgid "Campaigns"
 msgstr ""
@@ -1060,14 +1688,14 @@ msgstr ""
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:21
 #: assets/admin/campaigns/Detail.jsx:790
 #: assets/admin/campaigns/List.jsx:219
-#: assets/admin/campaigns/List.jsx:509
+#: assets/admin/campaigns/List.jsx:508
 #: assets/admin/campaigns/widgets/DistributionHistogram.jsx:104
 #: assets/admin/dashboard/widgets/KpiRow.jsx:39
 #: assets/admin/dashboard/widgets/QuickActions.jsx:63
 #: assets/admin/donations/detail/Header.jsx:23
-#: assets/admin/donations/List.jsx:617
-#: assets/admin/donations/List.jsx:621
-#: assets/admin/donations/Trash.jsx:258
+#: assets/admin/donations/List.jsx:615
+#: assets/admin/donations/List.jsx:619
+#: assets/admin/donations/Trash.jsx:254
 #: assets/admin/donations/ViewSwitch.jsx:55
 #: assets/admin/donors/index.jsx:376
 #: assets/admin/donors/Insights.jsx:207
@@ -1090,8 +1718,8 @@ msgstr ""
 #: assets/admin/campaigns/List.jsx:229
 #: assets/admin/dashboard/widgets/KpiRow.jsx:47
 #: assets/admin/dashboard/widgets/QuickActions.jsx:66
-#: assets/admin/donors/index.jsx:592
-#: assets/admin/donors/index.jsx:596
+#: assets/admin/donors/index.jsx:590
+#: assets/admin/donors/index.jsx:594
 #: assets/admin/donors/Insights.jsx:117
 #: assets/admin/donors/Insights.jsx:482
 #: assets/admin/donors/profile/Header.jsx:48
@@ -1104,7 +1732,7 @@ msgstr ""
 #: src/Admin/Pages/FormsPage.php:74
 #: src/Rest/Admin/ToolsController.php:1314
 #: assets/admin/campaigns/Detail.jsx:486
-#: assets/admin/campaigns/Detail.jsx:1510
+#: assets/admin/campaigns/Detail.jsx:1509
 #: assets/admin/campaigns/List.jsx:239
 #: assets/admin/forms/Editor.jsx:863
 #: assets/admin/tools/tabs/MaintenanceTab.jsx:15
@@ -1113,8 +1741,8 @@ msgstr ""
 
 #: src/Admin/Pages/FundsPage.php:27
 #: src/Rest/Admin/ToolsController.php:1312
+#: assets/admin/funds/List.jsx:496
 #: assets/admin/funds/List.jsx:500
-#: assets/admin/funds/List.jsx:504
 #: assets/admin/tools/tabs/MaintenanceTab.jsx:13
 msgid "Funds"
 msgstr ""
@@ -1131,8 +1759,8 @@ msgid "Settings"
 msgstr ""
 
 #: src/Admin/Pages/SubscriptionsPage.php:27
+#: assets/admin/subscriptions/List.jsx:981
 #: assets/admin/subscriptions/List.jsx:985
-#: assets/admin/subscriptions/List.jsx:989
 msgid "Subscriptions"
 msgstr ""
 
@@ -1444,11 +2072,6 @@ msgstr ""
 msgid "Optional"
 msgstr ""
 
-#: src/Admin/views/deactivation-dialog.php:28
-#: assets/admin/donations/List.jsx:646
-msgid "Clear"
-msgstr ""
-
 #: src/Admin/views/deactivation-dialog.php:44
 msgid "If you pick one, it is sent to gratora.net when you deactivate, together with what you type, the versions of Gratora, WordPress and PHP, how long ago Gratora was first switched on and how far setup got. It does not include this site's address or name, or anyone's email address."
 msgstr ""
@@ -1498,7 +2121,7 @@ msgstr ""
 #: src/Admin/views/deactivation-dialog.php:81
 #: src/Admin/views/deactivation-dialog.php:85
 #: assets/admin/funds/List.jsx:450
-#: assets/admin/funds/List.jsx:898
+#: assets/admin/funds/List.jsx:894
 msgid "Deactivate"
 msgstr ""
 
@@ -1617,16 +2240,16 @@ msgid "Title"
 msgstr ""
 
 #: src/Campaigns/Blocks/CampaignBindings.php:49
-#: assets/admin/campaigns/Detail.jsx:1962
+#: assets/admin/campaigns/Detail.jsx:1961
 msgid "Short description"
 msgstr ""
 
 #: src/Campaigns/Blocks/CampaignBindings.php:50
 #: assets/admin/campaigns/CoverImageCard.jsx:76
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:318
+#: assets/admin/campaigns/Detail.jsx:1610
 #: assets/admin/campaigns/Detail.jsx:1611
-#: assets/admin/campaigns/Detail.jsx:1612
-#: assets/admin/campaigns/Detail.jsx:1990
+#: assets/admin/campaigns/Detail.jsx:1989
 msgid "Cover image"
 msgstr ""
 
@@ -1640,8 +2263,8 @@ msgstr ""
 
 #: src/Campaigns/Blocks/CampaignBindings.php:53
 #: assets/admin/campaigns/List.jsx:200
-#: assets/admin/campaigns/List.jsx:500
-#: assets/admin/donations/List.jsx:817
+#: assets/admin/campaigns/List.jsx:499
+#: assets/admin/donations/List.jsx:815
 #: assets/admin/funds/List.jsx:342
 msgid "Raised"
 msgstr ""
@@ -1649,10 +2272,10 @@ msgstr ""
 #: src/Campaigns/Blocks/CampaignBindings.php:54
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:248
 #: assets/admin/campaigns/Detail.jsx:1362
-#: assets/admin/campaigns/Detail.jsx:1592
+#: assets/admin/campaigns/Detail.jsx:1591
+#: assets/admin/campaigns/Detail.jsx:1615
 #: assets/admin/campaigns/Detail.jsx:1616
 #: assets/admin/campaigns/Detail.jsx:1617
-#: assets/admin/campaigns/Detail.jsx:1618
 #: assets/admin/campaigns/List.jsx:210
 #: assets/admin/forms/blocks/goal/index.js:110
 #: assets/admin/forms/blocks/goal/index.js:212
@@ -1678,7 +2301,7 @@ msgstr ""
 #. translators: %s: number of donations
 #: src/Campaigns/Blocks/CampaignGridBlock.php:41
 #: src/Campaigns/Blocks/views/top-donors.php:62
-#: assets/admin/donations/List.jsx:651
+#: assets/admin/donations/List.jsx:649
 #: assets/admin/_shared/components/GoalBar.jsx:31
 #, php-format,js-format
 msgid "%s donation"
@@ -1688,7 +2311,7 @@ msgstr[1] ""
 
 #. translators: %s: number of donors
 #: src/Campaigns/Blocks/CampaignGridBlock.php:46
-#: assets/admin/donors/index.jsx:600
+#: assets/admin/donors/index.jsx:598
 #: assets/admin/_shared/components/GoalBar.jsx:30
 #, php-format,js-format
 msgid "%s donor"
@@ -1762,9 +2385,9 @@ msgstr ""
 
 #: src/Campaigns/Blocks/DonateButtonBlock.php:87
 #: src/Forms/Blocks/SubmitButtonBlock.php:36
-#: src/Forms/Shortcode/DonationFormShortcode.php:788
-#: src/Forms/Shortcode/DonationFormShortcode.php:1403
-#: src/Forms/Shortcode/DonationFormShortcode.php:1560
+#: src/Forms/Shortcode/DonationFormShortcode.php:785
+#: src/Forms/Shortcode/DonationFormShortcode.php:1400
+#: src/Forms/Shortcode/DonationFormShortcode.php:1557
 #: assets/admin/campaign-blocks/index.jsx:496
 #: assets/admin/forms/blocks/submit-button/index.js:56
 msgid "Donate now"
@@ -1845,7 +2468,7 @@ msgstr ""
 #: src/Donors/DonorMetricsService.php:184
 #: src/Donors/DonorMetricsService.php:709
 #: src/Donors/DonorMetricsService.php:750
-#: src/Forms/Shortcode/DonationFormShortcode.php:776
+#: src/Forms/Shortcode/DonationFormShortcode.php:773
 #: src/Receipts/resources/views/generic.php:203
 #: src/Reports/TaxStatementBuilder.php:69
 #: assets/admin/donations/detail/Header.jsx:16
@@ -1985,7 +2608,7 @@ msgstr ""
 #: src/Campaigns/CampaignStatMetrics.php:34
 #: assets/admin/campaign-blocks/index.jsx:267
 #: assets/admin/campaigns/Detail.jsx:786
-#: assets/admin/campaigns/Detail.jsx:1585
+#: assets/admin/campaigns/Detail.jsx:1584
 #: assets/admin/dashboard/widgets/KpiRow.jsx:31
 msgid "Amount raised"
 msgstr ""
@@ -2491,7 +3114,7 @@ msgid "Focus + elevation"
 msgstr ""
 
 #: src/Core/Activator.php:62
-#: assets/admin/campaigns/Detail.jsx:1591
+#: assets/admin/campaigns/Detail.jsx:1590
 #: assets/admin/forms/Editor.jsx:1232
 #: assets/admin/_shared/components/CampaignTemplatePicker.jsx:12
 msgid "General"
@@ -2623,8 +3246,8 @@ msgid "Too many recent attempts for this email. Please try again later."
 msgstr ""
 
 #. translators: %s: minimum donation amount formatted
-#: src/Donations/AntiSpamGuard.php:655
-#: src/Forms/Shortcode/DonationFormShortcode.php:862
+#: src/Donations/AntiSpamGuard.php:661
+#: src/Forms/Shortcode/DonationFormShortcode.php:859
 #, php-format
 msgid "Minimum donation is %s."
 msgstr ""
@@ -2880,18 +3503,6 @@ msgstr ""
 msgid "Issued to %s"
 msgstr ""
 
-#: src/Donors/Portal/views/annual-statement.php:31
-#: src/Forms/Blocks/views/date.php:11
-#: src/Foundation/Transfer/CsvImporter.php:53
-#: src/Receipts/resources/views/donor-tax-statement.php:75
-#: src/Receipts/resources/views/generic.php:200
-#: assets/admin/donations/detail/cards/RelatedDonationsCard.jsx:16
-#: assets/admin/forms/blocks/date/index.js:26
-#: assets/admin/forms/blocks/date/index.js:79
-#: assets/admin/forms/blocks/date/index.js:102
-msgid "Date"
-msgstr ""
-
 #: src/Donors/Portal/views/annual-statement.php:32
 #: src/Donors/Privacy/WordPressPrivacy.php:226
 #: src/Receipts/resources/views/donor-tax-statement.php:76
@@ -2906,7 +3517,7 @@ msgstr ""
 
 #: src/Donors/Portal/views/annual-statement.php:33
 #: src/Forms/Blocks/views/currency-switcher.php:14
-#: src/Forms/Shortcode/DonationFormShortcode.php:837
+#: src/Forms/Shortcode/DonationFormShortcode.php:834
 #: src/Foundation/Transfer/CsvImporter.php:52
 #: src/Rest/Admin/DonationsController.php:2051
 #: assets/admin/forms/blocks/currency-switcher/index.js:167
@@ -2922,7 +3533,7 @@ msgstr ""
 #: src/Donors/Privacy/WordPressPrivacy.php:294
 #: src/Forms/Blocks/views/donation-summary.php:13
 #: src/Forms/FormService.php:59
-#: src/Forms/Shortcode/DonationFormShortcode.php:770
+#: src/Forms/Shortcode/DonationFormShortcode.php:767
 #: src/Foundation/Transfer/CsvImporter.php:51
 #: src/Receipts/resources/views/donor-tax-statement.php:77
 #: src/Receipts/resources/views/generic.php:231
@@ -2950,9 +3561,9 @@ msgstr ""
 #. translators: %s: currency code
 #: src/Donors/Portal/views/annual-statement.php:52
 #: src/Forms/Blocks/views/donation-summary.php:17
-#: src/Forms/Shortcode/DonationFormShortcode.php:773
+#: src/Forms/Shortcode/DonationFormShortcode.php:770
 #: src/Receipts/resources/views/generic.php:254
-#: assets/admin/campaigns/List.jsx:492
+#: assets/admin/campaigns/List.jsx:491
 #: assets/admin/donors/Insights.jsx:208
 #: assets/admin/forms/blocks/donation-summary/index.js:22
 msgid "Total"
@@ -2978,11 +3589,6 @@ msgstr ""
 msgid "Receipts"
 msgstr ""
 
-#: src/Donors/Privacy/WordPressPrivacy.php:129
-#: assets/admin/donors/profile/Tabs.jsx:13
-msgid "Activity"
-msgstr ""
-
 #: src/Donors/Privacy/WordPressPrivacy.php:138
 #: assets/admin/settings/Settings.jsx:65
 #: assets/donor-portal/index.jsx:531
@@ -3001,7 +3607,7 @@ msgstr ""
 #: src/Exports/DonorExporter.php:163
 #: src/Forms/Blocks/views/name.php:11
 #: src/Forms/FormSubmissionValidator.php:246
-#: src/Forms/Shortcode/DonationFormShortcode.php:765
+#: src/Forms/Shortcode/DonationFormShortcode.php:762
 #: src/Foundation/Transfer/CsvImporter.php:40
 #: assets/admin/donations/RecordDonationDrawer.jsx:224
 #: assets/admin/donors/DonorProfile.jsx:161
@@ -3017,7 +3623,7 @@ msgstr ""
 #: src/Exports/DonorExporter.php:164
 #: src/Forms/Blocks/views/name.php:12
 #: src/Forms/FormSubmissionValidator.php:249
-#: src/Forms/Shortcode/DonationFormShortcode.php:766
+#: src/Forms/Shortcode/DonationFormShortcode.php:763
 #: src/Foundation/Transfer/CsvImporter.php:41
 #: assets/admin/donations/RecordDonationDrawer.jsx:227
 #: assets/admin/donors/DonorProfile.jsx:165
@@ -3040,7 +3646,7 @@ msgstr ""
 #: src/Exports/DonorExporter.php:166
 #: src/Forms/Blocks/views/phone.php:8
 #: src/Forms/FormSubmissionValidator.php:266
-#: src/Forms/Shortcode/DonationFormShortcode.php:827
+#: src/Forms/Shortcode/DonationFormShortcode.php:824
 #: src/Foundation/Transfer/CsvImporter.php:44
 #: assets/admin/donors/DonorProfile.jsx:206
 #: assets/admin/forms/blocks/phone/index.js:20
@@ -3068,8 +3674,8 @@ msgstr ""
 #: src/Forms/Blocks/views/country.php:8
 #: src/Forms/FormSubmissionValidator.php:272
 #: src/Forms/FormSubmissionValidator.php:383
-#: src/Forms/Shortcode/DonationFormShortcode.php:768
-#: src/Forms/Shortcode/DonationFormShortcode.php:833
+#: src/Forms/Shortcode/DonationFormShortcode.php:765
+#: src/Forms/Shortcode/DonationFormShortcode.php:830
 #: src/Rest/Admin/DonationsController.php:2063
 #: assets/admin/donors/DonorProfile.jsx:169
 #: assets/admin/donors/index.jsx:348
@@ -3119,7 +3725,7 @@ msgstr ""
 #: src/Foundation/Transfer/CsvImporter.php:54
 #: src/Rest/Admin/DonationsController.php:2049
 #: assets/admin/campaigns/Detail.jsx:1344
-#: assets/admin/campaigns/Detail.jsx:2010
+#: assets/admin/campaigns/Detail.jsx:2009
 #: assets/admin/campaigns/List.jsx:193
 #: assets/admin/donations/detail/cards/RefundsCard.jsx:38
 #: assets/admin/donations/detail/cards/RelatedDonationsCard.jsx:18
@@ -3137,7 +3743,7 @@ msgstr ""
 #: src/Donors/Privacy/WordPressPrivacy.php:230
 #: src/Donors/Privacy/WordPressPrivacy.php:244
 #: src/Forms/Blocks/views/payment-gateways.php:9
-#: src/Forms/Shortcode/DonationFormShortcode.php:777
+#: src/Forms/Shortcode/DonationFormShortcode.php:774
 #: assets/admin/donations/detail/cards/OverviewCard.jsx:40
 #: assets/admin/forms/blocks/donation-summary/index.js:21
 #: assets/admin/forms/blocks/payment-gateways/index.js:117
@@ -3147,7 +3753,7 @@ msgstr ""
 #: src/Donors/Privacy/WordPressPrivacy.php:231
 #: assets/admin/donations/detail/helpers.js:9
 #: assets/admin/donations/format.js:10
-#: assets/admin/donations/List.jsx:812
+#: assets/admin/donations/List.jsx:810
 #: assets/admin/donors/profile/helpers.js:19
 #: assets/admin/donors/profile/tabs/DonationsTab.jsx:15
 #: assets/admin/_shared/statuses.js:26
@@ -3259,10 +3865,10 @@ msgid "Event"
 msgstr ""
 
 #: src/Exports/DonorExporter.php:170
-#: assets/admin/campaigns/Detail.jsx:1837
+#: assets/admin/campaigns/Detail.jsx:1836
 #: assets/admin/donors/DonorProfile.jsx:194
 #: assets/admin/funds/List.jsx:330
-#: assets/admin/funds/List.jsx:721
+#: assets/admin/funds/List.jsx:717
 msgid "Type"
 msgstr ""
 
@@ -3304,15 +3910,15 @@ msgid "Hide my name from the public list of donors"
 msgstr ""
 
 #: src/Forms/Blocks/CommentBlock.php:32
-#: src/Forms/Shortcode/DonationFormShortcode.php:824
-#: src/Forms/Shortcode/DonationFormShortcode.php:1192
+#: src/Forms/Shortcode/DonationFormShortcode.php:821
+#: src/Forms/Shortcode/DonationFormShortcode.php:1189
 #: assets/admin/forms/blocks/comment/index.js:19
 #: assets/admin/forms/blocks/comment/index.js:31
 msgid "Add a message"
 msgstr ""
 
 #: src/Forms/Blocks/CommentBlock.php:33
-#: src/Forms/Shortcode/DonationFormShortcode.php:1193
+#: src/Forms/Shortcode/DonationFormShortcode.php:1190
 #: assets/admin/forms/blocks/comment/index.js:20
 #: assets/admin/forms/blocks/comment/index.js:38
 msgid "Anything you want to share?"
@@ -3362,7 +3968,7 @@ msgid "Mailing address"
 msgstr ""
 
 #: src/Forms/Blocks/views/address.php:24
-#: src/Forms/Shortcode/DonationFormShortcode.php:828
+#: src/Forms/Shortcode/DonationFormShortcode.php:825
 #: assets/admin/donors/DonorProfile.jsx:222
 #: assets/admin/forms/blocks/address/index.js:79
 #: assets/admin/forms/blocks/address/index.js:218
@@ -3370,7 +3976,7 @@ msgid "Address line 1"
 msgstr ""
 
 #: src/Forms/Blocks/views/address.php:25
-#: src/Forms/Shortcode/DonationFormShortcode.php:829
+#: src/Forms/Shortcode/DonationFormShortcode.php:826
 #: assets/admin/forms/blocks/address/index.js:102
 #: assets/admin/forms/blocks/address/index.js:219
 msgid "Apartment, suite, etc."
@@ -3378,7 +3984,7 @@ msgstr ""
 
 #: src/Forms/Blocks/views/address.php:26
 #: src/Forms/FormSubmissionValidator.php:380
-#: src/Forms/Shortcode/DonationFormShortcode.php:830
+#: src/Forms/Shortcode/DonationFormShortcode.php:827
 #: src/Foundation/Transfer/CsvImporter.php:47
 #: assets/admin/donors/DonorProfile.jsx:242
 #: assets/admin/forms/blocks/address/index.js:119
@@ -3388,7 +3994,7 @@ msgid "City"
 msgstr ""
 
 #: src/Forms/Blocks/views/address.php:27
-#: src/Forms/Shortcode/DonationFormShortcode.php:831
+#: src/Forms/Shortcode/DonationFormShortcode.php:828
 #: assets/admin/forms/blocks/address/index.js:143
 #: assets/admin/forms/blocks/address/index.js:223
 msgid "State / region"
@@ -3396,7 +4002,7 @@ msgstr ""
 
 #: src/Forms/Blocks/views/address.php:28
 #: src/Forms/FormSubmissionValidator.php:382
-#: src/Forms/Shortcode/DonationFormShortcode.php:832
+#: src/Forms/Shortcode/DonationFormShortcode.php:829
 #: assets/admin/donors/DonorProfile.jsx:260
 #: assets/admin/forms/blocks/address/index.js:167
 #: assets/admin/forms/blocks/address/index.js:228
@@ -3410,7 +4016,7 @@ msgid "How can we stay in touch?"
 msgstr ""
 
 #: src/Forms/Blocks/views/consent.php:36
-#: src/Forms/Shortcode/DonationFormShortcode.php:843
+#: src/Forms/Shortcode/DonationFormShortcode.php:840
 #: assets/admin/forms/blocks/checkbox/index.js:53
 #: assets/admin/forms/blocks/comment/index.js:43
 #: assets/admin/forms/blocks/country/index.js:36
@@ -3425,13 +4031,13 @@ msgid "Required"
 msgstr ""
 
 #: src/Forms/Blocks/views/donation-amount.php:12
-#: src/Forms/Shortcode/DonationFormShortcode.php:762
+#: src/Forms/Shortcode/DonationFormShortcode.php:759
 msgid "Choose an amount"
 msgstr ""
 
 #: src/Forms/Blocks/views/donation-amount.php:40
-#: src/Forms/Shortcode/DonationFormShortcode.php:763
-#: assets/admin/forms/blocks/donation-amount/index.js:271
+#: src/Forms/Shortcode/DonationFormShortcode.php:760
+#: assets/admin/forms/blocks/donation-amount/index.js:309
 msgid "Custom amount"
 msgstr ""
 
@@ -3446,7 +4052,7 @@ msgid "Direct my donation to"
 msgstr ""
 
 #: src/Forms/Blocks/views/fund-picker.php:12
-#: src/Forms/Shortcode/DonationFormShortcode.php:834
+#: src/Forms/Shortcode/DonationFormShortcode.php:831
 #: assets/admin/forms/blocks/fund-picker/index.js:59
 #: assets/admin/forms/blocks/fund-picker/index.js:186
 #: assets/admin/forms/blocks/fund-picker/index.js:263
@@ -3492,7 +4098,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: src/Forms/Blocks/views/number-input.php:13
-#: src/Forms/Shortcode/DonationFormShortcode.php:835
+#: src/Forms/Shortcode/DonationFormShortcode.php:832
 msgid "Number"
 msgstr ""
 
@@ -3502,14 +4108,14 @@ msgid "Make this recurring"
 msgstr ""
 
 #: src/Forms/Blocks/views/terms.php:10
-#: src/Forms/Shortcode/DonationFormShortcode.php:855
+#: src/Forms/Shortcode/DonationFormShortcode.php:852
 #: assets/admin/forms/blocks/terms/index.js:20
 #: assets/admin/forms/blocks/terms/index.js:30
 msgid "I agree to the terms"
 msgstr ""
 
 #: src/Forms/Blocks/views/terms.php:11
-#: src/Forms/Shortcode/DonationFormShortcode.php:856
+#: src/Forms/Shortcode/DonationFormShortcode.php:853
 #: assets/admin/forms/blocks/terms/index.js:53
 #: assets/admin/forms/blocks/terms/index.js:78
 msgid "Read the terms"
@@ -3621,7 +4227,7 @@ msgstr ""
 
 #: src/Forms/FormReadinessService.php:340
 #: src/Forms/FormReadinessService.php:356
-#: src/Forms/Shortcode/DonationFormShortcode.php:1859
+#: src/Forms/Shortcode/DonationFormShortcode.php:1856
 msgid "Open this form"
 msgstr ""
 
@@ -3727,7 +4333,7 @@ msgstr ""
 #: assets/admin/donors/index.jsx:302
 #: assets/admin/forms/blocks/name/index.js:21
 #: assets/admin/forms/blocks/name/index.js:93
-#: assets/admin/funds/List.jsx:704
+#: assets/admin/funds/List.jsx:700
 msgid "Name"
 msgstr ""
 
@@ -4003,8 +4609,8 @@ msgstr ""
 
 #. translators: {fee} becomes the fee in the donor's currency, e.g. $1.75. Keep {fee} as written.
 #: src/Forms/FormTemplates.php:206
-#: src/Forms/Shortcode/DonationFormShortcode.php:839
-#: src/Forms/Shortcode/DonationFormShortcode.php:1211
+#: src/Forms/Shortcode/DonationFormShortcode.php:836
+#: src/Forms/Shortcode/DonationFormShortcode.php:1208
 #: assets/admin/forms/blocks/cover-fees/index.js:36
 #: assets/admin/forms/blocks/cover-fees/index.js:93
 msgid "Add {fee} to cover processing fees"
@@ -4040,7 +4646,7 @@ msgid "Your donation"
 msgstr ""
 
 #: src/Forms/FormTemplates.php:271
-#: src/Forms/Shortcode/DonationFormShortcode.php:764
+#: src/Forms/Shortcode/DonationFormShortcode.php:761
 msgid "Your details"
 msgstr ""
 
@@ -4134,7 +4740,7 @@ msgstr ""
 #: src/Forms/FormTemplates.php:391
 #: src/Rest/Admin/DonationsController.php:2062
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:293
-#: assets/admin/campaigns/Detail.jsx:2337
+#: assets/admin/campaigns/Detail.jsx:2336
 #: assets/admin/donations/detail/cards/OverviewCard.jsx:66
 #: assets/admin/donations/RecordDonationDrawer.jsx:287
 #: assets/admin/funds/List.jsx:302
@@ -4197,159 +4803,159 @@ msgstr ""
 msgid "Thanks for your donation. A receipt is on the way to your inbox."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:769
+#: src/Forms/Shortcode/DonationFormShortcode.php:766
 msgid "Review your donation"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:771
+#: src/Forms/Shortcode/DonationFormShortcode.php:768
 msgid "Donation frequency"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:772
+#: src/Forms/Shortcode/DonationFormShortcode.php:769
 msgid "Processing fee"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:774
+#: src/Forms/Shortcode/DonationFormShortcode.php:771
 msgid "Manage your giving"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:775
+#: src/Forms/Shortcode/DonationFormShortcode.php:772
 #: assets/donor-portal/index.jsx:595
 msgid "Check your email"
 msgstr ""
 
 #. translators: %s: the selected currency code, e.g. INR.
-#: src/Forms/Shortcode/DonationFormShortcode.php:779
+#: src/Forms/Shortcode/DonationFormShortcode.php:776
 #, php-format
 msgid "No payment method here accepts %s. Choose another currency to continue."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:780
+#: src/Forms/Shortcode/DonationFormShortcode.php:777
 msgid "No payment method here can take a recurring donation. Choose a one-time donation to continue."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:784
+#: src/Forms/Shortcode/DonationFormShortcode.php:781
 msgid "Online donations are unavailable right now. Please try again later."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:785
+#: src/Forms/Shortcode/DonationFormShortcode.php:782
 msgid "Test mode is on. No real payment is taken and this donation is excluded from reporting."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:786
+#: src/Forms/Shortcode/DonationFormShortcode.php:783
 #: assets/admin/forms/blocks/steps/index.js:73
 #: assets/admin/onboarding/Onboarding.jsx:320
 msgid "Back"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:787
+#: src/Forms/Shortcode/DonationFormShortcode.php:784
 #: assets/admin/forms/blocks/steps/index.js:84
 #: assets/admin/settings/panels/ReceiptsPanel.jsx:82
 #: assets/donor-portal/index.jsx:1189
 msgid "Continue"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:789
+#: src/Forms/Shortcode/DonationFormShortcode.php:786
 msgid "Processing…"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:790
+#: src/Forms/Shortcode/DonationFormShortcode.php:787
 msgid "Thank you for your donation!"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:791
+#: src/Forms/Shortcode/DonationFormShortcode.php:788
 msgid "Your donation is pending"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:792
+#: src/Forms/Shortcode/DonationFormShortcode.php:789
 msgid "Thank you. We have emailed you instructions to complete your payment."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:802
+#: src/Forms/Shortcode/DonationFormShortcode.php:799
 msgid "Thank you, your donation is on its way"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:803
+#: src/Forms/Shortcode/DonationFormShortcode.php:800
 msgid "Your payment is being processed. This can take a few working days, and we will email you once it completes."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:804
+#: src/Forms/Shortcode/DonationFormShortcode.php:801
 msgid "Donate again"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:805
+#: src/Forms/Shortcode/DonationFormShortcode.php:802
 msgid "Sorry, something went wrong. Please try again."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:811
+#: src/Forms/Shortcode/DonationFormShortcode.php:808
 msgid "Your payment was not completed, so nothing has been charged. Please try again when you are ready."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:816
+#: src/Forms/Shortcode/DonationFormShortcode.php:813
 msgid "We could not confirm your payment"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:817
+#: src/Forms/Shortcode/DonationFormShortcode.php:814
 msgid "We could not check on your payment, and your bank may still have taken it. Please do not pay again yet. Check again in a moment, or contact us with your reference and we will look it up."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:818
+#: src/Forms/Shortcode/DonationFormShortcode.php:815
 #: assets/admin/settings/panels/StripeKeysCard.jsx:339
 #: assets/admin/subscriptions/List.jsx:225
 #: assets/admin/tools/tabs/MaintenanceTab.jsx:186
 msgid "Check again"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:819
+#: src/Forms/Shortcode/DonationFormShortcode.php:816
 msgid "Complete your donation"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:820
+#: src/Forms/Shortcode/DonationFormShortcode.php:817
 msgid "Loading secure payment…"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:821
+#: src/Forms/Shortcode/DonationFormShortcode.php:818
 msgid "Pay"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:822
+#: src/Forms/Shortcode/DonationFormShortcode.php:819
 msgid "Confirming your payment…"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:825
+#: src/Forms/Shortcode/DonationFormShortcode.php:822
 msgid "Show my message publicly on the supporter wall"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:826
-#: src/Forms/Shortcode/DonationFormShortcode.php:1203
+#: src/Forms/Shortcode/DonationFormShortcode.php:823
+#: src/Forms/Shortcode/DonationFormShortcode.php:1200
 #: assets/admin/forms/blocks/anonymous-toggle/index.js:11
 #: assets/admin/forms/blocks/anonymous-toggle/index.js:50
 msgid "Make this donation anonymous"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:836
+#: src/Forms/Shortcode/DonationFormShortcode.php:833
 msgid "Provides"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:840
+#: src/Forms/Shortcode/DonationFormShortcode.php:837
 msgid "Total with fees:"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:841
+#: src/Forms/Shortcode/DonationFormShortcode.php:838
 #: assets/admin/campaign-blocks/index.jsx:975
 #: assets/admin/campaign-blocks/index.jsx:997
 #: assets/admin/_shared/entities.js:25
 msgid "Donation form"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:844
+#: src/Forms/Shortcode/DonationFormShortcode.php:841
 #: assets/admin/dashboard/widgets/RecentActivity.jsx:33
 #: assets/admin/donors/profile/tabs/DonationsTab.jsx:138
 #: assets/admin/forms/blocks/recurring-toggle/index.js:12
 msgid "One-time"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:845
+#: src/Forms/Shortcode/DonationFormShortcode.php:842
 #: src/Receipts/resources/views/generic.php:47
 #: assets/admin/donations/fields.jsx:31
 #: assets/admin/donations/fields.jsx:47
@@ -4358,7 +4964,7 @@ msgstr ""
 msgid "Weekly"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:846
+#: src/Forms/Shortcode/DonationFormShortcode.php:843
 #: src/Receipts/resources/views/generic.php:48
 #: assets/admin/donations/fields.jsx:32
 #: assets/admin/donations/fields.jsx:48
@@ -4369,7 +4975,7 @@ msgstr ""
 msgid "Every 2 weeks"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:847
+#: src/Forms/Shortcode/DonationFormShortcode.php:844
 #: src/Receipts/resources/views/generic.php:49
 #: assets/admin/donations/fields.jsx:33
 #: assets/admin/donations/fields.jsx:45
@@ -4378,7 +4984,7 @@ msgstr ""
 msgid "Monthly"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:848
+#: src/Forms/Shortcode/DonationFormShortcode.php:845
 #: src/Receipts/resources/views/generic.php:50
 #: assets/admin/donations/fields.jsx:34
 #: assets/admin/donations/fields.jsx:49
@@ -4387,7 +4993,7 @@ msgstr ""
 msgid "Quarterly"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:849
+#: src/Forms/Shortcode/DonationFormShortcode.php:846
 #: src/Receipts/resources/views/generic.php:51
 #: assets/admin/donations/fields.jsx:35
 #: assets/admin/donations/fields.jsx:46
@@ -4396,122 +5002,122 @@ msgstr ""
 msgid "Yearly"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:851
+#: src/Forms/Shortcode/DonationFormShortcode.php:848
 msgid "This donation form is being shown inside another website."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:852
+#: src/Forms/Shortcode/DonationFormShortcode.php:849
 msgid "Open the donation page"
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:858
+#: src/Forms/Shortcode/DonationFormShortcode.php:855
 msgid "Required."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:859
+#: src/Forms/Shortcode/DonationFormShortcode.php:856
 msgid "Please agree to continue."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:860
+#: src/Forms/Shortcode/DonationFormShortcode.php:857
 msgid "Pick or enter an amount."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:863
+#: src/Forms/Shortcode/DonationFormShortcode.php:860
 msgid "Enter a valid email."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:864
+#: src/Forms/Shortcode/DonationFormShortcode.php:861
 msgid "Enter a name."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:865
+#: src/Forms/Shortcode/DonationFormShortcode.php:862
 msgid "Enter a number."
 msgstr ""
 
 #. translators: %s: minimum value
-#: src/Forms/Shortcode/DonationFormShortcode.php:867
+#: src/Forms/Shortcode/DonationFormShortcode.php:864
 #, php-format
 msgid "Must be at least %s."
 msgstr ""
 
 #. translators: %s: maximum value
-#: src/Forms/Shortcode/DonationFormShortcode.php:869
+#: src/Forms/Shortcode/DonationFormShortcode.php:866
 #, php-format
 msgid "Must be at most %s."
 msgstr ""
 
 #. translators: %s: earliest allowed date
-#: src/Forms/Shortcode/DonationFormShortcode.php:871
+#: src/Forms/Shortcode/DonationFormShortcode.php:868
 #, php-format
 msgid "On or after %s."
 msgstr ""
 
 #. translators: %s: latest allowed date
-#: src/Forms/Shortcode/DonationFormShortcode.php:873
+#: src/Forms/Shortcode/DonationFormShortcode.php:870
 #, php-format
 msgid "On or before %s."
 msgstr ""
 
 #. translators: %s: maximum length
-#: src/Forms/Shortcode/DonationFormShortcode.php:875
+#: src/Forms/Shortcode/DonationFormShortcode.php:872
 #, php-format
 msgid "Too long (max %s)."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:876
+#: src/Forms/Shortcode/DonationFormShortcode.php:873
 msgid "Invalid format."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:877
+#: src/Forms/Shortcode/DonationFormShortcode.php:874
 msgid "Pick at least one."
 msgstr ""
 
 #. translators: %s: minimum number of selections
-#: src/Forms/Shortcode/DonationFormShortcode.php:879
+#: src/Forms/Shortcode/DonationFormShortcode.php:876
 #, php-format
 msgid "Pick at least %s."
 msgstr ""
 
 #. translators: %s: maximum number of selections
-#: src/Forms/Shortcode/DonationFormShortcode.php:881
+#: src/Forms/Shortcode/DonationFormShortcode.php:878
 #, php-format
 msgid "Pick no more than %s."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1719
+#: src/Forms/Shortcode/DonationFormShortcode.php:1716
 msgid "This campaign is not accepting donations, so the form is hidden. Publish the campaign to show it."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1729
+#: src/Forms/Shortcode/DonationFormShortcode.php:1726
 msgid "The end date on this campaign has passed. Change the schedule to reopen it."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1730
+#: src/Forms/Shortcode/DonationFormShortcode.php:1727
 msgid "This campaign is set to close when it meets its goal, and it has. Raise the target or turn that setting off to reopen it."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1731
+#: src/Forms/Shortcode/DonationFormShortcode.php:1728
 msgid "It opens on its start date. Only you can see this note."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1754
+#: src/Forms/Shortcode/DonationFormShortcode.php:1751
 msgid "This campaign has finished accepting donations. Thank you to everyone who gave."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1755
+#: src/Forms/Shortcode/DonationFormShortcode.php:1752
 msgid "This campaign has reached its goal. Thank you to everyone who gave."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1756
+#: src/Forms/Shortcode/DonationFormShortcode.php:1753
 msgid "This campaign is not open for donations yet. Please check back soon."
 msgstr ""
 
-#: src/Forms/Shortcode/DonationFormShortcode.php:1856
+#: src/Forms/Shortcode/DonationFormShortcode.php:1853
 msgid "This form has no payment method to offer"
 msgstr ""
 
 #. translators: %s: why the form cannot take a donation, in one or two sentences.
-#: src/Forms/Shortcode/DonationFormShortcode.php:1871
+#: src/Forms/Shortcode/DonationFormShortcode.php:1868
 #, php-format
 msgid "Only you can see this. %s"
 msgstr ""
@@ -5295,7 +5901,7 @@ msgstr ""
 
 #: src/Receipts/resources/views/generic.php:230
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:281
-#: assets/admin/funds/List.jsx:713
+#: assets/admin/funds/List.jsx:709
 msgid "Description"
 msgstr ""
 
@@ -5481,7 +6087,7 @@ msgid "%s has not started this subscription yet, so there is no schedule to chan
 msgstr ""
 
 #: src/Reports/CampaignReportBuilder.php:59
-#: assets/admin/donations/List.jsx:824
+#: assets/admin/donations/List.jsx:822
 msgid "Unique donors"
 msgstr ""
 
@@ -6912,47 +7518,38 @@ msgstr ""
 msgid "Every accepted currency is a three-letter code, like USD or EUR."
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:45
+#: assets/admin/addons/Addons.jsx:49
 msgid "Installed"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:48
+#: assets/admin/addons/Addons.jsx:52
 msgid "Free"
 msgstr ""
 
 #. translators: %s: add-on name.
-#: assets/admin/addons/Addons.jsx:77
+#: assets/admin/addons/Addons.jsx:81
 #, js-format
 msgid "Learn more about %s (opens in a new tab)"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:79
-#: assets/admin/addons/Addons.jsx:116
+#: assets/admin/addons/Addons.jsx:83
+#: assets/admin/addons/Addons.jsx:120
 msgid "Learn more"
 msgstr ""
 
 #. translators: %s: add-on name.
-#: assets/admin/addons/Addons.jsx:88
+#: assets/admin/addons/Addons.jsx:92
 #, js-format
 msgid "Activate %s"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:90
-#: assets/admin/funds/List.jsx:470
+#: assets/admin/addons/Addons.jsx:94
+#: assets/admin/funds/List.jsx:467
 msgid "Activate"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:103
-#: assets/admin/addons/Addons.jsx:118
-#: assets/admin/addons/Addons.jsx:149
-#: assets/admin/addons/Addons.jsx:190
-#: assets/admin/dashboard/FirstRunCard.jsx:13
-#: assets/admin/_shared/components/NewTabLink.jsx:9
-msgid "(opens in a new tab)"
-msgstr ""
-
 #. translators: %d: number of add-ons a plan includes.
-#: assets/admin/addons/Addons.jsx:133
+#: assets/admin/addons/Addons.jsx:137
 #, js-format
 msgid "%d add-on"
 msgid_plural "%d add-ons"
@@ -6960,31 +7557,31 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of sites a plan covers.
-#: assets/admin/addons/Addons.jsx:140
+#: assets/admin/addons/Addons.jsx:144
 #, js-format
 msgid "%d site"
 msgid_plural "%d sites"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/addons/Addons.jsx:147
+#: assets/admin/addons/Addons.jsx:151
 msgctxt "link to one paid plan"
 msgid "See plan"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:173
+#: assets/admin/addons/Addons.jsx:177
 msgid "Add-ons are separate plugins that work alongside Gratora."
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:180
+#: assets/admin/addons/Addons.jsx:184
 msgid "The lists on this page are loaded from <a>gratora.net</a>"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:188
+#: assets/admin/addons/Addons.jsx:192
 msgid "Compare plans"
 msgstr ""
 
-#: assets/admin/addons/Addons.jsx:201
+#: assets/admin/addons/Addons.jsx:205
 msgctxt "paid plans that hold the add-ons"
 msgid "Plans"
 msgstr ""
@@ -7281,7 +7878,7 @@ msgid "Podium"
 msgstr ""
 
 #: assets/admin/campaign-blocks/index.jsx:599
-#: assets/admin/campaigns/Detail.jsx:1587
+#: assets/admin/campaigns/Detail.jsx:1586
 msgid "Number of donors"
 msgstr ""
 
@@ -7311,7 +7908,7 @@ msgid "No donations yet, so the feed will be empty on the page."
 msgstr ""
 
 #: assets/admin/campaign-blocks/index.jsx:698
-#: assets/admin/campaigns/Detail.jsx:1586
+#: assets/admin/campaigns/Detail.jsx:1585
 msgid "Number of donations"
 msgstr ""
 
@@ -7555,9 +8152,9 @@ msgid "Uploaded %s"
 msgstr ""
 
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:23
-#: assets/admin/campaigns/Detail.jsx:1584
+#: assets/admin/campaigns/Detail.jsx:1583
 #: assets/admin/forms/Editor.jsx:1438
-#: assets/admin/funds/List.jsx:753
+#: assets/admin/funds/List.jsx:749
 #: assets/admin/_shared/components/GoalBar.jsx:33
 msgid "No goal"
 msgstr ""
@@ -7618,7 +8215,7 @@ msgid "A few quick details to start. You can change everything later."
 msgstr ""
 
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:204
-#: assets/admin/campaigns/Detail.jsx:1954
+#: assets/admin/campaigns/Detail.jsx:1953
 msgid "Campaign title"
 msgstr ""
 
@@ -7628,7 +8225,7 @@ msgstr ""
 
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:216
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:218
-#: assets/admin/campaigns/Detail.jsx:1834
+#: assets/admin/campaigns/Detail.jsx:1833
 msgid "Campaign type"
 msgstr ""
 
@@ -7650,7 +8247,7 @@ msgid "The starting arrangement of the campaign page. Blocks, so you can rearran
 msgstr ""
 
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:250
-#: assets/admin/campaigns/Detail.jsx:2069
+#: assets/admin/campaigns/Detail.jsx:2068
 #: assets/admin/forms/Editor.jsx:1460
 msgid "Goal type"
 msgstr ""
@@ -7660,7 +8257,7 @@ msgid "Enter a number"
 msgstr ""
 
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:282
-#: assets/admin/campaigns/Detail.jsx:1963
+#: assets/admin/campaigns/Detail.jsx:1962
 msgid "One or two sentences. Shows on campaign cards and the page hero."
 msgstr ""
 
@@ -7673,7 +8270,7 @@ msgid "Search funds"
 msgstr ""
 
 #: assets/admin/campaigns/CreateCampaignDrawer.jsx:305
-#: assets/admin/campaigns/Detail.jsx:2016
+#: assets/admin/campaigns/Detail.jsx:2015
 #: assets/admin/subscriptions/PlanDetailDialog.jsx:93
 msgid "Schedule"
 msgstr ""
@@ -7745,7 +8342,7 @@ msgid "This cannot be undone."
 msgstr ""
 
 #: assets/admin/campaigns/Detail.jsx:102
-#: assets/admin/campaigns/List.jsx:467
+#: assets/admin/campaigns/List.jsx:466
 msgid "This campaign cannot be deleted"
 msgid_plural "These campaigns cannot be deleted"
 msgstr[0] ""
@@ -7756,8 +8353,8 @@ msgid "Archive instead"
 msgstr ""
 
 #: assets/admin/campaigns/Detail.jsx:110
-#: assets/admin/campaigns/Detail.jsx:2398
-#: assets/admin/campaigns/List.jsx:331
+#: assets/admin/campaigns/Detail.jsx:2397
+#: assets/admin/campaigns/List.jsx:330
 msgid "Delete campaign"
 msgid_plural "Delete campaigns"
 msgstr[0] ""
@@ -7765,14 +8362,14 @@ msgstr[1] ""
 
 #: assets/admin/campaigns/Detail.jsx:112
 #: assets/admin/campaigns/Detail.jsx:1442
-#: assets/admin/campaigns/Detail.jsx:1479
+#: assets/admin/campaigns/Detail.jsx:1478
 #: assets/admin/campaigns/List.jsx:302
-#: assets/admin/campaigns/List.jsx:333
+#: assets/admin/campaigns/List.jsx:332
 #: assets/admin/donations/detail/cards/NotesCard.jsx:44
 #: assets/admin/donors/index.jsx:420
-#: assets/admin/donors/index.jsx:477
+#: assets/admin/donors/index.jsx:476
 #: assets/admin/donors/profile/tabs/NotesTab.jsx:44
-#: assets/admin/funds/List.jsx:487
+#: assets/admin/funds/List.jsx:484
 #: assets/admin/settings/panels/BrandPanel.jsx:244
 #: assets/admin/settings/panels/ConsentsPanel.jsx:55
 #: assets/admin/settings/panels/ConsentsPanel.jsx:109
@@ -7824,9 +8421,9 @@ msgstr ""
 #: assets/admin/donors/DonorProfile.jsx:316
 #: assets/admin/forms/blocks/currency-switcher/index.js:71
 #: assets/admin/forms/Editor.jsx:528
-#: assets/admin/funds/List.jsx:929
+#: assets/admin/funds/List.jsx:925
 #: assets/admin/settings/panels/SetupPanel.jsx:45
-#: assets/admin/subscriptions/List.jsx:1045
+#: assets/admin/subscriptions/List.jsx:1041
 #: assets/admin/_shared/components/CampaignTemplatePicker.jsx:270
 #: assets/admin/_shared/components/FormTemplatePicker.jsx:74
 #: assets/donor-portal/index.jsx:432
@@ -7873,7 +8470,7 @@ msgid "Campaign moved to draft."
 msgstr ""
 
 #: assets/admin/campaigns/Detail.jsx:323
-#: assets/admin/campaigns/Detail.jsx:2374
+#: assets/admin/campaigns/Detail.jsx:2373
 msgid "Delete failed."
 msgstr ""
 
@@ -8042,7 +8639,7 @@ msgstr ""
 
 #: assets/admin/campaigns/Detail.jsx:974
 #: assets/admin/dashboard/widgets/RecentActivity.jsx:21
-#: assets/admin/donations/List.jsx:746
+#: assets/admin/donations/List.jsx:744
 #: assets/admin/donors/profile/LifetimeMetrics.jsx:106
 #: assets/admin/donors/profile/tabs/ActivityTab.jsx:157
 msgid "No donations yet"
@@ -8142,383 +8739,383 @@ msgstr ""
 msgid "Could not duplicate one or more forms."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1465
+#: assets/admin/campaigns/Detail.jsx:1464
 msgid "Permanently delete this form? Nothing has been recorded against it, so no donation or total moves."
 msgstr ""
 
 #. translators: %d: number of forms to delete
-#: assets/admin/campaigns/Detail.jsx:1468
+#: assets/admin/campaigns/Detail.jsx:1467
 #, js-format
 msgid "Permanently delete %d form? Nothing has been recorded against it, so no donation or total moves."
 msgid_plural "Permanently delete %d forms? Nothing has been recorded against them, so no donation or total moves."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/Detail.jsx:1477
+#: assets/admin/campaigns/Detail.jsx:1476
 msgid "Delete form"
 msgid_plural "Delete forms"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/Detail.jsx:1489
+#: assets/admin/campaigns/Detail.jsx:1488
 msgid "Could not delete one or more forms."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1515
+#: assets/admin/campaigns/Detail.jsx:1514
 msgid "Add new form"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1526
+#: assets/admin/campaigns/Detail.jsx:1525
 msgid "No forms yet"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1527
+#: assets/admin/campaigns/Detail.jsx:1526
 msgid "Donation forms collect the actual donations for this campaign. Pick a template to get started, then customize everything inside."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1530
+#: assets/admin/campaigns/Detail.jsx:1529
 msgid "Add your first form"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1562
+#: assets/admin/campaigns/Detail.jsx:1561
 msgid "This form cannot be deleted"
 msgid_plural "These forms cannot be deleted"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/Detail.jsx:1594
+#: assets/admin/campaigns/Detail.jsx:1593
 msgid "Defaults"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1595
+#: assets/admin/campaigns/Detail.jsx:1594
 msgid "Advanced"
 msgstr ""
 
+#: assets/admin/campaigns/Detail.jsx:1607
 #: assets/admin/campaigns/Detail.jsx:1608
-#: assets/admin/campaigns/Detail.jsx:1609
-#: assets/admin/campaigns/Detail.jsx:1949
+#: assets/admin/campaigns/Detail.jsx:1948
 #: assets/admin/forms/Editor.jsx:1308
-#: assets/admin/funds/List.jsx:702
+#: assets/admin/funds/List.jsx:698
 #: assets/admin/settings/panels/OrganizationPanel.jsx:40
 msgid "Identity"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1610
-#: assets/admin/campaigns/Detail.jsx:1901
+#: assets/admin/campaigns/Detail.jsx:1609
+#: assets/admin/campaigns/Detail.jsx:1900
 msgid "Public address"
 msgstr ""
 
+#: assets/admin/campaigns/Detail.jsx:1612
 #: assets/admin/campaigns/Detail.jsx:1613
 #: assets/admin/campaigns/Detail.jsx:1614
-#: assets/admin/campaigns/Detail.jsx:1615
-#: assets/admin/campaigns/Detail.jsx:2005
+#: assets/admin/campaigns/Detail.jsx:2004
 msgid "Status & schedule"
 msgstr ""
 
+#: assets/admin/campaigns/Detail.jsx:1619
 #: assets/admin/campaigns/Detail.jsx:1620
-#: assets/admin/campaigns/Detail.jsx:1621
-#: assets/admin/campaigns/Detail.jsx:2261
+#: assets/admin/campaigns/Detail.jsx:2260
 msgid "Page header & footer"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1622
-#: assets/admin/campaigns/Detail.jsx:2291
+#: assets/admin/campaigns/Detail.jsx:1621
+#: assets/admin/campaigns/Detail.jsx:2290
 msgid "Default form"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1623
-#: assets/admin/campaigns/Detail.jsx:2333
+#: assets/admin/campaigns/Detail.jsx:1622
+#: assets/admin/campaigns/Detail.jsx:2332
 #: assets/admin/donations/RecordDonationDrawer.jsx:294
 #: assets/admin/forms/Editor.jsx:1386
 #: assets/admin/funds/List.jsx:120
-#: assets/admin/funds/List.jsx:781
+#: assets/admin/funds/List.jsx:777
 msgid "Default fund"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1645
+#: assets/admin/campaigns/Detail.jsx:1644
 #: assets/admin/forms/Editor.jsx:272
 msgid "Could not load funds."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1648
+#: assets/admin/campaigns/Detail.jsx:1647
 msgid "Could not load forms."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1683
+#: assets/admin/campaigns/Detail.jsx:1682
 msgid "Campaign saved."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1685
+#: assets/admin/campaigns/Detail.jsx:1684
 #: assets/admin/forms/Editor.jsx:370
 #: assets/admin/settings/Settings.jsx:278
 msgid "Save failed."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1712
+#: assets/admin/campaigns/Detail.jsx:1711
 #: assets/admin/settings/panels/ReceiptsPanel.jsx:80
 #: assets/admin/settings/Settings.jsx:343
 msgid "Unsaved changes"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1776
+#: assets/admin/campaigns/Detail.jsx:1775
 msgid "unsaved change"
 msgid_plural "unsaved changes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/Detail.jsx:1778
+#: assets/admin/campaigns/Detail.jsx:1777
 msgid "in"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1787
+#: assets/admin/campaigns/Detail.jsx:1786
 #: assets/admin/settings/Settings.jsx:413
 msgid "Discard"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1795
+#: assets/admin/campaigns/Detail.jsx:1794
 #: assets/admin/settings/Settings.jsx:421
 msgid "Save changes"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1828
+#: assets/admin/campaigns/Detail.jsx:1827
 msgid "Conversion failed."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1835
+#: assets/admin/campaigns/Detail.jsx:1834
 msgid "Set when the campaign is created. A standard campaign can be converted to a richer type, but not back."
 msgstr ""
 
 #. translators: %s: campaign type label
-#: assets/admin/campaigns/Detail.jsx:1842
-#: assets/admin/campaigns/Detail.jsx:1850
+#: assets/admin/campaigns/Detail.jsx:1841
+#: assets/admin/campaigns/Detail.jsx:1849
 #, js-format
 msgid "Convert to %s"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1854
+#: assets/admin/campaigns/Detail.jsx:1853
 msgid "This can't be undone."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1860
+#: assets/admin/campaigns/Detail.jsx:1859
 msgid "Converting…"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1860
+#: assets/admin/campaigns/Detail.jsx:1859
 msgid "Convert"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1902
+#: assets/admin/campaigns/Detail.jsx:1901
 msgid "The URL donors land on. Changing this may break inbound links."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1906
+#: assets/admin/campaigns/Detail.jsx:1905
 #: assets/admin/forms/Editor.jsx:1318
 msgid "Slug"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1907
+#: assets/admin/campaigns/Detail.jsx:1906
 msgid "Letters, numbers, and hyphens only."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1915
+#: assets/admin/campaigns/Detail.jsx:1914
 msgid "Public URL"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1917
+#: assets/admin/campaigns/Detail.jsx:1916
 msgid "Visit page ↗"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1922
+#: assets/admin/campaigns/Detail.jsx:1921
 msgid "Saving moves the page. WordPress adds a suffix if another page already holds the slug, so check this address again afterwards."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1927
+#: assets/admin/campaigns/Detail.jsx:1926
 msgid "This campaign has no page yet, so it has no public address. One is created when the campaign is published."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1950
+#: assets/admin/campaigns/Detail.jsx:1949
 msgid "Title and short description, used everywhere this campaign appears."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1955
+#: assets/admin/campaigns/Detail.jsx:1954
 msgid "Donor-facing. Appears in the page header, on cards, in receipts."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1956
+#: assets/admin/campaigns/Detail.jsx:1955
 msgid "Try to keep it under 6 words."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1978
+#: assets/admin/campaigns/Detail.jsx:1977
 msgid "How donors will see this:"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:1991
+#: assets/admin/campaigns/Detail.jsx:1990
 msgid "Recommended 1600 × 900 (16:9). Shows on the page hero and campaign grid."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2006
+#: assets/admin/campaigns/Detail.jsx:2005
 msgid "Whether donors can give right now, and when the campaign runs."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2011
+#: assets/admin/campaigns/Detail.jsx:2010
 msgid "Active campaigns accept donations. Drafts and archived campaigns don't. Archive from the campaign menu, which handles any recurring donations first."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2017
+#: assets/admin/campaigns/Detail.jsx:2016
 msgid "Optional. Leave blank for an open-ended campaign."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2065
+#: assets/admin/campaigns/Detail.jsx:2064
 #: assets/admin/forms/blocks/goal/index.js:116
 msgid "Campaign goal"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2066
+#: assets/admin/campaigns/Detail.jsx:2065
 msgid "Drives the progress widget on the campaign page and the goal donut on the overview."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2082
+#: assets/admin/campaigns/Detail.jsx:2081
 #: assets/admin/forms/Editor.jsx:1470
 msgid "Target amount"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2093
+#: assets/admin/campaigns/Detail.jsx:2092
 msgid "Target donations"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2099
+#: assets/admin/campaigns/Detail.jsx:2098
 msgid "Target donors"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2106
+#: assets/admin/campaigns/Detail.jsx:2105
 msgid "Close when the goal is met"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2108
+#: assets/admin/campaigns/Detail.jsx:2107
 msgid "The campaign stops accepting donations as soon as it reaches the target. Reopen it by raising the target or turning this off."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2109
+#: assets/admin/campaigns/Detail.jsx:2108
 msgid "Set a target above first. Without one there is nothing to reach."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2118
+#: assets/admin/campaigns/Detail.jsx:2117
 msgid "This campaign has reached its goal and is not accepting donations."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2180
+#: assets/admin/campaigns/Detail.jsx:2179
 msgid "Discard token overrides"
 msgstr ""
 
 #. translators: %d: number of tokens this campaign overrides
-#: assets/admin/campaigns/Detail.jsx:2183
+#: assets/admin/campaigns/Detail.jsx:2182
 #, js-format
 msgid "Turning this off drops the %d token this campaign overrides. Saving makes that permanent."
 msgid_plural "Turning this off drops the %d tokens this campaign overrides. Saving makes that permanent."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/Detail.jsx:2191
+#: assets/admin/campaigns/Detail.jsx:2190
 msgid "Discard overrides"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2210
+#: assets/admin/campaigns/Detail.jsx:2209
 msgid "Campaign appearance"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2211
+#: assets/admin/campaigns/Detail.jsx:2210
 msgid "Pick which brand preset this campaign uses. Optionally tweak individual tokens for a one-off look."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2214
+#: assets/admin/campaigns/Detail.jsx:2213
 #: assets/admin/forms/Editor.jsx:1705
 msgid "Style preset"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2221
+#: assets/admin/campaigns/Detail.jsx:2220
 msgid "Use org default"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2232
+#: assets/admin/campaigns/Detail.jsx:2231
 msgid "Customize tokens for this campaign"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2234
+#: assets/admin/campaigns/Detail.jsx:2233
 msgid "Inline overrides applied on top of the chosen preset."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2235
+#: assets/admin/campaigns/Detail.jsx:2234
 msgid "Toggle on to tweak individual tokens without creating a new brand preset."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2262
+#: assets/admin/campaigns/Detail.jsx:2261
 msgid "Hide the theme's header or footer on every page this campaign renders on."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2266
+#: assets/admin/campaigns/Detail.jsx:2265
 msgid "Hide theme header"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2272
+#: assets/admin/campaigns/Detail.jsx:2271
 msgid "Hide theme footer"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2292
+#: assets/admin/campaigns/Detail.jsx:2291
 msgid "The form the campaign page and donate-button block submit to by default."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2296
+#: assets/admin/campaigns/Detail.jsx:2295
 #: assets/admin/donations/detail/cards/OverviewCard.jsx:72
 #: assets/admin/donations/fields.jsx:225
 #: assets/donor-portal/index.jsx:829
 msgid "Form"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2297
+#: assets/admin/campaigns/Detail.jsx:2296
 msgid "Only published forms that belong to this campaign appear here. A draft cannot be the default: the page would fall back to a different form without saying so."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2301
+#: assets/admin/campaigns/Detail.jsx:2300
 msgid "( None )"
 msgstr ""
 
 #. translators: %s: form title
-#: assets/admin/campaigns/Detail.jsx:2317
+#: assets/admin/campaigns/Detail.jsx:2316
 #, js-format
 msgid "%s (not published)"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2325
+#: assets/admin/campaigns/Detail.jsx:2324
 msgid "Edit form"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2334
+#: assets/admin/campaigns/Detail.jsx:2333
 msgid "Where donations from this campaign are routed. Useful when separating restricted donations from general operations."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2339
+#: assets/admin/campaigns/Detail.jsx:2338
 msgid "( Unassigned )"
 msgstr ""
 
 #. translators: %s: fund name
-#: assets/admin/campaigns/Detail.jsx:2345
+#: assets/admin/campaigns/Detail.jsx:2344
 #, js-format
 msgid "%s (inactive)"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2384
+#: assets/admin/campaigns/Detail.jsx:2383
 msgid "Danger zone"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2385
+#: assets/admin/campaigns/Detail.jsx:2384
 msgid "Irreversible actions. Use with care."
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2389
+#: assets/admin/campaigns/Detail.jsx:2388
 msgid "Delete this campaign"
 msgstr ""
 
-#: assets/admin/campaigns/Detail.jsx:2391
+#: assets/admin/campaigns/Detail.jsx:2390
 msgid "Removes the campaign, its forms, and the WordPress page it created. A campaign that has any donations or recurring plans is never deleted: archive it instead to keep its records."
 msgstr ""
 
@@ -8555,7 +9152,7 @@ msgid "Could not duplicate one or more campaigns."
 msgstr ""
 
 #. translators: %d: number of campaigns deleted
-#: assets/admin/campaigns/List.jsx:352
+#: assets/admin/campaigns/List.jsx:351
 #, js-format
 msgid "%d campaign deleted."
 msgid_plural "%d campaigns deleted."
@@ -8563,74 +9160,74 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: comma separated campaign titles
-#: assets/admin/campaigns/List.jsx:359
+#: assets/admin/campaigns/List.jsx:358
 #, js-format
 msgid "These campaigns were not deleted, because they have donations: %s"
 msgstr ""
 
 #. translators: %s: number of campaigns
-#: assets/admin/campaigns/List.jsx:384
+#: assets/admin/campaigns/List.jsx:383
 #, js-format
 msgid "%s campaign"
 msgid_plural "%s campaigns"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/List.jsx:388
+#: assets/admin/campaigns/List.jsx:387
 msgid "Add new campaign"
 msgstr ""
 
 #. translators: %d: test donations not counted.
-#: assets/admin/campaigns/List.jsx:406
-#: assets/admin/funds/List.jsx:530
+#: assets/admin/campaigns/List.jsx:405
+#: assets/admin/funds/List.jsx:526
 #, js-format
 msgid "%d test donation is not counted in these figures."
 msgid_plural "%d test donations are not counted in these figures."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/campaigns/List.jsx:421
+#: assets/admin/campaigns/List.jsx:420
 msgid "No campaigns yet"
 msgstr ""
 
-#: assets/admin/campaigns/List.jsx:422
+#: assets/admin/campaigns/List.jsx:421
 msgid "A campaign groups one or more donation forms around a single fundraising goal. Create one to get started."
 msgstr ""
 
-#: assets/admin/campaigns/List.jsx:425
+#: assets/admin/campaigns/List.jsx:424
 msgid "Create your first campaign"
 msgstr ""
 
-#: assets/admin/campaigns/List.jsx:447
-#: assets/admin/donations/List.jsx:771
-#: assets/admin/donations/Trash.jsx:310
-#: assets/admin/donors/index.jsx:652
-#: assets/admin/funds/List.jsx:575
-#: assets/admin/subscriptions/List.jsx:1095
+#: assets/admin/campaigns/List.jsx:446
+#: assets/admin/donations/List.jsx:769
+#: assets/admin/donations/Trash.jsx:306
+#: assets/admin/donors/index.jsx:650
+#: assets/admin/funds/List.jsx:571
+#: assets/admin/subscriptions/List.jsx:1091
 msgid "Nothing matches these filters"
 msgstr ""
 
-#: assets/admin/campaigns/List.jsx:448
-#: assets/admin/donations/List.jsx:772
-#: assets/admin/donations/Trash.jsx:311
-#: assets/admin/donors/index.jsx:653
-#: assets/admin/funds/List.jsx:576
-#: assets/admin/subscriptions/List.jsx:1096
+#: assets/admin/campaigns/List.jsx:447
+#: assets/admin/donations/List.jsx:770
+#: assets/admin/donations/Trash.jsx:307
+#: assets/admin/donors/index.jsx:651
+#: assets/admin/funds/List.jsx:572
+#: assets/admin/subscriptions/List.jsx:1092
 msgid "Try a different search, or clear the filters to see everything again."
 msgstr ""
 
-#: assets/admin/campaigns/List.jsx:451
-#: assets/admin/donations/List.jsx:775
-#: assets/admin/donations/Trash.jsx:314
-#: assets/admin/donors/index.jsx:656
-#: assets/admin/funds/List.jsx:579
-#: assets/admin/subscriptions/List.jsx:1099
+#: assets/admin/campaigns/List.jsx:450
+#: assets/admin/donations/List.jsx:773
+#: assets/admin/donations/Trash.jsx:310
+#: assets/admin/donors/index.jsx:654
+#: assets/admin/funds/List.jsx:575
+#: assets/admin/subscriptions/List.jsx:1095
 msgid "Clear filters"
 msgstr ""
 
 #. translators: %s: currency code
-#: assets/admin/campaigns/List.jsx:505
-#: assets/admin/donations/List.jsx:802
+#: assets/admin/campaigns/List.jsx:504
+#: assets/admin/donations/List.jsx:800
 #, js-format
 msgid "in %s"
 msgstr ""
@@ -8854,8 +9451,8 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: assets/admin/dashboard/Dashboard.jsx:291
-#: assets/admin/donations/List.jsx:726
-#: assets/admin/subscriptions/List.jsx:1030
+#: assets/admin/donations/List.jsx:724
+#: assets/admin/subscriptions/List.jsx:1026
 msgid "Show them"
 msgstr ""
 
@@ -8886,7 +9483,7 @@ msgstr ""
 #: assets/admin/settings/panels/RolesPanel.jsx:33
 #: assets/admin/settings/panels/StripeKeysCard.jsx:423
 #: assets/admin/settings/Settings.jsx:96
-#: assets/admin/subscriptions/List.jsx:869
+#: assets/admin/subscriptions/List.jsx:867
 #: assets/admin/tools/tabs/SystemInfoTab.jsx:43
 msgid "Retry"
 msgstr ""
@@ -9237,8 +9834,8 @@ msgstr ""
 #: assets/admin/donations/Detail.jsx:121
 #: assets/admin/donations/detail/rail/ActionsCard.jsx:120
 #: assets/admin/donations/List.jsx:405
-#: assets/admin/donations/List.jsx:439
-#: assets/admin/donations/List.jsx:463
+#: assets/admin/donations/List.jsx:438
+#: assets/admin/donations/List.jsx:462
 msgid "Move to trash"
 msgstr ""
 
@@ -9853,7 +10450,7 @@ msgid "No receipt yet"
 msgstr ""
 
 #: assets/admin/donations/detail/rail/ActionsCard.jsx:130
-#: assets/admin/donations/List.jsx:491
+#: assets/admin/donations/List.jsx:490
 #: assets/admin/donations/Trash.jsx:120
 #: assets/admin/tools/tabs/ImportTab.jsx:53
 msgid "Restore"
@@ -9915,8 +10512,8 @@ msgid "%s is already on its way back to the donor and has not settled yet, so it
 msgstr ""
 
 #: assets/admin/donations/detail/RefundDialog.jsx:90
-#: assets/admin/funds/List.jsx:752
-#: assets/admin/funds/List.jsx:772
+#: assets/admin/funds/List.jsx:748
+#: assets/admin/funds/List.jsx:768
 msgid "optional"
 msgstr ""
 
@@ -10075,81 +10672,81 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of donations whose payment will be stopped
-#: assets/admin/donations/List.jsx:450
+#: assets/admin/donations/List.jsx:449
 #, js-format
 msgid "Gratora will ask the gateway to stop %d payment that is still open."
 msgid_plural "Gratora will ask the gateway to stop %d payments that are still open."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/List.jsx:459
+#: assets/admin/donations/List.jsx:458
 msgid "Nothing is open at the gateway for these: the money has already moved and the bin does not touch it."
 msgstr ""
 
-#: assets/admin/donations/List.jsx:460
+#: assets/admin/donations/List.jsx:459
 msgid "There is nothing to close at the gateway for these, so a reference already emailed to a donor could still be paid by hand."
 msgstr ""
 
-#: assets/admin/donations/List.jsx:471
+#: assets/admin/donations/List.jsx:470
 msgid "Could not move to the trash. Refresh and try again."
 msgstr ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/List.jsx:485
+#: assets/admin/donations/List.jsx:484
 #, js-format
 msgid "%d donation moved to the trash."
 msgid_plural "%d donations moved to the trash."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/List.jsx:495
+#: assets/admin/donations/List.jsx:494
 msgid "Restored. The payment stays stopped."
 msgstr ""
 
-#: assets/admin/donations/List.jsx:497
-#: assets/admin/donations/Trash.jsx:161
+#: assets/admin/donations/List.jsx:496
+#: assets/admin/donations/Trash.jsx:158
 msgid "Could not restore. Refresh and try again."
 msgstr ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/List.jsx:513
+#: assets/admin/donations/List.jsx:512
 #, js-format
 msgid "%d donation could not be moved."
 msgid_plural "%d donations could not be moved."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/List.jsx:525
-#: assets/admin/donations/List.jsx:558
-#: assets/admin/donations/List.jsx:573
-#: assets/admin/donations/Trash.jsx:168
-#: assets/admin/donations/Trash.jsx:189
-#: assets/admin/donations/Trash.jsx:215
+#: assets/admin/donations/List.jsx:524
+#: assets/admin/donations/List.jsx:556
+#: assets/admin/donations/List.jsx:571
+#: assets/admin/donations/Trash.jsx:165
+#: assets/admin/donations/Trash.jsx:185
+#: assets/admin/donations/Trash.jsx:211
 msgid "Delete permanently"
 msgstr ""
 
-#: assets/admin/donations/List.jsx:562
+#: assets/admin/donations/List.jsx:560
 msgid "This removes the donation and everything describing it. Money already recorded against it comes out of your totals. It cannot be undone."
 msgstr ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/List.jsx:565
+#: assets/admin/donations/List.jsx:563
 #, js-format
 msgid "This removes %d donation and everything describing it. Money already recorded against them comes out of your totals. It cannot be undone."
 msgid_plural "This removes %d donations and everything describing them. Money already recorded against them comes out of your totals. It cannot be undone."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/List.jsx:574
-#: assets/admin/donations/Trash.jsx:216
+#: assets/admin/donations/List.jsx:572
+#: assets/admin/donations/Trash.jsx:212
 #: assets/donor-portal/index.jsx:1686
 #: assets/donor-portal/index.jsx:1737
 msgid "Deleting…"
 msgstr ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/List.jsx:588
-#: assets/admin/donations/Trash.jsx:227
+#: assets/admin/donations/List.jsx:586
+#: assets/admin/donations/Trash.jsx:223
 #, js-format
 msgid "%d donation deleted."
 msgid_plural "%d donations deleted."
@@ -10157,32 +10754,25 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/List.jsx:597
-#: assets/admin/donations/Trash.jsx:232
+#: assets/admin/donations/List.jsx:595
+#: assets/admin/donations/Trash.jsx:228
 #, js-format
 msgid "%d donation could not be deleted."
 msgid_plural "%d donations could not be deleted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/List.jsx:602
-#: assets/admin/donations/Trash.jsx:239
+#: assets/admin/donations/List.jsx:600
+#: assets/admin/donations/Trash.jsx:235
 msgid "Could not delete. Refresh and try again."
 msgstr ""
 
-#: assets/admin/donations/List.jsx:626
-#: assets/admin/tools/tabs/ExportTab.jsx:173
-#: assets/admin/tools/tabs/ExportTab.jsx:237
-#: assets/admin/tools/tabs/ExportTab.jsx:275
-msgid "From"
-msgstr ""
-
-#: assets/admin/donations/List.jsx:630
+#: assets/admin/donations/List.jsx:628
 msgid "Filter donations from"
 msgstr ""
 
-#: assets/admin/donations/List.jsx:631
-#: assets/admin/donations/List.jsx:638
+#: assets/admin/donations/List.jsx:629
+#: assets/admin/donations/List.jsx:636
 #: assets/admin/tools/tabs/ExportTab.jsx:178
 #: assets/admin/tools/tabs/ExportTab.jsx:187
 #: assets/admin/tools/tabs/ExportTab.jsx:280
@@ -10190,64 +10780,57 @@ msgstr ""
 msgid "Any"
 msgstr ""
 
-#: assets/admin/donations/List.jsx:633
-#: assets/admin/tools/tabs/ExportTab.jsx:182
-#: assets/admin/tools/tabs/ExportTab.jsx:247
-#: assets/admin/tools/tabs/ExportTab.jsx:284
-msgid "To"
-msgstr ""
-
-#: assets/admin/donations/List.jsx:637
+#: assets/admin/donations/List.jsx:635
 msgid "Filter donations to"
 msgstr ""
 
+#: assets/admin/donations/List.jsx:659
 #: assets/admin/donations/List.jsx:661
-#: assets/admin/donations/List.jsx:663
 msgid "Show test donations"
 msgstr ""
 
-#: assets/admin/donations/List.jsx:669
+#: assets/admin/donations/List.jsx:667
 #: assets/admin/donations/RecordDonationDrawer.jsx:191
 msgid "Record a donation"
 msgstr ""
 
 #. translators: %s: the new donation's reference.
-#: assets/admin/donations/List.jsx:688
+#: assets/admin/donations/List.jsx:686
 #, js-format
 msgid "Recorded as %s."
 msgstr ""
 
 #. translators: %d: number of test donations hidden.
-#: assets/admin/donations/List.jsx:716
+#: assets/admin/donations/List.jsx:714
 #, js-format
 msgid "%d test donation is hidden."
 msgid_plural "%d test donations are hidden."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/List.jsx:739
+#: assets/admin/donations/List.jsx:737
 msgid "Test donations are counted in the figures above and shown in the list below. These totals include money that was never actually taken, so they cannot be quoted as income."
 msgstr ""
 
-#: assets/admin/donations/List.jsx:747
+#: assets/admin/donations/List.jsx:745
 msgid "Donations made through your published forms will appear here. Donors are created automatically from each completed donation."
 msgstr ""
 
-#: assets/admin/donations/List.jsx:764
+#: assets/admin/donations/List.jsx:762
 msgid "Search by reference or name, or a whole email address"
 msgstr ""
 
-#: assets/admin/donations/List.jsx:792
+#: assets/admin/donations/List.jsx:790
 msgid "Includes test donations"
 msgstr ""
 
 #. translators: %s: currency code
-#: assets/admin/donations/List.jsx:799
+#: assets/admin/donations/List.jsx:797
 #, js-format
 msgid "in %s, includes test donations"
 msgstr ""
 
-#: assets/admin/donations/List.jsx:807
+#: assets/admin/donations/List.jsx:805
 msgid "Total donations"
 msgstr ""
 
@@ -10381,7 +10964,7 @@ msgid "Failed to load the trash."
 msgstr ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/Trash.jsx:143
+#: assets/admin/donations/Trash.jsx:140
 #, js-format
 msgid "%d donation restored."
 msgid_plural "%d donations restored."
@@ -10389,7 +10972,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/Trash.jsx:148
+#: assets/admin/donations/Trash.jsx:145
 #, js-format
 msgid "%d donation restored. Its payment is still stopped."
 msgid_plural "%d donations restored. Their payments are still stopped."
@@ -10397,39 +10980,39 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/Trash.jsx:154
+#: assets/admin/donations/Trash.jsx:151
 #, js-format
 msgid "%d donation could not be restored."
 msgid_plural "%d donations could not be restored."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/Trash.jsx:193
+#: assets/admin/donations/Trash.jsx:189
 msgid "This removes the donation and everything describing it. It cannot be undone."
 msgstr ""
 
 #. translators: %d: number of donations
-#: assets/admin/donations/Trash.jsx:196
+#: assets/admin/donations/Trash.jsx:192
 #, js-format
 msgid "This removes %d donation and everything describing it. It cannot be undone."
 msgid_plural "This removes %d donations and everything describing them. It cannot be undone."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donations/Trash.jsx:212
+#: assets/admin/donations/Trash.jsx:208
 msgid "Also delete donors who are left with nothing"
 msgstr ""
 
-#: assets/admin/donations/Trash.jsx:263
+#: assets/admin/donations/Trash.jsx:259
 #: assets/admin/donations/ViewSwitch.jsx:65
 msgid "Trash"
 msgstr ""
 
-#: assets/admin/donations/Trash.jsx:289
+#: assets/admin/donations/Trash.jsx:285
 msgid "The trash is empty"
 msgstr ""
 
-#: assets/admin/donations/Trash.jsx:290
+#: assets/admin/donations/Trash.jsx:286
 msgid "Donations you take off the list appear here, with their payments stopped, until you delete them."
 msgstr ""
 
@@ -10513,14 +11096,6 @@ msgstr ""
 msgid "Avg lifetime value"
 msgstr ""
 
-#. translators: 1: donor email or name, 2: what the add-on warned about.
-#. translators: 1: Stripe mode, test or live. 2: verification state.
-#: assets/admin/donors/index.jsx:119
-#: assets/admin/settings/panels/StripeKeysCard.jsx:332
-#, js-format
-msgid "%1$s: %2$s"
-msgstr ""
-
 #: assets/admin/donors/index.jsx:134
 msgid "Delete this donor? Their record goes for good, along with any attempt that never completed. A recurring donation is cancelled at the processor first, and the delete stops if the processor cannot be reached."
 msgstr ""
@@ -10567,30 +11142,30 @@ msgstr ""
 msgid "Donor type"
 msgstr ""
 
-#: assets/admin/donors/index.jsx:458
+#: assets/admin/donors/index.jsx:457
 msgid "Delete donor"
 msgid_plural "Delete donors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/index.jsx:462
+#: assets/admin/donors/index.jsx:461
 msgid "Also going:"
 msgstr ""
 
 #. translators: %d: how many further warnings were not listed.
-#: assets/admin/donors/index.jsx:470
+#: assets/admin/donors/index.jsx:469
 #, js-format
 msgid "and %d more."
 msgid_plural "and %d more."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/index.jsx:502
+#: assets/admin/donors/index.jsx:501
 msgid "The server refused without saying why. The reason is in the log under Tools."
 msgstr ""
 
 #. translators: %d: how many donors were deleted.
-#: assets/admin/donors/index.jsx:512
+#: assets/admin/donors/index.jsx:511
 #, js-format
 msgid "%d donor deleted."
 msgid_plural "%d donors deleted."
@@ -10598,30 +11173,30 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: how many donors could not be deleted.
-#: assets/admin/donors/index.jsx:517
+#: assets/admin/donors/index.jsx:516
 #, js-format
 msgid "%d donor could not be deleted."
 msgid_plural "%d donors could not be deleted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/index.jsx:528
+#: assets/admin/donors/index.jsx:527
 msgid "Redact (anonymize)"
 msgstr ""
 
-#: assets/admin/donors/index.jsx:540
+#: assets/admin/donors/index.jsx:538
 msgid "Redact this donor? Their PII (name, email, address, phone) is wiped from the donor row and any active recurring plan is cancelled at the gateway, but their donations stay attached and counted. This cannot be undone."
 msgstr ""
 
 #. translators: %d: number of donors to redact
-#: assets/admin/donors/index.jsx:543
+#: assets/admin/donors/index.jsx:541
 #, js-format
 msgid "Redact %d donor? Their PII is wiped from the donor rows and any active recurring plan is cancelled at the gateway, but donations stay attached and counted. This cannot be undone."
 msgid_plural "Redact %d donors? Their PII is wiped from the donor rows and any active recurring plan is cancelled at the gateway, but donations stay attached and counted. This cannot be undone."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/index.jsx:552
+#: assets/admin/donors/index.jsx:550
 #: assets/admin/donors/profile/tabs/ConsentTab.jsx:68
 #: assets/admin/donors/profile/tabs/ConsentTab.jsx:190
 #: assets/admin/donors/profile/tabs/ConsentTab.jsx:204
@@ -10630,12 +11205,12 @@ msgid_plural "Redact donors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/index.jsx:554
+#: assets/admin/donors/index.jsx:552
 msgid "Redact"
 msgstr ""
 
 #. translators: %d: how many donors were redacted.
-#: assets/admin/donors/index.jsx:571
+#: assets/admin/donors/index.jsx:569
 #, js-format
 msgid "%d donor redacted."
 msgid_plural "%d donors redacted."
@@ -10643,27 +11218,27 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: how many donors could not be redacted.
-#: assets/admin/donors/index.jsx:576
+#: assets/admin/donors/index.jsx:574
 #, js-format
 msgid "%d donor could not be redacted."
 msgid_plural "%d donors could not be redacted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/index.jsx:628
+#: assets/admin/donors/index.jsx:626
 msgid "Anyone who donates is added here. Publish a form to take the first one."
 msgstr ""
 
-#: assets/admin/donors/index.jsx:645
+#: assets/admin/donors/index.jsx:643
 msgid "Search by name, or a whole email address"
 msgstr ""
 
-#: assets/admin/donors/index.jsx:699
+#: assets/admin/donors/index.jsx:697
 #: assets/admin/donors/profile/Tabs.jsx:22
 msgid "Donor sections"
 msgstr ""
 
-#: assets/admin/donors/index.jsx:722
+#: assets/admin/donors/index.jsx:720
 msgid "Insights"
 msgstr ""
 
@@ -10881,20 +11456,6 @@ msgid_plural "%s at-risk donors"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/donors/Insights.jsx:422
-#: assets/admin/settings/panels/NumberingPanel.jsx:306
-#: assets/admin/settings/panels/RolesPanel.jsx:38
-#: assets/admin/tools/tabs/SystemInfoTab.jsx:46
-#: assets/donor-portal/index.jsx:426
-#: assets/donor-portal/index.jsx:812
-#: assets/donor-portal/index.jsx:893
-#: assets/donor-portal/index.jsx:1426
-#: assets/donor-portal/index.jsx:1472
-#: assets/donor-portal/index.jsx:1898
-#: assets/donor-portal/index.jsx:2017
-msgid "Loading…"
-msgstr ""
-
 #: assets/admin/donors/Insights.jsx:428
 msgid "No donors are slipping"
 msgstr ""
@@ -10905,12 +11466,6 @@ msgstr ""
 
 #: assets/admin/donors/Insights.jsx:440
 msgid "Prev"
-msgstr ""
-
-#. translators: 1: current page, 2: total pages
-#: assets/admin/donors/Insights.jsx:442
-#, js-format
-msgid "Page %1$d of %2$d"
 msgstr ""
 
 #: assets/admin/donors/Insights.jsx:444
@@ -11525,29 +12080,29 @@ msgid "Retry payment"
 msgstr ""
 
 #: assets/admin/donors/profile/tabs/RecurringTab.jsx:193
-#: assets/admin/subscriptions/List.jsx:882
-#: assets/admin/subscriptions/List.jsx:894
+#: assets/admin/subscriptions/List.jsx:879
+#: assets/admin/subscriptions/List.jsx:891
 #: assets/admin/_shared/recurring/PlanActions.jsx:134
 #: assets/donor-portal/index.jsx:1030
 msgid "Pause"
 msgstr ""
 
 #: assets/admin/donors/profile/tabs/RecurringTab.jsx:199
-#: assets/admin/subscriptions/List.jsx:906
-#: assets/admin/subscriptions/List.jsx:918
+#: assets/admin/subscriptions/List.jsx:903
+#: assets/admin/subscriptions/List.jsx:915
 #: assets/admin/_shared/recurring/PlanActions.jsx:132
 #: assets/donor-portal/index.jsx:1018
 msgid "Resume"
 msgstr ""
 
 #: assets/admin/donors/profile/tabs/RecurringTab.jsx:205
-#: assets/admin/subscriptions/List.jsx:928
+#: assets/admin/subscriptions/List.jsx:925
 #: assets/admin/_shared/recurring/PlanActions.jsx:135
 msgid "Skip next"
 msgstr ""
 
 #: assets/admin/donors/profile/tabs/RecurringTab.jsx:211
-#: assets/admin/subscriptions/List.jsx:934
+#: assets/admin/subscriptions/List.jsx:931
 #: assets/admin/_shared/recurring/PlanActions.jsx:137
 #: assets/donor-portal/index.jsx:1034
 #: assets/donor-portal/index.jsx:1217
@@ -11555,7 +12110,7 @@ msgid "Change amount"
 msgstr ""
 
 #: assets/admin/donors/profile/tabs/RecurringTab.jsx:217
-#: assets/admin/subscriptions/List.jsx:945
+#: assets/admin/subscriptions/List.jsx:942
 #: assets/admin/_shared/recurring/PlanActions.jsx:120
 #: assets/admin/_shared/recurring/PlanActions.jsx:170
 #: assets/donor-portal/index.jsx:1041
@@ -11563,15 +12118,15 @@ msgstr ""
 msgid "Cancel subscription"
 msgstr ""
 
-#: assets/admin/donors/profile/tabs/RecurringTab.jsx:229
+#: assets/admin/donors/profile/tabs/RecurringTab.jsx:228
 msgid "No subscriptions on file"
 msgstr ""
 
-#: assets/admin/donors/profile/tabs/RecurringTab.jsx:230
+#: assets/admin/donors/profile/tabs/RecurringTab.jsx:229
 msgid "Recurring plans appear here once this donor sets one up on a form that offers it."
 msgstr ""
 
-#: assets/admin/donors/profile/tabs/RecurringTab.jsx:248
+#: assets/admin/donors/profile/tabs/RecurringTab.jsx:247
 msgid "Search by subscription ID"
 msgstr ""
 
@@ -11930,81 +12485,95 @@ msgstr ""
 msgid "A horizontal line with adjustable spacing and colour."
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:89
+#. translators: %s: the site's minimum donation, formatted.
+#: assets/admin/forms/blocks/donation-amount/index.js:64
+#, js-format
+msgid "The site minimum of %s always applies. Enter a higher amount to raise it for this form."
+msgstr ""
+
+#: assets/admin/forms/blocks/donation-amount/index.js:67
+msgid "Leave empty for no minimum."
+msgstr ""
+
+#: assets/admin/forms/blocks/donation-amount/index.js:110
 msgid "Amounts"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:91
+#: assets/admin/forms/blocks/donation-amount/index.js:112
 msgid "Donation type"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:95
+#: assets/admin/forms/blocks/donation-amount/index.js:116
 msgid "Multi-level"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:96
+#: assets/admin/forms/blocks/donation-amount/index.js:117
 msgid "Open amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:101
+#: assets/admin/forms/blocks/donation-amount/index.js:122
 msgid "Donors enter any amount. No preset tiles."
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:102
+#: assets/admin/forms/blocks/donation-amount/index.js:123
 msgid "Show preset amounts donors can pick from."
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:107
+#: assets/admin/forms/blocks/donation-amount/index.js:128
 msgid "Allow custom amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:119
+#: assets/admin/forms/blocks/donation-amount/index.js:140
 msgid "Minimum amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:120
-msgid "Leave empty for no minimum beyond the site default."
-msgstr ""
-
-#: assets/admin/forms/blocks/donation-amount/index.js:133
+#: assets/admin/forms/blocks/donation-amount/index.js:154
 #: assets/admin/tools/tabs/ExportTab.jsx:162
 msgid "Options"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:138
-#: assets/admin/forms/blocks/donation-amount/index.js:139
+#: assets/admin/forms/blocks/donation-amount/index.js:159
+#: assets/admin/forms/blocks/donation-amount/index.js:160
 msgid "Add amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:167
+#: assets/admin/forms/blocks/donation-amount/index.js:188
 msgid "Drag to reorder, or use the arrow keys"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:179
-#: assets/admin/forms/blocks/donation-amount/index.js:180
+#: assets/admin/forms/blocks/donation-amount/index.js:200
+#: assets/admin/forms/blocks/donation-amount/index.js:201
 msgid "Preselect this amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:196
-#: assets/admin/forms/blocks/donation-amount/index.js:197
+#: assets/admin/forms/blocks/donation-amount/index.js:217
+#: assets/admin/forms/blocks/donation-amount/index.js:218
 msgid "Remove amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:204
+#: assets/admin/forms/blocks/donation-amount/index.js:225
 msgid "Select a radio to preselect an amount."
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:212
-#: assets/admin/forms/blocks/donation-amount/index.js:282
+#: assets/admin/forms/blocks/donation-amount/index.js:233
+#: assets/admin/forms/blocks/donation-amount/index.js:320
 #: assets/admin/forms/blocks/index.js:43
 msgid "Donation amount"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:245
+#: assets/admin/forms/blocks/donation-amount/index.js:266
 msgid "Add a caption"
 msgstr ""
 
-#: assets/admin/forms/blocks/donation-amount/index.js:283
+#. translators: 1: the amounts under the minimum, formatted and comma separated. 2: the minimum donation, formatted.
+#: assets/admin/forms/blocks/donation-amount/index.js:284
+#, js-format
+msgid "%1$s is under the minimum donation of %2$s. A donor who picks it cannot donate."
+msgid_plural "%1$s are under the minimum donation of %2$s. A donor who picks one cannot donate."
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/admin/forms/blocks/donation-amount/index.js:321
 msgid "Amount picker with preset buttons and an optional custom-amount input."
 msgstr ""
 
@@ -12258,6 +12827,10 @@ msgstr ""
 
 #: assets/admin/forms/blocks/hidden/index.js:61
 msgid "Used when the source above resolves to empty (e.g. donor arrived directly)."
+msgstr ""
+
+#: assets/admin/forms/blocks/hidden/index.js:71
+msgid "Hidden"
 msgstr ""
 
 #: assets/admin/forms/blocks/hidden/index.js:73
@@ -12973,6 +13546,13 @@ msgctxt "form editor view"
 msgid "Build"
 msgstr ""
 
+#: assets/admin/forms/Editor.jsx:823
+#: assets/admin/settings/panels/CurrencyPanel.jsx:358
+#: assets/admin/settings/panels/EmailPanel.jsx:295
+#: assets/admin/tools/tabs/CsvImportCard.jsx:220
+msgid "Preview"
+msgstr ""
+
 #. translators: %s: comma-separated list of missing block labels.
 #: assets/admin/forms/Editor.jsx:846
 #, js-format
@@ -13294,7 +13874,7 @@ msgstr ""
 #: assets/admin/funds/List.jsx:40
 #: assets/admin/funds/List.jsx:115
 #: assets/admin/funds/List.jsx:336
-#: assets/admin/funds/List.jsx:727
+#: assets/admin/funds/List.jsx:723
 msgid "Restricted"
 msgstr ""
 
@@ -13349,7 +13929,7 @@ msgid "Action failed."
 msgstr ""
 
 #: assets/admin/funds/List.jsx:336
-#: assets/admin/funds/List.jsx:724
+#: assets/admin/funds/List.jsx:720
 msgid "Unrestricted"
 msgstr ""
 
@@ -13382,7 +13962,7 @@ msgid "%s is now the default fund, and its schedule was cleared."
 msgstr ""
 
 #. translators: %d: number of funds.
-#: assets/admin/funds/List.jsx:463
+#: assets/admin/funds/List.jsx:460
 #, js-format
 msgid "%d fund deactivated."
 msgid_plural "%d funds deactivated."
@@ -13390,7 +13970,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of funds.
-#: assets/admin/funds/List.jsx:480
+#: assets/admin/funds/List.jsx:477
 #, js-format
 msgid "%d fund activated."
 msgid_plural "%d funds activated."
@@ -13398,200 +13978,200 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: number of funds
-#: assets/admin/funds/List.jsx:508
+#: assets/admin/funds/List.jsx:504
 #, js-format
 msgid "%s fund"
 msgid_plural "%s funds"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/funds/List.jsx:512
-#: assets/admin/funds/List.jsx:685
+#: assets/admin/funds/List.jsx:508
+#: assets/admin/funds/List.jsx:681
 msgid "New fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:518
+#: assets/admin/funds/List.jsx:514
 msgid "Organization-wide designations donations are allocated to."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:549
+#: assets/admin/funds/List.jsx:545
 msgid "No funds yet"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:550
+#: assets/admin/funds/List.jsx:546
 msgid "Funds route donations to specific causes within your organization. Forms without a fund picker drop into the organization default."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:553
+#: assets/admin/funds/List.jsx:549
 msgid "Create your first fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:671
+#: assets/admin/funds/List.jsx:667
 msgid "Failed to save fund."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:684
+#: assets/admin/funds/List.jsx:680
 msgid "Edit fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:692
+#: assets/admin/funds/List.jsx:688
 msgid "Save fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:693
+#: assets/admin/funds/List.jsx:689
 msgid "Create fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:708
+#: assets/admin/funds/List.jsx:704
 msgid "Code"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:710
+#: assets/admin/funds/List.jsx:706
 msgid "Stable identifier used in exports and accounting. Lowercase, no spaces. Avoid changing once donations exist."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:719
+#: assets/admin/funds/List.jsx:715
 msgid "Classification"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:730
+#: assets/admin/funds/List.jsx:726
 msgid "Restricted funds are donor-designated and reported separately."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:734
+#: assets/admin/funds/List.jsx:730
 msgid "Parent fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:739
-#: assets/admin/funds/List.jsx:741
+#: assets/admin/funds/List.jsx:735
+#: assets/admin/funds/List.jsx:737
 msgid "None (top-level fund)"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:750
+#: assets/admin/funds/List.jsx:746
 msgid "Targets"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:752
+#: assets/admin/funds/List.jsx:748
 msgid "Goal amount"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:764
+#: assets/admin/funds/List.jsx:760
 msgid "The default fund takes every donation with no fund chosen, so it stays open. Make another fund the default to schedule this one."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:770
+#: assets/admin/funds/List.jsx:766
 msgid "Accounting"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:772
+#: assets/admin/funds/List.jsx:768
 msgid "Accounting code"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:773
+#: assets/admin/funds/List.jsx:769
 msgid "Enter accounting code"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:774
+#: assets/admin/funds/List.jsx:770
 msgid "Maps this fund to a GL account in your bookkeeping. Included in exports."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:779
+#: assets/admin/funds/List.jsx:775
 msgid "Behaviour"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:786
+#: assets/admin/funds/List.jsx:782
 msgid "Donations with no chosen fund (and campaigns with no default) are allocated here. Promote another fund to move it."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:787
+#: assets/admin/funds/List.jsx:783
 msgid "Donations with no chosen fund (and campaigns with no default) are allocated here. The default has no schedule."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:794
+#: assets/admin/funds/List.jsx:790
 msgid "Inactive funds stay in reports but cannot receive new donations."
 msgstr ""
 
 #. translators: %s: fund name
-#: assets/admin/funds/List.jsx:830
+#: assets/admin/funds/List.jsx:826
 #, js-format
 msgid "Fund “%s” was deleted."
 msgstr ""
 
 #. translators: %s: fund name
-#: assets/admin/funds/List.jsx:832
+#: assets/admin/funds/List.jsx:828
 #, js-format
 msgid "Reassigning donations from “%s”. It will be removed once complete."
 msgstr ""
 
 #. translators: %s: fund name
-#: assets/admin/funds/List.jsx:836
+#: assets/admin/funds/List.jsx:832
 #, js-format
 msgid "Fund “%s” was deactivated and kept for reporting."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:842
+#: assets/admin/funds/List.jsx:838
 msgid "Could not delete the fund."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:854
+#: assets/admin/funds/List.jsx:850
 msgid "Delete fund"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:855
+#: assets/admin/funds/List.jsx:851
 msgid "Reassign and delete"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:855
+#: assets/admin/funds/List.jsx:851
 msgid "Deactivate fund"
 msgstr ""
 
 #. translators: %s: fund name
-#: assets/admin/funds/List.jsx:859
+#: assets/admin/funds/List.jsx:855
 #, js-format
 msgid "Delete fund: %s"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:881
+#: assets/admin/funds/List.jsx:877
 msgid "Nothing points to this fund, so deleting it removes it entirely."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:886
+#: assets/admin/funds/List.jsx:882
 msgid "This fund is still referenced, so it is never hard-deleted. Choose what to do:"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:899
+#: assets/admin/funds/List.jsx:895
 msgid "Keep all donation records. Recommended."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:914
+#: assets/admin/funds/List.jsx:910
 msgid "Reassign to another fund, then delete"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:915
+#: assets/admin/funds/List.jsx:911
 msgid "Moves every donation, campaign and form that points here onto the chosen fund, then removes this one."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:921
+#: assets/admin/funds/List.jsx:917
 msgid "This fund has sub-funds under it, so it cannot be removed. Deactivating keeps them; they move up to the top level. To remove it outright, move or delete the sub-funds first."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:923
+#: assets/admin/funds/List.jsx:919
 msgid "Still loading the other funds, so reassigning is not offered yet."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:925
+#: assets/admin/funds/List.jsx:921
 msgid "The list of other funds could not be loaded, so reassigning is not offered. Deactivating is safe either way."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:926
+#: assets/admin/funds/List.jsx:922
 msgid "There is no other active fund to reassign to, so deactivating is the only option here. Create another fund first if you want to move these donations."
 msgstr ""
 
-#: assets/admin/funds/List.jsx:937
+#: assets/admin/funds/List.jsx:933
 msgid "Reassign donations to"
 msgstr ""
 
-#: assets/admin/funds/List.jsx:941
+#: assets/admin/funds/List.jsx:937
 msgid "Select a fund"
 msgstr ""
 
@@ -13846,10 +14426,6 @@ msgstr ""
 
 #: assets/admin/settings/panels/BrandPanel.jsx:69
 msgid "(copy)"
-msgstr ""
-
-#: assets/admin/settings/panels/BrandPanel.jsx:81
-msgid "Custom"
 msgstr ""
 
 #: assets/admin/settings/panels/BrandPanel.jsx:84
@@ -15660,12 +16236,12 @@ msgid_plural "%d subscriptions could not be changed."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:856
+#: assets/admin/subscriptions/List.jsx:854
 msgid "Retry these payments"
 msgstr ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:859
+#: assets/admin/subscriptions/List.jsx:857
 #, js-format
 msgid "Ask the gateway to take %d payment again now?"
 msgid_plural "Ask the gateway to take %d payments again now?"
@@ -15673,19 +16249,19 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:872
+#: assets/admin/subscriptions/List.jsx:870
 #, js-format
 msgid "%d payment retried."
 msgid_plural "%d payments retried."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:888
+#: assets/admin/subscriptions/List.jsx:885
 msgid "Pause these subscriptions"
 msgstr ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:891
+#: assets/admin/subscriptions/List.jsx:888
 #, js-format
 msgid "Pause %d subscription for a month? Nothing is charged until it resumes."
 msgid_plural "Pause %d subscriptions for a month? Nothing is charged until they resume."
@@ -15693,19 +16269,19 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:898
+#: assets/admin/subscriptions/List.jsx:895
 #, js-format
 msgid "%d subscription paused."
 msgid_plural "%d subscriptions paused."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:912
+#: assets/admin/subscriptions/List.jsx:909
 msgid "Resume these subscriptions"
 msgstr ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:915
+#: assets/admin/subscriptions/List.jsx:912
 #, js-format
 msgid "Resume %d subscription? Charging starts again on its normal schedule."
 msgid_plural "Resume %d subscriptions? Charging starts again on their normal schedules."
@@ -15713,7 +16289,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:921
+#: assets/admin/subscriptions/List.jsx:918
 #, js-format
 msgid "%d subscription resumed."
 msgid_plural "%d subscriptions resumed."
@@ -15721,44 +16297,44 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:948
+#: assets/admin/subscriptions/List.jsx:945
 #, js-format
 msgid "Cancel %d subscription"
 msgid_plural "Cancel %d subscriptions"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:958
+#: assets/admin/subscriptions/List.jsx:954
 msgid "Cancel these subscriptions"
 msgstr ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:961
+#: assets/admin/subscriptions/List.jsx:957
 #, js-format
 msgid "Cancel %d subscription at the processor? It stops being charged and cannot be restarted."
 msgid_plural "Cancel %d subscriptions at the processor? They stop being charged and cannot be restarted."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:964
+#: assets/admin/subscriptions/List.jsx:960
 msgid "Cancel subscriptions"
 msgstr ""
 
 #. translators: %d: number of subscriptions.
-#: assets/admin/subscriptions/List.jsx:968
+#: assets/admin/subscriptions/List.jsx:964
 #, js-format
 msgid "%d subscription cancelled."
 msgid_plural "%d subscriptions cancelled."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:1001
-#: assets/admin/subscriptions/List.jsx:1003
+#: assets/admin/subscriptions/List.jsx:997
+#: assets/admin/subscriptions/List.jsx:999
 msgid "Show test subscriptions"
 msgstr ""
 
 #. translators: %s: number of recurring plans.
-#: assets/admin/subscriptions/List.jsx:1009
+#: assets/admin/subscriptions/List.jsx:1005
 #, js-format
 msgid "%s plan"
 msgid_plural "%s plans"
@@ -15766,18 +16342,18 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %d: number of test subscriptions hidden.
-#: assets/admin/subscriptions/List.jsx:1020
+#: assets/admin/subscriptions/List.jsx:1016
 #, js-format
 msgid "%d test subscription is hidden."
 msgid_plural "%d test subscriptions are hidden."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/admin/subscriptions/List.jsx:1043
+#: assets/admin/subscriptions/List.jsx:1039
 msgid "The recurring totals could not be loaded, so nothing on this screen totals the book."
 msgstr ""
 
-#: assets/admin/subscriptions/List.jsx:1051
+#: assets/admin/subscriptions/List.jsx:1047
 msgid "These totals are from before your last change. They could not be refreshed."
 msgstr ""
 
@@ -16994,10 +17570,6 @@ msgstr[1] ""
 
 #: assets/admin/_shared/recurring/planColumns.jsx:106
 msgid "Nothing heard"
-msgstr ""
-
-#: assets/admin/_shared/recurring/planColumns.jsx:111
-msgid "OK"
 msgstr ""
 
 #: assets/admin/_shared/recurring/planColumns.jsx:139

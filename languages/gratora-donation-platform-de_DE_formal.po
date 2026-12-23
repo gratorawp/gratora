@@ -487,6 +487,52 @@ msgstr "Nach unten verschieben"
 msgid "Hide widget"
 msgstr "Widget ausblenden"
 
+#: @wordpress/dataviews/components/dataform-controls/color.js:16
+msgid "Open color picker"
+msgstr "Farbwähler öffnen"
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:23
+msgid "Yesterday"
+msgstr "Gestern"
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:31
+msgid "Past week"
+msgstr "Vor einer Woche"
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:39
+msgid "Past month"
+msgstr "Vor einem Monat"
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:65
+msgid "Month to date"
+msgstr "Monat bis heute"
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:73
+msgid "Last year"
+msgstr "Letzte 12 Monate"
+
+#: @wordpress/dataviews/components/dataform-controls/date.js:81
+msgid "Year to date"
+msgstr "Jahr bis heute"
+
+#. translators: %s: Field label.
+#: @wordpress/dataviews/components/dataform-controls/date.js:220
+#: @wordpress/dataviews/components/dataform-controls/date.js:385
+#: @wordpress/dataviews/components/dataform-controls/datetime.js:87
+#: @wordpress/ui/form/primitives/control-with-error/control-with-error.js:17
+#, js-format
+msgid "%s (Required)"
+msgstr "%s (erforderlich)"
+
+#. translators: %s: Field label.
+#: @wordpress/dataviews/components/dataform-controls/date.js:225
+#: @wordpress/dataviews/components/dataform-controls/date.js:390
+#: @wordpress/dataviews/components/dataform-controls/datetime.js:92
+#: @wordpress/ui/form/primitives/control-with-error/control-with-error.js:20
+#, js-format
+msgid "%s (Optional)"
+msgstr "%s (optional)"
+
 #: components/dataviews-bulk-actions/index.js:85
 msgid "Deselect all"
 msgstr "Alle abwählen"
@@ -494,22 +540,6 @@ msgstr "Alle abwählen"
 #: components/dataviews-bulk-actions/index.js:85
 msgid "Select all"
 msgstr "Alle auswählen"
-
-#. translators: %d: number of items.
-#: components/dataviews-bulk-actions/index.js:142
-#, js-format
-msgid "%d Item selected"
-msgid_plural "%d Items selected"
-msgstr[0] "%d Element ausgewählt"
-msgstr[1] "%d Elemente ausgewählt"
-
-#. translators: %d: number of items.
-#: components/dataviews-bulk-actions/index.js:143
-#, js-format
-msgid "%d Item"
-msgid_plural "%d Items"
-msgstr[0] "%d Element"
-msgstr[1] "%d Elemente"
 
 #: components/dataviews-bulk-actions/index.js:173
 #: src/Admin/views/deactivation-dialog.php:43
@@ -536,35 +566,18 @@ msgstr[1] "%d Elemente"
 msgid "Cancel"
 msgstr "Abbrechen"
 
+#. translators: %s: Field name.
+#: @wordpress/dataviews/components/dataform-layouts/panel/summary-button.js:46
+#, js-format
+msgctxt "field"
+msgid "Edit %s (has errors)"
+msgstr "%s bearbeiten (fehlerhaft)"
+
 #: components/dataviews-filters/add-filter.js:76
 #: components/dataviews-filters/index.js:74
 #: dataviews-layouts/table/column-header-menu.js:124
 msgid "Add filter"
 msgstr "Filter hinzufügen"
-
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is any: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:39
-#, js-format
-msgid "<Name>%1$s is any: </Name><Value>%2$s</Value>"
-msgstr "<Name>%1$s ist eines von: </Name><Value>%2$s</Value>"
-
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is none: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:43
-#, js-format
-msgid "<Name>%1$s is none: </Name><Value>%2$s</Value>"
-msgstr "<Name>%1$s ist keines von: </Name><Value>%2$s</Value>"
-
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is all: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:47
-#, js-format
-msgid "<Name>%1$s is all: </Name><Value>%2$s</Value>"
-msgstr "<Name>%1$s enthält alle: </Name><Value>%2$s</Value>"
-
-#. translators: 1: Filter name. 3: Filter value. e.g.: "Author is not all: Admin, Editor".
-#: components/dataviews-filters/filter-summary.js:51
-#, js-format
-msgid "<Name>%1$s is not all: </Name><Value>%2$s</Value>"
-msgstr "<Name>%1$s enthält nicht alle: </Name><Value>%2$s</Value>"
 
 #. translators: 1: Filter name. 3: Filter value. e.g.: "Author is: Admin".
 #: components/dataviews-filters/filter-summary.js:55
@@ -577,6 +590,137 @@ msgstr "<Name>%1$s ist: </Name><Value>%2$s</Value>"
 #, js-format
 msgid "<Name>%1$s is not: </Name><Value>%2$s</Value>"
 msgstr "<Name>%1$s ist nicht: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:219
+msgid "Less than"
+msgstr "Kleiner als"
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is less than: 10".
+#: @wordpress/dataviews/utils/operators.js:225
+#, js-format
+msgid "<Name>%1$s is less than: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist kleiner als: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:237
+msgid "Greater than"
+msgstr "Größer als"
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is greater than: 10".
+#: @wordpress/dataviews/utils/operators.js:243
+#, js-format
+msgid "<Name>%1$s is greater than: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist größer als: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:255
+msgid "Less than or equal"
+msgstr "Kleiner oder gleich"
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is less than or equal to: 10".
+#: @wordpress/dataviews/utils/operators.js:261
+#, js-format
+msgid "<Name>%1$s is less than or equal to: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist kleiner oder gleich: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:273
+msgid "Greater than or equal"
+msgstr "Größer oder gleich"
+
+#. translators: 1: Filter name (e.g. "Count"). 2: Filter value (e.g. "10"): "Count is greater than or equal to: 10".
+#: @wordpress/dataviews/utils/operators.js:279
+#, js-format
+msgid "<Name>%1$s is greater than or equal to: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist größer oder gleich: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:291
+msgid "Before"
+msgstr "Vor"
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is before: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:297
+#, js-format
+msgid "<Name>%1$s is before: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist vor: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:310
+msgid "After"
+msgstr "Nach"
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is after: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:316
+#, js-format
+msgid "<Name>%1$s is after: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist nach: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:329
+msgid "Before (inc)"
+msgstr "Vor (einschl.)"
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is on or before: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:335
+#, js-format
+msgid "<Name>%1$s is on or before: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist am oder vor: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:348
+msgid "After (inc)"
+msgstr "Nach (einschl.)"
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "2024-01-01"): "Date is on or after: 2024-01-01".
+#: @wordpress/dataviews/utils/operators.js:354
+#, js-format
+msgid "<Name>%1$s is on or after: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist am oder nach: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:367
+msgid "Contains"
+msgstr "Enthält"
+
+#. translators: 1: Filter name (e.g. "Title"). 2: Filter value (e.g. "Hello"): "Title contains: Hello".
+#: @wordpress/dataviews/utils/operators.js:373
+#, js-format
+msgid "<Name>%1$s contains: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s enthält: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:386
+msgid "Doesn't contain"
+msgstr "Enthält nicht"
+
+#. translators: 1: Filter name (e.g. "Title"). 2: Filter value (e.g. "Hello"): "Title doesn't contain: Hello".
+#: @wordpress/dataviews/utils/operators.js:392
+#, js-format
+msgid "<Name>%1$s doesn't contain: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s enthält nicht: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:405
+msgid "Starts with"
+msgstr "Beginnt mit"
+
+#. translators: 1: Filter name (e.g. "Title"). 2: Filter value (e.g. "Hello"): "Title starts with: Hello".
+#: @wordpress/dataviews/utils/operators.js:411
+#, js-format
+msgid "<Name>%1$s starts with: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s beginnt mit: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:424
+msgid "On"
+msgstr "Am"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:443
+msgid "Not on"
+msgstr "Nicht am"
 
 #. translators: 1: Filter name e.g.: "Unknown status for Author".
 #: components/dataviews-filters/filter-summary.js:62
@@ -619,27 +763,16 @@ msgstr "Suchen"
 msgid "No results found"
 msgstr "Keine Ergebnisse gefunden"
 
+#: @wordpress/dataviews/components/dataviews-filters/search-widget.js:175
+msgid "No elements found"
+msgstr "Keine Elemente gefunden"
+
 #: components/dataviews-item-actions/index.js:164
 #: dataviews-layouts/list/index.js:161
 #: dataviews-layouts/table/index.js:283
 #: assets/admin/donations/detail/rail/ActionsCard.jsx:35
 msgid "Actions"
 msgstr "Aktionen"
-
-#. translators: Current page number in total number of pages
-#: components/dataviews-pagination/index.js:35
-#: components/dataviews-pagination/index.js:40
-#, js-format
-msgid "Page %1$s of %2$s"
-msgstr "Seite %1$s von %2$s"
-
-#. translators: 1: Current page number, 2: Total number of pages.
-#: components/dataviews-pagination/index.js:50
-#: components/dataviews-pagination/index.js:67
-#, js-format
-msgctxt "paging"
-msgid "<div>Page</div>%1$s<div>of %2$s</div>"
-msgstr "<div>Seite</div>%1$s<div>von %2$s</div>"
 
 #: components/dataviews-pagination/index.js:55
 #: components/dataviews-pagination/index.js:78
@@ -655,6 +788,20 @@ msgstr "Vorherige Seite"
 #: components/dataviews-pagination/index.js:117
 msgid "Next page"
 msgstr "Nächste Seite"
+
+#. translators: %s: The title of the item.
+#: @wordpress/dataviews/components/dataviews-selection-checkbox/index.js:12
+#, js-format
+msgid "Select %s"
+msgstr "%s auswählen"
+
+#: @wordpress/dataviews/components/dataviews-truncated-value/index.js:54
+msgid "Show less"
+msgstr "Weniger anzeigen"
+
+#: @wordpress/dataviews/components/dataviews-truncated-value/index.js:54
+msgid "Show more"
+msgstr "Mehr anzeigen"
 
 #: components/dataviews-selection-checkbox/index.js:25
 msgid "(no title)"
@@ -680,6 +827,10 @@ msgstr "Reihenfolge"
 msgid "Items per page"
 msgstr "Elemente pro Seite"
 
+#: @wordpress/dataviews/components/dataviews-view-config/index.js:159
+msgid "Reset view"
+msgstr "Ansicht zurücksetzen"
+
 #: components/dataviews-view-config/index.js:227
 #: components/dataviews-view-config/index.js:411
 #: assets/admin/forms/Editor.jsx:794
@@ -688,40 +839,6 @@ msgstr "Elemente pro Seite"
 #: assets/admin/tools/tabs/CsvImportCard.jsx:220
 msgid "Preview"
 msgstr "Vorschau"
-
-#: components/dataviews-view-config/index.js:314
-msgid "This field can't be moved up"
-msgstr "Dieses Feld kann nicht nach oben verschoben werden"
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:315
-#, js-format
-msgid "Move %s up"
-msgstr "%s nach oben verschieben"
-
-#: components/dataviews-view-config/index.js:322
-msgid "This field can't be moved down"
-msgstr "Dieses Feld kann nicht nach unten verschoben werden"
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:323
-#, js-format
-msgid "Move %s down"
-msgstr "%s nach unten verschieben"
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:336
-#, js-format
-msgctxt "field"
-msgid "Hide %s"
-msgstr "%s ausblenden"
-
-#. translators: %s: field label
-#: components/dataviews-view-config/index.js:337
-#, js-format
-msgctxt "field"
-msgid "Show %s"
-msgstr "%s anzeigen"
 
 #: components/dataviews-view-config/index.js:502
 #: assets/admin/forms/blocks/hidden/index.js:71
@@ -751,22 +868,6 @@ msgstr "Ist"
 msgid "Is not"
 msgstr "Ist nicht"
 
-#: constants.js:30
-msgid "Is any"
-msgstr "Ist eines von"
-
-#: constants.js:34
-msgid "Is none"
-msgstr "Ist keines von"
-
-#: constants.js:38
-msgid "Is all"
-msgstr "Enthält alle"
-
-#: constants.js:42
-msgid "Is not all"
-msgstr "Enthält nicht alle"
-
 #: constants.js:55
 msgid "Sort ascending"
 msgstr "Aufsteigend sortieren"
@@ -775,9 +876,188 @@ msgstr "Aufsteigend sortieren"
 msgid "Sort descending"
 msgstr "Absteigend sortieren"
 
-#: dataform-controls/select.js:38
-msgid "Select item"
-msgstr "Element auswählen"
+#: @wordpress/dataviews/field-types/array.js:25
+msgid "Value must be an array."
+msgstr "Der Wert muss eine Liste sein."
+
+#: @wordpress/dataviews/field-types/array.js:26
+msgid "Every value must be a string."
+msgstr "Jeder Wert muss ein Text sein."
+
+#: @wordpress/dataviews/field-types/boolean.js:9
+msgid "True"
+msgstr "Wahr"
+
+#: @wordpress/dataviews/field-types/boolean.js:10
+msgid "False"
+msgstr "Falsch"
+
+#: @wordpress/dataviews/field-types/boolean.js:19
+msgid "Value must be true, false, or undefined"
+msgstr "Der Wert muss wahr, falsch oder undefiniert sein"
+
+#: @wordpress/dataviews/field-types/color.js:42
+msgid "Value must be a valid color."
+msgstr "Der Wert muss eine gültige Farbe sein."
+
+#: @wordpress/dataviews/field-types/email.js:19
+msgid "Value must be a valid email address."
+msgstr "Der Wert muss eine gültige E-Mail-Adresse sein."
+
+#: @wordpress/dataviews/field-types/integer.js:30
+msgid "Value must be an integer."
+msgstr "Der Wert muss eine ganze Zahl sein."
+
+#: @wordpress/dataviews/field-types/number.js:33
+msgid "Value must be a number."
+msgstr "Der Wert muss eine Zahl sein."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:91
+msgid "Could not validate elements."
+msgstr "Die Elemente konnten nicht geprüft werden."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:102
+#: @wordpress/dataviews/hooks/use-form-validity.js:194
+msgid "Value must be one of the elements."
+msgstr "Der Wert muss eines der Elemente sein."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:112
+msgid "Unknown error when running elements validation asynchronously."
+msgstr "Unbekannter Fehler bei der asynchronen Prüfung der Elemente."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:145
+msgid "Validation could not be processed."
+msgstr "Die Prüfung konnte nicht durchgeführt werden."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:152
+msgid "Unknown error when running custom validation asynchronously."
+msgstr "Unbekannter Fehler bei der asynchronen benutzerdefinierten Prüfung."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:174
+msgid "Value does not match the required pattern."
+msgstr "Der Wert entspricht nicht dem erforderlichen Muster."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:178
+msgid "Value is below the minimum."
+msgstr "Der Wert liegt unter dem Mindestwert."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:182
+msgid "Value is above the maximum."
+msgstr "Der Wert liegt über dem Höchstwert."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:186
+msgid "Value is too short."
+msgstr "Der Wert ist zu kurz."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:190
+msgid "Value is too long."
+msgstr "Der Wert ist zu lang."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:206
+msgid "Unknown error when running custom validation."
+msgstr "Unbekannter Fehler bei der benutzerdefinierten Prüfung."
+
+#: @wordpress/dataviews/hooks/use-form-validity.js:221
+#: @wordpress/dataviews/hooks/use-form-validity.js:228
+msgid "Validating…"
+msgstr "Wird geprüft …"
+
+#. translators: %s: Action label. Use the ellipsis and spacing appropriate for your language.
+#: @wordpress/dataviews/utils/get-action-label.js:10
+#, js-format
+msgctxt "menu item requiring further input"
+msgid "%s…"
+msgstr "%s …"
+
+#. translators: %s: formatted number of items.
+#: @wordpress/dataviews/utils/get-footer-message.js:15
+#, js-format
+msgid "%s item selected"
+msgid_plural "%s items selected"
+msgstr[0] "%s Element ausgewählt"
+msgstr[1] "%s Elemente ausgewählt"
+
+#. translators: %s: formatted number of items.
+#: @wordpress/dataviews/utils/get-footer-message.js:20
+#, js-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s Element"
+msgstr[1] "%s Elemente"
+
+#. translators: %1$s: formatted number of items. %2$s: formatted total number of items.
+#: @wordpress/dataviews/utils/get-footer-message.js:25
+#, js-format
+msgid "%1$s of %2$s item"
+msgid_plural "%1$s of %2$s items"
+msgstr[0] "%1$s von %2$s Element"
+msgstr[1] "%1$s von %2$s Elementen"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:49
+msgid "Is none of"
+msgstr "Ist keines von"
+
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author is none of: Admin, Editor".
+#: @wordpress/dataviews/utils/operators.js:55
+#, js-format
+msgid "<Name>%1$s is none of: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist keines von: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:71
+msgid "Includes"
+msgstr "Enthält"
+
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author is any: Admin, Editor".
+#: @wordpress/dataviews/utils/operators.js:77
+#, js-format
+msgid "<Name>%1$s includes: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s enthält: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:96
+msgid "Includes all"
+msgstr "Enthält alle"
+
+#. translators: 1: Filter name (e.g. "Author"). 2: Filter value (e.g. "Admin"): "Author includes all: Admin, Editor".
+#: @wordpress/dataviews/utils/operators.js:102
+#, js-format
+msgid "<Name>%1$s includes all: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s enthält alle: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:120
+msgid "Between (inc)"
+msgstr "Zwischen (einschl.)"
+
+#. translators: 1: Filter name (e.g. "Item count"). 2: Filter value min. 3: Filter value max. e.g.: "Item count between (inc): 10 and 180".
+#: @wordpress/dataviews/utils/operators.js:126
+#, js-format
+msgid "<Name>%1$s between (inc): </Name><Value>%2$s and %3$s</Value>"
+msgstr "<Name>%1$s zwischen (einschl.): </Name><Value>%2$s und %3$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:146
+msgid "In the past"
+msgstr "In den letzten"
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "7 days"): "Date is in the past: 7 days".
+#: @wordpress/dataviews/utils/operators.js:152
+#, js-format
+msgid "<Name>%1$s is in the past: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s in den letzten: </Name><Value>%2$s</Value>"
+
+#. translators: DataViews operator name
+#: @wordpress/dataviews/utils/operators.js:166
+msgid "Over"
+msgstr "Älter als"
+
+#. translators: 1: Filter name (e.g. "Date"). 2: Filter value (e.g. "7 days"): "Date is over: 7 days".
+#: @wordpress/dataviews/utils/operators.js:172
+#, js-format
+msgid "<Name>%1$s is over: </Name><Value>%2$s</Value>"
+msgstr "<Name>%1$s ist älter als: </Name><Value>%2$s</Value>"
 
 #. translators: %s: Field name.
 #: dataforms-layouts/panel/index.js:99
@@ -790,11 +1070,23 @@ msgstr "%s bearbeiten"
 msgid "Navigate to item"
 msgstr "Zum Element navigieren"
 
+#. translators: %d: The row number in the grid
+#: @wordpress/dataviews/components/dataviews-layouts/grid/composite-grid.js:262
+#, js-format
+msgid "Row %d"
+msgstr "Zeile %d"
+
 #: dataviews-layouts/grid/index.js:247
 #: dataviews-layouts/list/index.js:334
 #: dataviews-layouts/table/index.js:313
 msgid "No results"
 msgstr "Keine Ergebnisse"
+
+#. translators: %s: The label of the field e.g. "Status".
+#: @wordpress/dataviews/components/dataviews-layouts/activity/activity-group.js:7
+#, js-format
+msgid "%s: <groupName />"
+msgstr "%s: <groupName />"
 
 #: dataviews-layouts/grid/preview-size-picker.js:100
 msgid "Preview size"
@@ -825,6 +1117,14 @@ msgstr "Nach links verschieben"
 msgid "Move right"
 msgstr "Nach rechts verschieben"
 
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:120
+msgid "Insert left"
+msgstr "Links einfügen"
+
+#: @wordpress/dataviews/components/dataviews-layouts/table/column-header-menu.js:136
+msgid "Insert right"
+msgstr "Rechts einfügen"
+
 #: dataviews-layouts/table/column-header-menu.js:170
 msgid "Hide column"
 msgstr "Spalte ausblenden"
@@ -847,6 +1147,10 @@ msgstr "Ausgewogen"
 msgctxt "Density option for DataView layout"
 msgid "Compact"
 msgstr "Kompakt"
+
+#: @wordpress/dataviews/components/dataviews-layouts/utils/media-fit-control.js:13
+msgid "Original aspect ratio"
+msgstr "Ursprüngliches Seitenverhältnis"
 
 #: components/complementary-area/index.js:137
 #: components/complementary-area/index.js:173
@@ -6753,6 +7057,10 @@ msgstr "Tarife vergleichen"
 msgid "(opens in a new tab)"
 msgstr "(öffnet in neuem Tab)"
 
+#: @wordpress/ui/progress/root.js:24
+msgid "In progress"
+msgstr "In Bearbeitung"
+
 #: assets/admin/campaign-blocks/bindings.js:24
 msgid "Gratora campaign binding preview"
 msgstr "Vorschau der Gratora-Kampagnenbindung"
@@ -9830,6 +10138,97 @@ msgstr "Beliebig"
 msgid "To"
 msgstr "Bis"
 
+#: @wordpress/dataviews/components/dataform-controls/datetime.js:108
+msgid "Date time"
+msgstr "Datum und Uhrzeit"
+
+#: @wordpress/dataviews/components/dataform-controls/password.js:32
+msgid "Hide password"
+msgstr "Passwort verbergen"
+
+#: @wordpress/dataviews/components/dataform-controls/password.js:32
+msgid "Show password"
+msgstr "Passwort anzeigen"
+
+#: @wordpress/dataviews/components/dataform-controls/time.js:25
+msgid "The end time must be later than the start time."
+msgstr "Die Endzeit muss nach der Startzeit liegen."
+
+#: @wordpress/dataviews/components/dataform-controls/utils/get-timezone-description.js:17
+msgid "Coordinated Universal Time"
+msgstr "Koordinierte Weltzeit"
+
+#. translators: %s: timezone detail, e.g. "CEST", "(CEST) Europe/Madrid" or "UTC+3".
+#: @wordpress/dataviews/components/dataform-controls/utils/get-timezone-description.js:21
+#, js-format
+msgid "Timezone: %s"
+msgstr "Zeitzone: %s"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:13
+msgid "Days"
+msgstr "Tage"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:17
+msgid "Weeks"
+msgstr "Wochen"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:21
+msgid "Months"
+msgstr "Monate"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:25
+msgid "Years"
+msgstr "Jahre"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:31
+msgid "Days ago"
+msgstr "Tage zurück"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:35
+msgid "Weeks ago"
+msgstr "Wochen zurück"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:39
+msgid "Months ago"
+msgstr "Monate zurück"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:43
+msgid "Years ago"
+msgstr "Jahre zurück"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/relative-date-control.js:100
+msgid "Unit"
+msgstr "Einheit"
+
+#: @wordpress/dataviews/components/dataform-controls/utils/validated-number.js:19
+msgid "The max. value must be greater than the min. value."
+msgstr "Der Höchstwert muss größer als der Mindestwert sein."
+
+#: @wordpress/dataviews/components/dataform-controls/utils/validated-number.js:24
+msgid "Min."
+msgstr "Min."
+
+#: @wordpress/dataviews/components/dataform-controls/utils/validated-number.js:31
+msgid "Max."
+msgstr "Max."
+
+#: @wordpress/dataviews/components/dataform-layouts/details/index.js:59
+msgid "More details"
+msgstr "Weitere Details"
+
+#. translators: %d: Number of fields that need attention
+#: @wordpress/dataviews/components/dataform-layouts/get-validation-message.js:23
+#, js-format
+msgid "%d field needs attention"
+msgid_plural "%d fields need attention"
+msgstr[0] "%d Feld muss geprüft werden"
+msgstr[1] "%d Felder müssen geprüft werden"
+
+#: @wordpress/dataviews/components/dataform-layouts/normalize-form.js:42
+#: @wordpress/dataviews/components/dataform-layouts/normalize-form.js:47
+msgid "Apply"
+msgstr "Übernehmen"
+
 #: assets/admin/donations/List.jsx:637
 msgid "Filter donations to"
 msgstr "Spenden filtern bis Datum"
@@ -9837,6 +10236,56 @@ msgstr "Spenden filtern bis Datum"
 #: assets/admin/donations/List.jsx:646
 msgid "Clear"
 msgstr "Zurücksetzen"
+
+#: @wordpress/ui/form/primitives/combobox/chip-with-remove.js:46
+msgid "Press Backspace or Delete to remove."
+msgstr "Drücken Sie die Rücktaste oder Entf, um es zu entfernen."
+
+#: @wordpress/ui/form/primitives/combobox/trigger.js:12
+#: @wordpress/ui/form/primitives/select/trigger.js:12
+msgid "Select"
+msgstr "Auswählen"
+
+#: @wordpress/ui/form/primitives/field/details.js:24
+msgid "More details follow the field."
+msgstr "Weitere Details folgen nach dem Feld."
+
+#: @wordpress/ui/form/primitives/fieldset/details.js:39
+msgid "More details follow."
+msgstr "Weitere Details folgen."
+
+#: @wordpress/ui/form/primitives/search-input/search-input.js:57
+msgid "Clear search"
+msgstr "Suche zurücksetzen"
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:17
+msgid "Selected items"
+msgstr "Ausgewählte Elemente"
+
+#. translators: 1: number of selected items. 2: arrow key name ("Left Arrow" or "Right Arrow").
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:23
+#, js-format
+msgid "%1$d item selected. From the start of the input, press %2$s to move to the selected item."
+msgid_plural "%1$d items selected. From the start of the input, press %2$s to move to the selected items."
+msgstr[0] "%1$d Element ausgewählt. Drücken Sie am Anfang des Eingabefelds %2$s, um zum ausgewählten Element zu gelangen."
+msgstr[1] "%1$d Elemente ausgewählt. Drücken Sie am Anfang des Eingabefelds %2$s, um zu den ausgewählten Elementen zu gelangen."
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:25
+msgid "Right Arrow"
+msgstr "Pfeil nach rechts"
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:25
+msgid "Left Arrow"
+msgstr "Pfeil nach links"
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:33
+#: @wordpress/ui/form/primitives/searchable-select/searchable-select.js:29
+msgid "No results found."
+msgstr "Keine Ergebnisse gefunden."
+
+#: @wordpress/ui/form/primitives/searchable-chip-select/searchable-chip-select.js:33
+msgid "Clear all"
+msgstr "Alle entfernen"
 
 #: src/Admin/views/deactivation-dialog.php:44
 msgid "If you pick one, it is sent to gratora.net when you deactivate, together with what you type, the versions of Gratora, WordPress and PHP, how long ago Gratora was first switched on and how far setup got. It does not include this site's address or name, or anyone's email address."
@@ -10536,6 +10985,12 @@ msgstr[1] "%s gefährdete Spender"
 msgid "Loading…"
 msgstr "Wird geladen …"
 
+#. translators: %s: keyboard shortcut.
+#: @wordpress/ui/utils/keyboard-shortcut.js:33
+#, js-format
+msgid "Keyboard shortcut: %s"
+msgstr "Tastenkürzel: %s"
+
 #: assets/admin/donors/Insights.jsx:428
 msgid "No donors are slipping"
 msgstr "Kein Spender droht abzuspringen"
@@ -10553,6 +11008,13 @@ msgstr "Zurück"
 #, js-format
 msgid "Page %1$d of %2$d"
 msgstr "Seite %1$d von %2$d"
+
+#. translators: 1: Current page number, 2: Total number of pages.
+#: @wordpress/dataviews/components/dataviews-pagination/index.js:75
+#, js-format
+msgctxt "paging"
+msgid "<div>Page</div>%1$s<div>of %2$d</div>"
+msgstr "<div>Seite</div>%1$s<div>von %2$d</div>"
 
 #: assets/admin/donors/Insights.jsx:444
 #: assets/admin/onboarding/Onboarding.jsx:350
@@ -11571,6 +12033,16 @@ msgstr "Lassen Sie die Farbe leer, um die Rahmenfarbe des Formulars zu übernehm
 msgid "A horizontal line with adjustable spacing and colour."
 msgstr "Eine horizontale Linie mit einstellbarem Abstand und einstellbarer Farbe."
 
+#. translators: %s: the site's minimum donation, formatted.
+#: assets/admin/forms/blocks/donation-amount/index.js:64
+#, js-format
+msgid "The site minimum of %s always applies. Enter a higher amount to raise it for this form."
+msgstr "Der Website-Mindestbetrag von %s gilt immer. Geben Sie einen höheren Betrag ein, um ihn für dieses Formular anzuheben."
+
+#: assets/admin/forms/blocks/donation-amount/index.js:67
+msgid "Leave empty for no minimum."
+msgstr "Leer lassen, wenn kein Mindestbetrag gelten soll."
+
 #: assets/admin/forms/blocks/donation-amount/index.js:89
 msgid "Amounts"
 msgstr "Beträge"
@@ -11602,10 +12074,6 @@ msgstr "Eigenen Betrag erlauben"
 #: assets/admin/forms/blocks/donation-amount/index.js:119
 msgid "Minimum amount"
 msgstr "Mindestbetrag"
-
-#: assets/admin/forms/blocks/donation-amount/index.js:120
-msgid "Leave empty for no minimum beyond the site default."
-msgstr "Lassen Sie das Feld leer, wenn außer dem Website-Standard kein Mindestbetrag gelten soll."
 
 #: assets/admin/forms/blocks/donation-amount/index.js:133
 #: assets/admin/tools/tabs/ExportTab.jsx:162
@@ -11644,6 +12112,14 @@ msgstr "Spendenbetrag"
 #: assets/admin/forms/blocks/donation-amount/index.js:245
 msgid "Add a caption"
 msgstr "Beschriftung hinzufügen"
+
+#. translators: 1: the amounts under the minimum, formatted and comma separated. 2: the minimum donation, formatted.
+#: assets/admin/forms/blocks/donation-amount/index.js:284
+#, js-format
+msgid "%1$s is under the minimum donation of %2$s. A donor who picks it cannot donate."
+msgid_plural "%1$s are under the minimum donation of %2$s. A donor who picks one cannot donate."
+msgstr[0] "%1$s liegt unter der Mindestspende von %2$s. Wer diesen Betrag wählt, kann nicht spenden."
+msgstr[1] "%1$s liegen unter der Mindestspende von %2$s. Wer einen dieser Beträge wählt, kann nicht spenden."
 
 #: assets/admin/forms/blocks/donation-amount/index.js:283
 msgid "Amount picker with preset buttons and an optional custom-amount input."
@@ -16788,6 +17264,67 @@ msgstr "Keine Rückmeldung"
 #: assets/admin/_shared/recurring/planColumns.jsx:111
 msgid "OK"
 msgstr "OK"
+
+#: @wordpress/ui/breadcrumb/root.js:109
+msgid "Breadcrumbs"
+msgstr "Brotkrumennavigation"
+
+#. translators: %d: number of breadcrumb ancestors hidden in the overflow menu.
+#: @wordpress/ui/breadcrumb/root.js:289
+#, js-format
+msgid "Show %d hidden breadcrumb item"
+msgid_plural "Show %d hidden breadcrumb items"
+msgstr[0] "%d ausgeblendete Ebene anzeigen"
+msgstr[1] "%d ausgeblendete Ebenen anzeigen"
+
+#: @wordpress/ui/button/button.js:19
+msgid "Loading"
+msgstr "Wird geladen"
+
+#. translators: 1: Calendar type. 2: Current month and year.
+#: @wordpress/ui/calendar/utils/components.js:49
+#, js-format
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:92
+msgid "Date calendar"
+msgstr "Kalender"
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:92
+msgid "Date range calendar"
+msgstr "Kalender für einen Zeitraum"
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:95
+msgid "Navigation bar"
+msgstr "Navigationsleiste"
+
+#. translators: %s is the full date (e.g. "Monday, April 29, 2025")
+#: @wordpress/ui/calendar/utils/use-localization-props.js:111
+#: @wordpress/ui/calendar/utils/use-localization-props.js:135
+#, js-format
+msgid "Today, %s"
+msgstr "Heute, %s"
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:117
+msgid "Next month"
+msgstr "Nächster Monat"
+
+#: @wordpress/ui/calendar/utils/use-localization-props.js:119
+msgid "Previous month"
+msgstr "Vorheriger Monat"
+
+#. translators: %s is the full date (e.g. "Monday, April 29, 2025")
+#: @wordpress/ui/calendar/utils/use-localization-props.js:130
+#, js-format
+msgid "Today, %s, selected"
+msgstr "Heute, %s, ausgewählt"
+
+#. translators: %s is the full date (e.g. "Monday, April 29, 2025")
+#: @wordpress/ui/calendar/utils/use-localization-props.js:140
+#, js-format
+msgid "%s, selected"
+msgstr "%s, ausgewählt"
 
 #: assets/admin/_shared/recurring/planColumns.jsx:139
 msgid "View details"
